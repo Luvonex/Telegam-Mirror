@@ -8,48 +8,12 @@
   },
   "posts": [
     {
-      "id": 6010,
-      "message": "",
-      "date": "2026-11-29T00:43:59Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 28200,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Matin SenPai"
-    },
-    {
-      "id": 6014,
-      "message": "روش احراز هویت برای Claude که Atur عزیز زحمتش رو کشیده بود. فوروارد کردم چون یه سری دوستان ایمیل زدن که به خاطر باگ تلگرام به کانال دسترسی نداشتن\u003cbr/\u003eاین نکته رو هم در نظر بگیرید: \u003ca href=\"https://t.me/MatinSenPaii/6003\" target=\"_blank\" rel=\"noopener\"\u003ehttps://t.me/MatinSenPaii/6003\u003c/a\u003e",
-      "date": "2026-11-29T00:45:01Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 30600,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Matin SenPai"
-    },
-    {
-      "id": 6015,
-      "message": "\u003ca class=\"tgme_widget_message_author_name\" href=\"https://t.me/MatinSenPaii\"\u003e\u003cspan dir=\"auto\"\u003eMatin SenPai\u003c/span\u003e\u003c/a\u003e pinned «\u003cspan class=\"tgme_widget_service_strong_text\" dir=\"auto\"\u003eروش احراز هویت برای Claude که Atur عزیز زحمتش رو کشیده بود. فوروارد کردم چون یه سری دوستان ایمیل زدن که به خاطر باگ تلگرام به کانال دسترسی نداشتن این نکته رو هم در نظر بگیرید: https://t.me/MatinSenPaii/6003\u003c/span\u003e»",
-      "date": "2026-11-29T00:45:13Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 0,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Matin SenPai"
-    },
-    {
       "id": 6016,
       "message": "اینم Skill های برتر این هفته‌ی r/SkillsForAgents\u003cbr/\u003eطبق معمول Matt Pocock و Ponytail و SuperPowers هستن\u003cbr/\u003eاما Rust Anything یهو رشد عجیبی داشت و Claude-BugHunter که فردا بررسیشون میکنم\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F91BE.png\u0026#39;)\"\u003e\u003cb\u003e👾\u003c/b\u003e\u003c/i\u003e",
       "date": "2026-11-29T01:10:14Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 27400,
+      "views": 28000,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -67,7 +31,7 @@
       "date": "2026-11-29T07:20:29Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 30600,
+      "views": 31600,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -85,7 +49,7 @@
       "date": "2026-11-29T20:43:09Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 28000,
+      "views": 31700,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -103,7 +67,7 @@
       "date": "2026-11-30T08:58:51Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 24600,
+      "views": 26500,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -121,7 +85,7 @@
       "date": "2026-11-30T10:05:23Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 27100,
+      "views": 30800,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -133,7 +97,7 @@
       "date": "2026-11-30T10:48:26Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 24000,
+      "views": 25100,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -145,7 +109,7 @@
       "date": "2026-11-30T11:42:18Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 25600,
+      "views": 27900,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -157,7 +121,7 @@
       "date": "2026-11-30T12:46:01Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 28000,
+      "views": 30800,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -165,7 +129,7 @@
       "media": [
         {
           "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/aGoFhCaAMM3rtipco6oaut1-J7WRGEabl7RnBPWc88NR1l2a-E4xM4fAEFL1L6-XJYTaGzLTaPYJ6CYvDBJVHL_yG9EyE7sftyBP-7e83QPqTNOpvgeQAOsO3AlWqe1n3EwFPPJ51AEBRumG6BFIXlqFUmKPkkXbWHm4FbSOgvufOiu7Uw34H7UkWrlETH8GGsFn0DVjZ_WoraOeV34cpLw9rj7TPkZCXdoZa-yb4-jEdGbt70xUpE61UkWN4MisutPtOhaukmcxqcVnmEzwA1m4Fz0cXLL2kwOkSWeWooFeRyyxlGB3OCDvRL1iexz5SRIF4Y6ApKsVIodjPhMsYg.jpg"
+          "url": "https://cdn1.telesco.pe/file/bPlrS1Kc9mar7VeWvL4n-ronvv8hzs_P_SgosEoo-7Z4M4MNBx4-83mJP-lJVJmMKE_p6UlhRNkm0N8LriW1CLINKEtvaCGbkHrof7lm86AQynMZ_TSEyjCNKh1iUCrX-DeWHHb3HFjrwGyv5shanPzPWlB_Huf3KFc0fil6gaNetmkDgbWYPp7_D9yBf2Q3NyoZUFbNFommOAV5EP-Mrtutm8Q-9cntuVlOzmN98_1wNKvQUX8Zl_cznrTBOOa5tX9rmpXCTkjmpjKn4GkTV0pqbuVCza4bwnZmyNnXlFjhRcu8I43lwLIaUqQpxpLFx4-stU4Ui5MxhKg2h9MB7A.jpg"
         }
       ]
     },
@@ -175,7 +139,7 @@
       "date": "2026-12-01T11:17:10Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 27400,
+      "views": 28700,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -187,7 +151,7 @@
       "date": "2026-12-01T21:35:37Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 27400,
+      "views": 28600,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -205,7 +169,7 @@
       "date": "2026-12-02T10:09:21Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 24600,
+      "views": 26400,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -213,7 +177,7 @@
       "media": [
         {
           "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/szmlzlWuu_cU1ZbNz-UWvHVhbN0GkBS_e_me628KRwIvzXR6QCak91qLZJG6szYE-H3-0O0R66hFaO1x5nlqAZMam9RaW0LsHZ8Di07UP-MULeI5cWmyBY2-YZyQU9iGsky4DR1s8xzgp0zFMjs_AG4kOYaI4demGIWdNgdKOvo0XwWzKerjAMqLuK9ngsFamHCxbOoYOtVf2b1VJMo-q7l_b7DTeBmQ6YHzOqEEIT5g8yZY59MxOuDS0wj7LCnTH-lCENoeAP8OfV1rN_C1z4xUdsuSO5PkcXw40TzaETT83C30WMwYH-3FJazFcF0zWIDX9T4iKOGvWCsWcUpW6g.jpg"
+          "url": "https://cdn1.telesco.pe/file/cziONfWWmCMBTQryYqJ79euUJOwGp6Bkxb0oCvxpFFpakdqpow9UhPJahFyXlxLVDRDTkIYnt7U0WG3yZ-Ry6ecNUZ8hXNV68glfQI6zdcOVyK_qg0gj4ngnB6gHP-qTTFgnDYjT9dVxdm6-3z55mXbECC1JIAPfSxwC1OyqZkX9xViPvdvx61KtyUTQBA_qwzG1i08bZldYiKFMnDd9k3fOK6Z7qbw2VqKg1oInHkyCVlWJJLP1Bvw2ovOsRyMNLJ9MyoP36Lf9aHEJe76DXidoQAPOPUbU5OwdXwEGDFVc8HGMhVmmP3WmLdaGhRii3UXjk-a1Y-x02YDMI3pFUw.jpg"
         }
       ]
     },
@@ -223,7 +187,7 @@
       "date": "2026-12-02T11:01:51Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 24800,
+      "views": 27200,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -231,7 +195,7 @@
       "media": [
         {
           "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/WJHIMu9EVHYXvYFoJl4tknhHLE_wDjkR3l0jb0JEFG0EE0Mn9wWSWxpNj4zyMzJTF_pdbMF9cpqDqQy3LQecxbTvjcX12Y6RR7mOrP3WMz8OoJ3wZ9RSMPF8uI8hs2QylUBj1xz_ipDCo5ZgpaTHAWN-6o7D7UCfjASnKEPEDJnlLSpSlUX8aiBb_2iCR_9XmQIpRnfeccnjZlbeRqJL_nltnfxQfh0_W8lWSYv3fibe9wOquAGxgGfJLDYHuGQgpt_7GCA7EaHwJQOIU6SdIT7W7DyZBz9J2I9lbL3A1rsv3wNeMLDnQ8kpJ9XYdeM1sW1baiHkbakGfiDrCyYKrw.jpg"
+          "url": "https://cdn1.telesco.pe/file/MzVJsTiUHRIJ8Pd1B3jo-QXe5V9_PDIFNUSezfBR1YkeGhZpt2nOKMjOUZRkb2N4SZDwUwwmDIOmP7VkNsJicJtgIN9ezVh1BVg-IDEfu8VHj5W9uf96b8GxcTWwukNvcIWFutkXBYUqxwWWh9dk2G33uEMlHUmr7XH4bOnQzIwAOcvynh10AoreSbVNj6M5LAzVVyuhr3jqKt_sovmgIelnAscLjr9lXigRUjwMpdHFh9aTTRXcw11-8x6GsspgGco1U5CjTYQgAFyLTxyXyCM3wqPXZQeXXWonOIh_cDqvsvKNURWSBj4w1XmFljZgbYur2fS4kQqun3-fRuXWEg.jpg"
         }
       ]
     },
@@ -253,7 +217,7 @@
       "date": "2026-12-02T21:04:52Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 21900,
+      "views": 25900,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -271,7 +235,7 @@
       "date": "2026-12-04T08:36:15Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 6230,
+      "views": 17800,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -290,7 +254,7 @@
       "date": "2026-12-04T09:11:56Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 3180,
+      "views": 17800,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -301,6 +265,60 @@
           "url": "https://cdn1.telesco.pe/file/kXFPnV6e-qkIZunr0aFOKD_0Uv1b8p5r1Hr94grQqt_jqy0QW1IKIZB0yXWmi3HoJEl5lDxEn6X2EpMibx5KD1Fqpno7ua7SfW9walzbaVVUQiD4my0W4rxVc5khjt54SMJj5rLpx_Ud9tzk5adDIXQ3SXsJZ9eoM_JatcNJj6xmXya3JpsL7HhwKSI-DEZfpVsSSX--jbONKv9dNh0atu2r4xZJYYSziBL--PA1dot5lZ4d4MnoCO9teFaN1iZV_TXDJBnBrwF-LiI_-TzMAw8sfTy7m9h181bOMC7B2PE7eiMamLaktznJwwW8gXdVPE8cJwJu6YUHYoNeFErBNA.jpg"
         }
       ]
+    },
+    {
+      "id": 6032,
+      "message": "کلاد برای خودش ترمینال و مرورگر باز میکنه خیلی وقته.\u003cbr/\u003eقرار بود LLM ها بیان توی IDEها٬ انگار IDEها اومدن توی نسخه دسکتاپ LLMها",
+      "date": "2026-12-04T14:08:20Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 12500,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Matin SenPai"
+    },
+    {
+      "id": 6033,
+      "message": "مدلهای رایگان رو دریابید\u003cbr/\u003eمراقب دیتاتون هم باشید",
+      "date": "2026-12-04T14:10:00Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 12400,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Matin SenPai"
+    },
+    {
+      "id": 6034,
+      "message": "\u003cb\u003eسریعترین و ارزونترین هوش مصنوعی دنیا | معرفی Jev٬ معماری جدید دنیای AI\u003c/b\u003e\u003cbr/\u003e\u003cbr/\u003eتوی این ویدئو:\u003cbr/\u003e- بهتون میگم که به طور ساده LLM‌ها چطوری کار می‌کنن و مشکل و حفره‌شون برای نرم‌افزار چیه\u003cbr/\u003e- مدل‌های System One و منطق سه‌قدمی JEV (state، سؤال، جواب)\u003cbr/\u003e- تست واقعی JEV در برابر DeepSeek: هزینه و سرعت\u003cbr/\u003e- استفاده‌ی واقعی (Jack and Jill، Vercel) و ماجرای دعوای Laya\u003cbr/\u003e\u003cbr/\u003eپاستا کلود: \u003ca href=\"https://paasta.cloud/\" target=\"_blank\" rel=\"noopener\"\u003ehttps://paasta.cloud\u003c/a\u003e\u003cbr/\u003eپروژه مقایسه: \u003ca href=\"https://github.com/MatinSenPai/decision-arena\" target=\"_blank\" rel=\"noopener\"\u003ehttps://github.com/MatinSenPai/decision-arena\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5071261477743100913\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F93B9.png\u0026#39;)\"\u003e\u003cb\u003e📹\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003eتماشا در یوتوب: \u003ca href=\"https://youtu.be/cXw1G_QJNX0\" target=\"_blank\" rel=\"noopener\"\u003ehttps://youtu.be/cXw1G_QJNX0\u003c/a\u003e",
+      "date": "2026-12-04T14:43:33Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 10200,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Matin SenPai",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://cdn1.telesco.pe/file/KiQwLqLCYOBFQTDLHAAyIjqWzd00PYfHjYC-t_6lJe8gTHeHyIqnXyQ8QLih71Sj22C4CZGNl7Tkn6lYjJW790iwXdY37mVtQ_uWQXBi5dbPNq7sBHzG333t1_KzlEab0B3xkwPxAQ_Sd0KkiLNdMxEO7tqKs0sT3n2f6nu3gMtlHL-SlYszkb_KTHymYULdrwilBiM965V_Gle1Zs67YCY8jBCzFDpKzd9lnJtw1WWOHiLF4LC9fvmzkDm1KA5ovEdATK05wEynzmwwkl3kEHLyop5_6Q_egYlu6hXDernmd9NDDPFAgVnBDm-JC5Xs7dX5kQ8pIqemr5tg5QKj5w.jpg"
+        }
+      ]
+    },
+    {
+      "id": 6035,
+      "message": "\u003ca href=\"https://x.com/MatinSenPai/status/2128868917619708376?a=PT50URjpdGBOSklCgxE\u0026amp;s=19\" target=\"_blank\" rel=\"noopener\"\u003ehttps://x.com/MatinSenPai/status/2128868917619708376?a=PT50URjpdGBOSklCgxE\u0026amp;s=19\u003c/a\u003e",
+      "date": "2026-12-04T15:15:34Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 7460,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Matin SenPai"
     }
   ],
   "last_updated": 0
