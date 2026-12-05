@@ -8,62 +8,12 @@
   },
   "posts": [
     {
-      "id": 239456,
-      "message": "\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F94BA.png\u0026#39;)\"\u003e\u003cb\u003e🔺\u003c/b\u003e\u003c/i\u003eانفجار مرگبار در مرکز تحقیقات تسلیحات هسته‌ای روسیه؛ آژانس بین‌المللی انرژی اتمی پیگیر حادثه شد\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E297BE.png\u0026#39;)\"\u003e\u003cb\u003e◾️\u003c/b\u003e\u003c/i\u003eدر پی کشته شدن پنج نفر از کارکنان یکی از مهم‌ترین مراکز تحقیق و توسعه تسلیحات هسته‌ای روسیه بر اثر انفجار و آتش‌سوزی، آژانس بین‌المللی انرژی اتمی روز جمعه ۱۳ آذر اعلام کرد که برای کسب اطلاعات بیشتر درباره این حادثه با مقام‌های روسیه تماس گرفته است.\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E2AC87.png\u0026#39;)\"\u003e\u003cb\u003e⬇️\u003c/b\u003e\u003c/i\u003e بیشتر بخوانید:\u003cbr/\u003e\u003cbr/\u003e\u003ca href=\"https://ir.voanews.com/a/deadly-explosion-at-russian-nuclear-facility/8231237.html\" target=\"_blank\" rel=\"noopener\"\u003ehttps://ir.voanews.com/a/deadly-explosion-at-russian-nuclear-facility/8231237.html\u003c/a\u003e",
-      "date": "2026-12-04T18:56:32Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 3170,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Farsi VOA"
-    },
-    {
-      "id": 239457,
-      "message": "رضا غیبی در برنامه تفسیر خبر: تعهدات دیپلماتیک کشورها را نمی‌توان به عنوان پیروزی جمهوری اسلامی به مردم فروخت",
-      "date": "2026-12-04T18:58:32Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 3210,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Farsi VOA",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://cdn1.telesco.pe/file/l8qm42fUHR5s1lE4l22Qymu1DbM7LpGqNHMQEWjF8a7UtMqivjcx7lF2pFv2Zie3nP1Jd6R6q8JJ2TsIQ2paATYlkGAAkst0HPJsTkFco2Di-UECXBQXUsdQpRduHx_un6QvUPQuaRL9SDLOuz_75IKKDFe7LAI1f2l-NV1Xajeh3UMm-Crv0-5zEtwn-vFXTTHJmcwxrSQxHDYqHyGj-NxEstZgc7eK1CvG3zi7ygXNPIn8ERbo12UUeAR3BHcEX30tirblsHP61Drs9IF6qBjkLS8odCu1qCAy_VTbRgqgg4uJ57y2WLbiQgBcd92uOX0Az-aEHNEziJHp5ij57A",
-          "width": 1280
-        }
-      ]
-    },
-    {
-      "id": 239458,
-      "message": "نامه نظامیان ارشد آمریکا به کنگره برای تامین فوری بودجه دفاعی؛ سناتور ویکر: باید به توافق برسیم",
-      "date": "2026-12-04T19:08:07Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 3250,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Farsi VOA",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://cdn1.telesco.pe/file/eS_JSv8s_zPU93MSGZJMVlPgkGFysW0i9Gn8QNvyBJKUMMcv0MO8D5sJrLPbbxmuIoMPy73Zc7v019mtyfU9e5BaSqpQYMlej4W0hpIVOgsCoXvgRfnNZST_zuToZJwqZYWkQ5FDtrLN5fXyk5BBfuWiZzLZ52mCuS0M4qzgTbfzy3M1n2FLWM1bnrBOmmTynaGkitbrtzUQKu2W3g0NCcXDzgPb0WdO6HWcMY6zLzUtjwnZHvaI5HIXLYGuTC0EJ2fFdnVI77brm5RoIyGhLgixg8ntrv2epSWnvrzn-IxG_MloGu2Vx7KriA_roDfIldl8uYSKKwDqsTguef7QFw",
-          "width": 1280
-        }
-      ]
-    },
-    {
       "id": 239459,
       "message": "ضرب و جرح و اخاذی از زندانیان و خانواده‌های‌شان در زندان گرگان؛ شیوع گال در زندان گنبد کاووس",
       "date": "2026-12-04T19:29:40Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 2730,
+      "views": 2810,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -82,7 +32,7 @@
       "date": "2026-12-04T19:36:22Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 2980,
+      "views": 3080,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -94,7 +44,7 @@
       "date": "2026-12-04T19:55:46Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 2840,
+      "views": 2950,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -106,7 +56,7 @@
       "date": "2026-12-04T20:19:00Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 2810,
+      "views": 2930,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -118,7 +68,7 @@
       "date": "2026-12-04T20:42:38Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 2350,
+      "views": 2470,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -137,7 +87,7 @@
       "date": "2026-12-04T20:45:01Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 2340,
+      "views": 2500,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -156,7 +106,7 @@
       "date": "2026-12-04T21:35:37Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 1460,
+      "views": 1660,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -175,7 +125,7 @@
       "date": "2026-12-04T22:32:16Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 746,
+      "views": 953,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -194,7 +144,7 @@
       "date": "2026-12-04T22:33:46Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 844,
+      "views": 1060,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -224,7 +174,7 @@
       "date": "2026-12-04T22:35:13Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 907,
+      "views": 1140,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -254,7 +204,7 @@
       "date": "2026-12-04T22:39:24Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 975,
+      "views": 1200,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -266,7 +216,7 @@
       "date": "2026-12-04T23:00:54Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 802,
+      "views": 1110,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -278,7 +228,7 @@
       "date": "2026-12-04T23:33:08Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 413,
+      "views": 813,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -297,7 +247,7 @@
       "date": "2026-12-04T23:37:46Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 378,
+      "views": 877,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -315,7 +265,7 @@
       "date": "2026-12-04T23:46:22Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 247,
+      "views": 887,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -324,6 +274,55 @@
         {
           "type": "photo",
           "url": "https://cdn1.telesco.pe/file/eADD4BzXfytjLx9sAsBdXgHHv678cz8B29GQCoYsR0EEZu3U1PUgEdmVdLsKnoO-jYs8ElGIJn2qKY8NPh1cYNaEMHwLest2UoqvKE2wdDeS5P5wqXWbWbRZk3K3XtfwHC9ReqMmnTDV1e-5o9TTmuRNasEsSHxAQ-vJ2z30G0iQsCVmAN-T6LrX51MdURsQN_M9MUt3p8Np-Su6inYgMlYRSeZQvXp8pEhxvFmwtGwbIjpJlb3Hfv4m3BpwLkNMBZmYOPev9T7knMtepLg8BXH_Z7Xa1yfTUwtNYXyWw7dQzYDyUzXU3KmGroO4pNJ1RJ-VtYk4By-rFnqTB4W9Lw.jpg"
+        }
+      ]
+    },
+    {
+      "id": 239477,
+      "message": "\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F94BA.png\u0026#39;)\"\u003e\u003cb\u003e🔺\u003c/b\u003e\u003c/i\u003eترامپ می‌گوید خلبان آمریکایی که هواپیمایش در اطراف تنگه هرمز سقوط کرد در وضعیت جسمانی عالی است\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E296AA.png\u0026#39;)\"\u003e\u003cb\u003e▪️\u003c/b\u003e\u003c/i\u003eدونالد ترامپ، رئیس‌‌جمهوری آمریکا، شامگاه جمعه به شبکه خبری فاکس‌نیوز درباره سقوط یک هواپیمای اف-۱۶ در خلیج فارس گفت خلبان در وضعیت عالی است و کسی هنوز نمی‌داند برای آن هواپیما چه اتفافی افتاد.\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E2AC87.png\u0026#39;)\"\u003e\u003cb\u003e⬇️\u003c/b\u003e\u003c/i\u003e بیشتر بخوانید:\u003cbr/\u003e\u003ca href=\"https://ir.voanews.com/a/8231334.html\" target=\"_blank\" rel=\"noopener\"\u003ehttps://ir.voanews.com/a/8231334.html\u003c/a\u003e\u003cbr/\u003e\u003ca href=\"https://t.me/FarsiVOA\" target=\"_blank\"\u003e@FarsiVOA\u003c/a\u003e",
+      "date": "2026-12-05T00:01:04Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 775,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Farsi VOA"
+    },
+    {
+      "id": 239478,
+      "message": "برگزاری مراسم روز زن در ارومیه با آوازخوانی یک زن و حضور زنان بدون حجاب اجباری، واکنش دستگاه قضایی جمهوری اسلامی را به دنبال داشت. رئیس کل دادگستری آذربایجان غربی دستور برخورد قانونی با عوامل دخیل در برگزاری این مراسم را صادر کرد.\u003cbr/\u003e\u003ca href=\"https://t.me/FarsiVOA\" target=\"_blank\"\u003e@FarsiVOA\u003c/a\u003e",
+      "date": "2026-12-05T00:33:39Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 279,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Farsi VOA",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://cdn1.telesco.pe/file/QSXeHCHY8ZuqK7WI95i9ZsCBnH2unJCN0zJtyoXmsxCdQOIQOKEyqwlZYd_6uK5i5yuw3TyeVIS1KjT-NXO1hroMTXGq1wLKD4pDBgF7itu0WYxWWZLwgF8PB1OD4A-fBbHopiOyG4e5oNAEhwwG3K4pNUKEtqqtuUVg7XvAG7TYQ6-UvbrinXVDn1wUHHe8tUhG9eqeqXkjL80Kn8WWvZL0qYC86yKorWyI3HXDrOnytvjMp4-p6tgRGawiXtrrdryBNUVgzhLxcKbaRjnJzqe4ibqELG2uCOR7kY0DqAfacwGHtY9gsKnSSZxNGQEIZUM-SyMT0w6k1NvKDvipgg",
+          "width": 640
+        }
+      ]
+    },
+    {
+      "id": 239479,
+      "message": "دونالد ترامپ، رئیس‌جمهوری آمریکا شامگاه جمعه در «مجمع دفاع ملی ریگان» گفت او دوره دوم ریاست جمهوری خود را در حالی آغاز کرد  که پیش از آن «حملات هفتم اکتبر به بدترین کشتار جمعی یهودیان از زمان هولوکاست منجر شد. رژیم ایران به آستانه دستیابی به سلاح هسته‌ای نزدیک شده بود. لشکری از مجرمان خارجی، اعضای باندهای تبهکار و تروریست‌های کارتل‌ها کنترل کامل مرزهای ما را در دست داشتند. اما دیگر چنین نیست...اینها مشکلات بسیار زیادی هستند. همان‌طور که بارها گفته‌ام، ما کشوری در حال افول جدی بودیم، اما آمریکا دیگر کشوری در حال افول نیست.»\u003cbr/\u003e\u003ca href=\"https://t.me/FarsiVOA\" target=\"_blank\"\u003e@FarsiVOA\u003c/a\u003e",
+      "date": "2026-12-05T00:49:39Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 35,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Farsi VOA",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://cdn1.telesco.pe/file/q3h1MRZUkfh5PIADXVsVDEUgmitFXNLzVTFLYSel2ClQCq9B178_fs23TFE8V43bFjb_hsGhWESZDj3LhxWDPs-kJLMlpD4f1FooZfzdYoPYA9guW-txNX5HiU2J5gPVvmgf-13mMQoCj0v1-bKB2C97zVw97ZX88CcslTDZqfKhdH9ohq11MAMKcmOLUD6Oq2ehvoubgtrRpdXdhTHBNhcTBznj4Z5-KmReQNW1SCMGj2dPXj59rgSNvZxAo76m7Ai8Cxj-u7NlTqnPsXESYFx-0b6Q7iWRmwC7sk7ZgaUVRIplFrPSX_bgEubuD-o7p0LPKJPWXVLHSpjJQKZeUw.jpg"
         }
       ]
     }
