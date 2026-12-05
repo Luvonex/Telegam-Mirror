@@ -8,24 +8,12 @@
   },
   "posts": [
     {
-      "id": 6020,
-      "message": "\u003cb\u003eهرچی ابزار و Skill ادیت ویدئو با هوش مصنوعی بود رو گرفتم جمع کردم یه جا، راحت شیم:\u003cbr/\u003e\u003c/b\u003e\u003cbr/\u003e1. \u003ca href=\"https://github.com/heygen-com/hyperframes\" target=\"_blank\" rel=\"noopener\"\u003ehttps://github.com/heygen-com/hyperframes\u003c/a\u003e\u003cbr/\u003eابزار HeyGen که با HTML ویدیو می‌سازه؛ انیمیشن رو با کد HTML/CSS می‌نویسی و خروجی MP4 می‌گیری.\u003cbr/\u003e\u003cbr/\u003e2. \u003ca href=\"https://github.com/kajisho5/ffmpeg-skill\" target=\"_blank\" rel=\"noopener\"\u003ehttps://github.com/kajisho5/ffmpeg-skill\u003c/a\u003e\u003cbr/\u003eجعبه‌ابزار آفلاین با ۴۲ ابزار مبتنی بر FFmpeg (به‌همراه MCP server) که ایجنت‌هایی مثل Claude Code، Cursor و Codex باهاش ویدیو ادیت می‌کنن و خروجی رو چک می‌کنن.\u003cbr/\u003e\u003cbr/\u003e3. \u003ca href=\"https://github.com/openai/whisper\" target=\"_blank\" rel=\"noopener\"\u003ehttps://github.com/openai/whisper\u003c/a\u003e\u003cbr/\u003eمدل متن‌باز OpenAI برای تبدیل گفتار به متن و ترجمه، با پشتیبانی از زبان‌های زیاد (فارسی هم داره).\u003cbr/\u003e\u003cbr/\u003e4. \u003ca href=\"https://github.com/yt-dlp/yt-dlp\" target=\"_blank\" rel=\"noopener\"\u003ehttps://github.com/yt-dlp/yt-dlp\u003c/a\u003e\u003cbr/\u003eدانلودر خط فرمان ویدیو و صدا از یوتیوب و هزاران سایت دیگه.\u003cbr/\u003e\u003cbr/\u003e5. \u003ca href=\"https://github.com/AgriciDaniel/claude-shorts\" target=\"_blank\" rel=\"noopener\"\u003ehttps://github.com/AgriciDaniel/claude-shorts\u003c/a\u003e\u003cbr/\u003eاسکیل Claude Code که ویدیوهای بلند رو به کلیپ‌های کوتاه عمودی تبدیل می‌کنه؛ بخش‌ها رو با AI امتیازدهی می‌کنه، کپشن متحرک و ردیابی کرسر داره و کات‌ها رو روی مکث‌های طبیعی می‌زنه.\u003cbr/\u003e\u003cbr/\u003e6. \u003ca href=\"https://github.com/kurbaitaev/ghost-editor\" target=\"_blank\" rel=\"noopener\"\u003ehttps://github.com/kurbaitaev/ghost-editor\u003c/a\u003e\u003cbr/\u003eاسکیل رایگان Claude Code که فیلم خام talking-head رو به ریلز کامل تبدیل می‌کنه (کات، کپشن، موشن گرافیک، B-roll و صدا)، با چند استایل آماده یا بر اساس یک ویدیوی مرجع.\u003cbr/\u003e\u003cbr/\u003e7. \u003ca href=\"https://github.com/iart-ai/motion-skills\" target=\"_blank\" rel=\"noopener\"\u003ehttps://github.com/iart-ai/motion-skills\u003c/a\u003e\u003cbr/\u003eمجموعه دستورالعمل‌هایی که به ایجنت‌های کدنویسی کمک می‌کنه محتوای متحرک بسازن، مثل تایپوگرافی متحرک، چارت و ویدیوی توضیحی.\u003cbr/\u003e\u003cbr/\u003e8. \u003ca href=\"https://github.com/zhuyansen/awesome-claude-video-skills\" target=\"_blank\" rel=\"noopener\"\u003ehttps://github.com/zhuyansen/awesome-claude-video-skills\u003c/a\u003e\u003cbr/\u003eلیست «awesome» از اسکیل‌ها و ابزارهای ساخت و ادیت ویدیو برای Claude.\u003cbr/\u003e\u003cbr/\u003e9. \u003ca href=\"https://github.com/CloudAI-X/threejs-skills\" target=\"_blank\" rel=\"noopener\"\u003ehttps://github.com/CloudAI-X/threejs-skills\u003c/a\u003e\u003cbr/\u003eمجموعه اسکیل‌ها برای اینکه Claude صحنه‌ها و انیمیشن‌های سه‌بعدی Three.js بهتری بنویسه.\u003cbr/\u003e\u003cbr/\u003e10. \u003ca href=\"https://github.com/LPengYang/MotionClone\" target=\"_blank\" rel=\"noopener\"\u003ehttps://github.com/LPengYang/MotionClone\u003c/a\u003e\u003cbr/\u003eپروژه تحقیقاتی که حرکت یک ویدیوی مرجع رو بدون آموزش مجدد، روی ویدیوی تولیدشده با text-to-video منتقل می‌کنه.\u003cbr/\u003e\u003cbr/\u003e11. \u003ca href=\"https://github.com/browser-use/video-use\" target=\"_blank\" rel=\"noopener\"\u003ehttps://github.com/browser-use/video-use\u003c/a\u003e\u003cbr/\u003eابزار متن‌باز که ایجنت‌هایی مثل Claude Code باهاش از روی ترنسکریپت، فیلم خام رو به ادیت نهایی تبدیل می‌کنن؛ مکث‌ها و حرف‌های اضافه رو حذف می‌کنه و کالرگرید، زیرنویس و انیمیشن اضافه می‌کنه.\u003cbr/\u003e\u003cbr/\u003e12. \u003ca href=\"https://github.com/moritzkremb/claude-eyes\" target=\"_blank\" rel=\"noopener\"\u003ehttps://github.com/moritzkremb/claude-eyes\u003c/a\u003e\u003cbr/\u003eابزار لوکال که فریم‌ها، ترنسکریپت، متن روی صفحه، کات‌ها و صدای ویدیو رو ایندکس می‌کنه تا ایجنت بتونه ویدیو رو مرور کنه، توش جستجو کنه، زوم کنه و اندازه‌گیری کنه.\u003cbr/\u003e\u003cbr/\u003e13. \u003ca href=\"https://github.com/m-bain/whisperX\" target=\"_blank\" rel=\"noopener\"\u003ehttps://github.com/m-bain/whisperX\u003c/a\u003e\u003cbr/\u003eنسخه سریع‌تر Whisper با تایم‌استمپ دقیق در سطح کلمه و تشخیص گوینده (diarization)؛ عالی برای زیرنویس.\u003cbr/\u003e\u003cbr/\u003e14. \u003ca href=\"https://github.com/snakers4/silero-vad\" target=\"_blank\" rel=\"noopener\"\u003ehttps://github.com/snakers4/silero-vad\u003c/a\u003e\u003cbr/\u003eمدل سبک و دقیق برای تشخیص اینکه کجای صدا حرف زده می‌شه (VAD)؛ برای پیدا کردن و حذف سکوت‌ها به کار میاد.\u003cbr/\u003e\u003cbr/\u003e15. \u003ca href=\"https://github.com/WyattBlue/auto-editor\" target=\"_blank\" rel=\"noopener\"\u003ehttps://github.com/WyattBlue/auto-editor\u003c/a\u003e\u003cbr/\u003eابزار خط فرمان که سکوت‌ها و بخش‌های مرده ویدیو رو خودکار حذف می‌کنه و برای Premiere و Resolve هم خروجی می‌ده.\u003cbr/\u003e\u003cbr/\u003e16. \u003ca href=\"https://github.com/Breakthrough/PySceneDetect\" target=\"_blank\" rel=\"noopener\"\u003ehttps://github.com/Breakthrough/PySceneDetect\u003c/a\u003e\u003cbr/\u003eابزار پایتون برای تشخیص خودکار کات‌ها و تغییر صحنه‌ها و تقسیم ویدیو به کلیپ‌ها.\u003cbr/\u003e\u003cbr/\u003e17. \u003ca href=\"https://github.com/mifi/editly\" target=\"_blank\" rel=\"noopener\"\u003ehttps://github.com/mifi/editly\u003c/a\u003e\u003cbr/\u003eادیت ویدیو با Node.js به روش declarative؛ یه فایل JSON می‌نویسی و ویدیو با ترنزیشن و متن و صدا ساخته می‌شه.\u003cbr/\u003e\u003cbr/\u003e18. \u003ca href=\"https://github.com/AcademySoftwareFoundation/OpenTimelineIO\" target=\"_blank\" rel=\"noopener\"\u003ehttps://github.com/AcademySoftwareFoundation/OpenTimelineIO\u003c/a\u003e\u003cbr/\u003eفرمت و API استاندارد برای جابه‌جا کردن تایم‌لاین ادیت بین نرم‌افزارهای مختلف (Premiere، Resolve، Avid و ...).\u003cbr/\u003e\u003cbr/\u003e19. \u003ca href=\"https://github.com/samuelgursky/davinci-resolve-mcp\" target=\"_blank\" rel=\"noopener\"\u003ehttps://github.com/samuelgursky/davinci-resolve-mcp\u003c/a\u003e\u003cbr/\u003eMCP server که Claude باهاش می‌تونه DaVinci Resolve رو مستقیم کنترل کنه.\u003cbr/\u003e\u003cbr/\u003e20. \u003ca href=\"https://github.com/blazejkustra/uncut\" target=\"_blank\" rel=\"noopener\"\u003ehttps://github.com/blazejkustra/uncut\u003c/a\u003e\u003cbr/\u003eویدیو ادیتور مک که از Claude Code نصب‌شده روی سیستم خودت برای برنامه‌ریزی و ساخت ادیت روی تایم‌لاین استفاده می‌کنه.\u003cbr/\u003e\u003cbr/\u003e21. \u003ca href=\"https://github.com/cathrynlavery/yap-studio\" target=\"_blank\" rel=\"noopener\"\u003ehttps://github.com/cathrynlavery/yap-studio\u003c/a\u003e\u003cbr/\u003eابزار مک که یه ایجنت مثل Claude Code توش فیلم خام talking-head رو تریم، کپشن‌گذاری و پولیش می‌کنه و تو از گوشی بررسی و کامنت می‌ذاری.\u003cbr/\u003e\u003cbr/\u003e22. \u003ca href=\"https://github.com/talsiach/take-one\" target=\"_blank\" rel=\"noopener\"\u003ehttps://github.com/talsiach/take-one\u003c/a\u003e\u003cbr/\u003eاسکیل Claude Code که با یک خط توضیح، فیلم کوتاه کامل با صدا می‌سازه؛ اگه بخوای از سرویس‌های پولی تصویر، ویدیو، صدا و موسیقی هم استفاده می‌کنه.\u003cbr/\u003e\u003cbr/\u003e23. \u003ca href=\"https://github.com/FFmpeg/FFmpeg\" target=\"_blank\" rel=\"noopener\"\u003ehttps://github.com/FFmpeg/FFmpeg\u003c/a\u003e\u003cbr/\u003eپایه‌ی تقریباً همه ابزارهای ویدیویی؛ برای تبدیل، برش، فشرده‌سازی و پردازش صدا و تصویر.\u003cbr/\u003e\u003cbr/\u003e24. \u003ca href=\"https://github.com/remotion-dev/remotion\" target=\"_blank\" rel=\"noopener\"\u003ehttps://github.com/remotion-dev/remotion\u003c/a\u003e\u003cbr/\u003eفریم‌ورک ساخت ویدیو با React؛ ویدیو رو مثل یه کامپوننت می‌نویسی و رندر می‌گیری.\u003cbr/\u003e\u003cbr/\u003e25. \u003ca href=\"https://github.com/remotion-dev/skills\" target=\"_blank\" rel=\"noopener\"\u003ehttps://github.com/remotion-dev/skills\u003c/a\u003e\u003cbr/\u003eاسکیل‌های رسمی Remotion برای اینکه ایجنت‌هایی مثل Claude Code بهتر ویدیوی Remotion بسازن.\u003cbr/\u003e\u003cbr/\u003e26. \u003ca href=\"https://github.com/nateherkai/herk-edit-kit\" target=\"_blank\" rel=\"noopener\"\u003ehttps://github.com/nateherkai/herk-edit-kit\u003c/a\u003e\u003cbr/\u003eکیت ادیت ویدیو برای Codex و Claude Code که سکوت‌ها و اشتباه‌ها رو می‌بُره، استوری‌تلینگ رو برنامه‌ریزی می‌کنه و با HyperFrames برای ویدیو، ریلز و شورتس موشن گرافیک می‌سازه.\u003cbr/\u003e\u003cbr/\u003e27. \u003ca href=\"https://github.com/motiondivision/motion\" target=\"_blank\" rel=\"noopener\"\u003ehttps://github.com/motiondivision/motion\u003c/a\u003e\u003cbr/\u003eکتابخونه انیمیشن برای React و جاوااسکریپت (همون Framer Motion سابق).\u003cbr/\u003e\u003cbr/\u003e28. \u003ca href=\"https://github.com/airbnb/lottie-web\" target=\"_blank\" rel=\"noopener\"\u003ehttps://github.com/airbnb/lottie-web\u003c/a\u003e\u003cbr/\u003eپلیر انیمیشن‌های Lottie (خروجی JSON از After Effects) روی وب.\u003cbr/\u003e\u003cbr/\u003e29. \u003ca href=\"https://github.com/greensock/GSAP\" target=\"_blank\" rel=\"noopener\"\u003ehttps://github.com/greensock/GSAP\u003c/a\u003e\u003cbr/\u003eکتابخونه قدرتمند و حرفه‌ای انیمیشن جاوااسکریپت برای وب.\u003cbr/\u003e\u003cbr/\u003e30. \u003ca href=\"https://github.com/LottieFiles/motion-design-skill\" target=\"_blank\" rel=\"noopener\"\u003ehttps://github.com/LottieFiles/motion-design-skill\u003c/a\u003e\u003cbr/\u003eاسکیل که به دستیارهای AI یاد می‌ده قبل از نوشتن کد انیمیشن (CSS، GSAP یا Lottie)، موشن رابط کاربری رو اصولی برنامه‌ریزی کنن: تایمینگ، easing، کوریوگرافی و اصول دیزنی.\u003cbr/\u003e\u003cbr/\u003e31. \u003ca href=\"https://github.com/Barty-Bart/motion-graphics\" target=\"_blank\" rel=\"noopener\"\u003ehttps://github.com/Barty-Bart/motion-graphics\u003c/a\u003e\u003cbr/\u003eمجموعه رایگان اسکیل‌های ادیت ویدیو برای ایجنت‌هایی مثل Claude Code: B-roll موشن گرافیک، جداسازی سوژه، ویدیوی توضیحی و افکت صوتی.\u003cbr/\u003e\u003cbr/\u003e32. \u003ca href=\"https://github.com/howseen-ai/claude-motion-design\" target=\"_blank\" rel=\"noopener\"\u003ehttps://github.com/howseen-ai/claude-motion-design\u003c/a\u003e\u003cbr/\u003eاسکیل Claude Code برای ساخت ویدیوی موشن دیزاین با کد؛ فریم‌های HTML رو با Playwright و ffmpeg رندر می‌کنه و به After Effects یا Remotion نیازی نداره.\u003cbr/\u003e\u003cbr/\u003e33. \u003ca href=\"https://github.com/Mort1d/motion-graphics-skills\" target=\"_blank\" rel=\"noopener\"\u003ehttps://github.com/Mort1d/motion-graphics-skills\u003c/a\u003e\u003cbr/\u003eاسکیل که Claude Code و Codex باهاش ویدیوی تبلیغاتی رو با برند و فوتیج خودت کارگردانی، انیمیت، صداگذاری و رندر می‌کنن.\u003cbr/\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5069150690295677651\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E29C89.png\u0026#39;)\"\u003e\u003cb\u003e✉️\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"http://t.me/MatinSenPaii\" target=\"_blank\" rel=\"noopener\"\u003et.me/MatinSenPaii\u003c/a\u003e",
-      "date": "2026-11-30T10:05:23Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 34800,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Matin SenPai"
-    },
-    {
       "id": 6021,
       "message": "یه کارهایی با آنتی گرویتی کردم\u003cbr/\u003eمینویسم راجبش به زودی",
       "date": "2026-11-30T10:48:26Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 27200,
+      "views": 27400,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -37,7 +25,7 @@
       "date": "2026-11-30T11:42:18Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 30900,
+      "views": 31200,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -49,7 +37,7 @@
       "date": "2026-11-30T12:46:01Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 33600,
+      "views": 34000,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -67,7 +55,7 @@
       "date": "2026-12-01T11:17:10Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 34600,
+      "views": 35100,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -79,7 +67,7 @@
       "date": "2026-12-01T21:35:37Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 32100,
+      "views": 32600,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -87,7 +75,7 @@
       "media": [
         {
           "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/bmBAbm-b9-4X8SFqBVOc66KXF0wva-3WMi1_XiH7DFZfr8mwQWF6rX1XtgWB40M63nDvLSjuxsCZbV1Y9zd4qqGVblF6-rKltJUBr4fbipdHohKItL3fiUR91YDiznB-KClYkfW8vSqj_JZnU07IN3cV1uwY4FKdZxEzG4IOj5-WuPPdYL6RLL7-_a_bWru2TU6fTNJ5VAE6P4q3F7oYh3Sq8VGkbYRCII-bddmae6gyArInxlPSACz9FqIgTnDKTymkpIJipLzafW4bOHkNU8Q5KehJJr48F8B_Rxqe0CoCgp1RFNh8CCmzfpeARn2-x0K9RTjDpk5Sa_kRdC8WCw.jpg"
+          "url": "https://cdn1.telesco.pe/file/XPevwf-DcIKHhspthSYqaUbfWg3_4KkngF5X3jyB-UMZLnjPhw3IXFOxDezj5D9lwgZw8KL6gLckdk739W2aowNj9gyN7aCLKniVL5XU0xGPB2dgT-6fzZRYZjjcPPMt4fMLlD6tvm84hWAZw5ac3zGWhKjJYnyi-S-Q0FswD0SqU7V_lN-xPmNfbvzNhMS6XO2FYUcrOMydWhuUGK8aD8HmxNZTbcnnsTsl6g3c5Z0qu64s-4SfsLJYQ7l-swfwhBK_cnbWq7X8JkVckqPMrWJurWovL3jd7qAAAGBqjXy23UFFu2xq548EvJZJNWmovltenphcxbH2alyulcBwgw.jpg"
         }
       ]
     },
@@ -97,7 +85,7 @@
       "date": "2026-12-02T10:09:21Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 30200,
+      "views": 31100,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -115,7 +103,7 @@
       "date": "2026-12-02T11:01:51Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 32100,
+      "views": 34400,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -145,7 +133,7 @@
       "date": "2026-12-02T21:04:52Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 30000,
+      "views": 30400,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -153,7 +141,7 @@
       "media": [
         {
           "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/IEXkLbkVTid9-uziwB7z8xXF-AYrxJsrzjk1oEzrBBGYVQRkEYr6JZobR_CEUV0JUzE6DecgXO7CW67UNcv6T6qER5fLQ4uLoaNuGl_chgMA-GxVKc604vNOQH8sOM8qtO3RMXsUFgg0e7RpwVr6mHk1x0WXRr8EeswobeEcxP1spN7TdRjh6zS00qxv4R5z31jFNYqmmDyQqJZDnyy2fw9MkjkFTGd45gWe2V-VYLXrZX8wDRYmxuyMqmHlvltjBEraL8mDzOfLpjGZtJhc6bMmOldgMa8b3oHxOyjwhlJXAuVZDburNukWDXrTf2fQWOCPVOSjFaZdYJmQg1QqkA.jpg"
+          "url": "https://cdn1.telesco.pe/file/BY4kKF0ytUvp-6TWHx6xPcaqt-4PT2VeVWe_f8wPtZzhHDwS9gB7xw20R7DteinhdXBBZE_AoGj_cUvMfmMABAHE4CvV9IBpGCI7u8jLfTjkX0USXa14VlQPxMZMS_ymJOF1dyEDnSCNQ3BOvZ6swtG3a-6EGfL5Go9SLMTArsGF4od5RgiMaR1VW9BxASJqCcGT8fB13DJEMBAabi5Q-f_TWR7XfgmrzoeKoBRpxYZgG0BIobswFUX2IczV530F28uA1iEsQ5rhCgGzMEdYBpIX9lT7reqJ8an5fKGEAqGSytQhj58L83aspKp9BNdfiQM_vECs4i_cYL7pTd_pMA.jpg"
         }
       ]
     },
@@ -163,7 +151,7 @@
       "date": "2026-12-04T08:36:15Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 25900,
+      "views": 26400,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -182,7 +170,7 @@
       "date": "2026-12-04T09:11:56Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 28200,
+      "views": 28900,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -200,7 +188,7 @@
       "date": "2026-12-04T14:08:20Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 26500,
+      "views": 27300,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -212,7 +200,7 @@
       "date": "2026-12-04T14:10:00Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 27500,
+      "views": 28200,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -224,7 +212,7 @@
       "date": "2026-12-04T14:43:33Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 28900,
+      "views": 29800,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -242,7 +230,7 @@
       "date": "2026-12-04T15:15:34Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 28900,
+      "views": 30000,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -254,7 +242,7 @@
       "date": "2026-12-04T20:42:46Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 28500,
+      "views": 30200,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -262,7 +250,7 @@
       "media": [
         {
           "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/B36Ygqh2M8SRAIS5CwozIb1rvkCYKkqdgs-4djRwK2TPvp1ApELR_C46xCxgeZUwvLlJ_yjv5xF0ljuG-f9_7G6TWNJZM4Aerxm-1tyoFnnu4nQtozRc_NFEJG0KSgD05H7DWwhcFyUzo05rZP_-QZyNV01wdNqo8MFf6xhyqn787qHRkNY6hg3gOGYl0ybnhzPUIWCU5M4IzE69AMByYjeAsVlV-hLxX8FTSfepjt6qn_QLVWUEeJxihQL43hEvmSvhItaBVh8kZjVbhgCgT9GFNDDHnoYHePidrsKgoLYia2Uaghh7UW8_veXVa5bzmtH_eSNbTKl9f8Rk5ampeg.jpg"
+          "url": "https://cdn1.telesco.pe/file/L5t7WzbzTWC4QEDUndEl5iv-HFqlCuGQh0ti2xpTNW9ZeOnjvLq7SSJaP_KkzP4cUptLaElbsUDuUejlHHWkOu6BWoHuHh1q3G3_d3X4EiOtEmLOg433VYmKCZZ0ZGcWEOw0DFBpp8zMc0VDAJM-zXz_txY3NuJXO9qbrWzY5RBTRoWagYM0y7c0FkvmLQYy5HW54PyOaA9EeFpY6FfVc7knD874ntxymDo191OO0-CNqlMSgF8-PjzaZzW2ME9Sb8wocJlfIquLD3Unyl5hSScUG9W1Q4H-jjaib9WEa3fzpsw4LxaZAJM9lqw85Vq9AXTOIm_RSqwqi6A7Apl3iw.jpg"
         }
       ]
     },
@@ -272,7 +260,7 @@
       "date": "2026-12-04T21:13:57Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 27600,
+      "views": 29500,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -280,7 +268,7 @@
       "media": [
         {
           "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/mp2FdPZE3mSqBC6BMYu95163nlWNef02-CtD9RS_qfs2ar4Ss4WJonFAzdGSKvpQXrEx6YDtoSckZtBJ-UObBgcaIc599KTGrnuT3EVcpXmFr2Rr7nvaM4SrS_1Y9bKshc_cc2qtV9JIjT6wuy-g9iD3Lii6ab-S5AXOXYa0NXolmMDRWTD1wipbzuHBMesFEEklZsL8Kr8ySy1UcBZC_K7KQS7C2LbvxCIIpnSAFdtCRWnQE8n1kZQ5kzCwivY5h_6PFzYk1D8pZzqxWdYlXsptkYXuf9qpj5aaQWEcA-NcyhisXCAmmz-A-DzvH0pcf8psAecf1fK3CUDNRWWWzQ.jpg"
+          "url": "https://cdn1.telesco.pe/file/COVe-t2yK6PGafcrgh0mk6ECb7lh4hFyhpjEI89ZzOoiCQaiYwKlY0pQnhWnn58nfBJEqU0QAFAomH3_RMgK1bUe5i-5X5NbcAzbR1JlrEaSM-IJQzsCPpt2GXeYTOvMrXsQWvjurGwICDIK9GwSokH8gDUCxind65eVGW0-oIFnRteugzVrosOh-Bg_ke3bh-M1iWVzBvId5BjIak-FZJj2YbKTEZTjIDYOhhqdB5tadY6yxh5RqlwoV_TqB7IsVVdjppuGqfV1r6JdTcd-ZVM8H9rzDtglaQ_R0nnggFTeV7LEselVa2TZgmaDSvm-rSSCyct1TjeW3dHc5QBMeQ.jpg"
         }
       ]
     },
@@ -290,7 +278,7 @@
       "date": "2026-12-05T05:18:41Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 19700,
+      "views": 23400,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -308,7 +296,7 @@
       "date": "2026-12-05T16:15:57Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 9060,
+      "views": 17300,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -317,6 +305,24 @@
         {
           "type": "photo",
           "url": "https://cdn1.telesco.pe/file/Xdm46sYE9NPMtVYw8VdX3zhQa2pYIvuwwdUI71VFSs08cJFyaiYLcpTg6F-sihiD_xvn1UFLiyUfXBkATO0KaHyFw5QpHPurtMKLULSNyJPpP-TrTwkDwd9EPkYk9yyhsqQ_QxXb7qI1QcS49_-VjVy6Hn8YLMh8kaAffLSyre3rlOtY74Npk_S5fXz4TScjP2yjx38Fv6nfsK9o8Wk530N8qqEgbTiuM5rstWgm0s9j8-dl5pnw4HN6AJd4oqC9w2S5vwEzmkTFVfBefQl6mNnYb1dkJfRbaUrlrBShRxJe17lDwVDC5msX5C81GKOM077G4XUzV9-YaqXAmxheSw.jpg"
+        }
+      ]
+    },
+    {
+      "id": 6040,
+      "message": "\u003cb\u003eانسان هنوز توی کار با کامپیوتر از بهترین مدل‌ها جلوتره؛ ولی توی لینوکس باخته\u003c/b\u003e\u003cbr/\u003e\u003cbr/\u003eبنچمارک OS-Omni که توی r/singularity دست‌به‌دست می‌شه، با هزار تا تسک توی ۲۷ تا اپلیکیشن، انسان و مدل‌های فرانتیر رو سر کار با کامپیوتر مقایسه کرده. مرجع انسانی ۷۷٫۳٪ـه و بهترین مدل، Claude Opus 5.5، به ۶۸٫۵٪ رسیده؛ یعنی هنوز ۸٫۸ امتیاز عقب‌تره. بعدش GPT-6-Astra با ۶۶٫۱٪ و Gemini 4 با ۵۸٫۶٪ میان.\u003cbr/\u003e\u003cbr/\u003eنکته جالبش اینجاست: روی لینوکس هر سه مدل برتر از مرجع انسانی جلو زدن؛ یعنی جایی که ترمینال و ابزارهای خط فرمان حرف اول رو می‌زنن، مدل‌ها دیگه از آدم بهترن.\u003cbr/\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5375129357373165375\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9497.png\u0026#39;)\"\u003e\u003cb\u003e🔗\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"https://os-copilot.github.io/OS-Omni-Home/\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eمنبع\u003c/a\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5069150690295677651\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E29C89.png\u0026#39;)\"\u003e\u003cb\u003e✉️\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"http://t.me/MatinSenPaii\" target=\"_blank\" rel=\"noopener\"\u003et.me/MatinSenPaii\u003c/a\u003e",
+      "date": "2026-12-05T21:25:40Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 6000,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Matin SenPai",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://cdn1.telesco.pe/file/Ysh772ntL_atDwP-r5IICIKF0_SxG7_kGKwxcLr8buncbXUVsvNn8Ndg1vpr2ybHQzqK3PvydyIi1Il4tiAXeW1BFNatP2pkwZ_T3IXNTrKcSuBbuKmctzJvf-oakyRabnBulCOh1PM_mOYekWusWYiEjcxa5zw8XGxnQ0ZLW-k3MzgkFNqfLFkpO06Nj55zdAKCJJMcoMq6zSeou7ah9WFlhwRrg987qJuobdrc-mZq8mqybQ5JZdq9XESJuIRre8t1YXn1pdxm7ql84zCSWWmGZpN3gWpy87gDdhst8ZEtNlqm67VyCHgXSOd-K4UxAjuZlVgyltr1GLTPj_0ojA.jpg"
         }
       ]
     }
