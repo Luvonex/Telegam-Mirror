@@ -8,48 +8,12 @@
   },
   "posts": [
     {
-      "id": 6016,
-      "message": "اینم Skill های برتر این هفته‌ی r/SkillsForAgents\u003cbr/\u003eطبق معمول Matt Pocock و Ponytail و SuperPowers هستن\u003cbr/\u003eاما Rust Anything یهو رشد عجیبی داشت و Claude-BugHunter که فردا بررسیشون میکنم\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F91BE.png\u0026#39;)\"\u003e\u003cb\u003e👾\u003c/b\u003e\u003c/i\u003e",
-      "date": "2026-11-29T01:10:14Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 28100,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Matin SenPai",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/bZVs2ebXrki5qBA--g-jy0-STgXVbpGyAt1bKhvxnz82UlWRThIC2zIUy-29EH_bt_3-ns69z-aYwB2iOUIGo5RHunJvBeA2bR3rRplKlDnuOLE1T-3hDHhzGjo7jrPS6rsaYi151PuX_d2I_KSwrodJuncVyHz7rEJ-16cUuUt_Z64WE3O43_mdk-X1a7LN8cchNkoVV4IiTHzlCL7Mt_iOvocd1zDz1qb7rYRlq8HSLiIrYxeU1soqvHi0HeWVGuZpYZrvNxCJlfmhbusBJKtCcUkXeJiL8CaHN6Hg8sZeTzzfwIZXqez7NJE034Iek4T6Qg4sSG-nPY74GyAL8A.jpg"
-        }
-      ]
-    },
-    {
-      "id": 6017,
-      "message": "\u003cb\u003eتست‌های ایمنی ایجنت‌ها شاید فقط یه توهم امنیت باشن\u003c/b\u003e\u003cbr/\u003e\u003cbr/\u003eموسسه امنیت AI بریتانیا یه مانیتور ساخته‌شده روی GPT-5.4 رو که اوپن‌ای‌آی قبلا توی محصولش استفاده می‌کرده، با حمله‌های بهینه‌شده تست کرده؛ مانیتور یعنی یه مدل نگهبان که لاگ کارهای ایجنت رو می‌خونه و کار مشکوک رو برای بازبینی انسانی علامت می‌زنه.\u003cbr/\u003e\u003cbr/\u003eزیر حمله‌های معمولی فقط ۰٫۲ تا ۰٫۵ درصد کارهای مخرب از دستش درمی‌رفت، ولی با حمله‌های بهینه‌شده با یادگیری تقویتی و دست‌کاری لاگ، این عدد تا نزدیک ۲۳ درصد بالا رفت.\u003cbr/\u003e\u003cbr/\u003eنتیجه‌شون اینه که فقط تست شبیه‌سازی‌شده ثابت نمی‌کنه مانیتور توی دنیای واقعی هم سر پا می‌مونه.\u003cbr/\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5375129357373165375\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9497.png\u0026#39;)\"\u003e\u003cb\u003e🔗\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eمنبع\u003c/a\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5069150690295677651\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E29C89.png\u0026#39;)\"\u003e\u003cb\u003e✉️\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"http://t.me/MatinSenPaii\" target=\"_blank\" rel=\"noopener\"\u003et.me/MatinSenPaii\u003c/a\u003e",
-      "date": "2026-11-29T07:20:29Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 31600,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Matin SenPai",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/oU52Tl-IncjeIFtjsJV86vRNyeUq4Ny8yl27imCX6noOD-yJXjjQN2nIdDOvoUP-Sl98NwQRa4z2Q7eyRxmPG7jRbEJO8ey2WjanD9ANQIwnHRJ184RRy68Xa-Jmc-pb3QMzkE-2IkOZREjt05feGQBCcfBPTshU_VSWFxNHHrkuGZZfZbqG0hiz1_R-G1_yz00H-KNF0q9M8XUFaxwYkU0-6uUdunvuBnehKp7zUkoaaTPhO8n3A9yz26V0Nyq94xIlk12K6Lg_iGV8Ke2F_p2F9vUf9w8IGM11GoloQTjP9tUuzkQpDvjYy1l6ssfKsoR19Sb0w5k033u-Ogh5AA.jpg"
-        }
-      ]
-    },
-    {
       "id": 6018,
       "message": "\u003cb\u003eنسخه 0.23.5 از Hermes Agent منتشر شد و ۳۳۸ تغییر رو یه‌جا جمع کرده\u003c/b\u003e\u003cbr/\u003e\u003cbr/\u003eکمپانی Nous Research، نسخه 0.23.5 هرمس رو ۲۷ نوامبر منتشر کرد. \u003cbr/\u003e\u003cbr/\u003eچند تا از تغییرهای مهمش:\u003cbr/\u003e- چت‌های بیکار گیت‌وی خودشون توی پس‌زمینه فشرده می‌شن\u003cbr/\u003e- قبل از بالا اومدن گیت‌وی، پلاگین‌های پیش‌فرض یه چک سریع می‌شن\u003cbr/\u003e- پلاگین‌ها وقتی پروفایل رو تغییر اسم می‌دید یا جابه‌جا می‌کنید، دیگه از پروفایل درست جدا نمی‌شن\u003cbr/\u003e\u003cbr/\u003eنوت کامل و مرتب این بازه قراره با نسخه 0.24.0 بیاد. برای آپدیت هم کافیه hermes update بزنید.\u003cbr/\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5375129357373165375\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9497.png\u0026#39;)\"\u003e\u003cb\u003e🔗\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"https://github.com/NousResearch/hermes-agent/releases\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eریپو\u003c/a\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5069150690295677651\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E29C89.png\u0026#39;)\"\u003e\u003cb\u003e✉️\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"http://t.me/MatinSenPaii\" target=\"_blank\" rel=\"noopener\"\u003et.me/MatinSenPaii\u003c/a\u003e",
       "date": "2026-11-29T20:43:09Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 31800,
+      "views": 33300,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -57,7 +21,7 @@
       "media": [
         {
           "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/pVpkuv84KK3gr9k3gfQEakhTqVpd5NkUkA8_7Q5JrBU6QfiDA_q6JuZjCRASfD-1biGQjuszS99NGtipOQPZg4QDgNbLZ7JrSDU-88L0GFuPMTZsSJcqgHM44Kn17QDw9ylEdFAU47mZYyRmeU4vyPiEo0xnUv07RL2x5LjNCEjy0zW68bNBCcGYgrSCT517cBZKs18h52DpK2sxbezQVMTX1uzSIhY_I77dRs0M-psHpXH43-vtVa0K-V3Xx8-pYLa6nAhiuUJ9QAnjT2tFnzDenimX0ST9TSbAQULKgQn944zgfjwNtlW9H3HSKUInMm2Ca7rzllN4yF35bbKA3Q.jpg"
+          "url": "https://cdn1.telesco.pe/file/sLLhWAXjyidb2jCTXawUNXk3TAk1t761iKMZerncoW3leu4qYy1AbLv54-N1F4wntTmqT93yaxw5P_Uk0t_InktsYlCXUsnDqK6b_GCCW2wmUOr41RAzyUUiCqh0jFXYZDHrYy4DnfWONvnRDZ4RhKSNNvzmJXO0MaZV3dZQT4gfiwWIfZk9646oD2zAj59a8yQctPAfyv7Y3JA14ZqWT-h_r5i_XnqlVEnIZ29XDJ5lQLl4_7XM19rmYvX99QB_srS0ZKF9zOP04r9qijxnMRP0dryq-WTxZnQO830Ps6Zn4KLQGQj3uzxyOag15W5J8sijM8p-BHxFgiiouppDuA.jpg"
         }
       ]
     },
@@ -67,7 +31,7 @@
       "date": "2026-11-30T08:58:51Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 26500,
+      "views": 27300,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -85,7 +49,7 @@
       "date": "2026-11-30T10:05:23Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 30900,
+      "views": 32900,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -97,7 +61,7 @@
       "date": "2026-11-30T10:48:26Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 25200,
+      "views": 26200,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -109,7 +73,7 @@
       "date": "2026-11-30T11:42:18Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 28100,
+      "views": 29600,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -121,7 +85,7 @@
       "date": "2026-11-30T12:46:01Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 30900,
+      "views": 32200,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -139,7 +103,7 @@
       "date": "2026-12-01T11:17:10Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 28800,
+      "views": 31600,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -151,7 +115,7 @@
       "date": "2026-12-01T21:35:37Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 28600,
+      "views": 30000,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -159,7 +123,7 @@
       "media": [
         {
           "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/Bj8b7-Rp5ba80WBBPQsVyWHN8nVlI1Z4GQa7HlvibfhuzYtxVz3dJDonIWtH1lRDqjdyQH-1_BtiCoW63aNR1plGBGECbrncJNaJ5xdHdwH-1a3ns4n522_FD8sd9rnt7AV9rnyqPhCTAkBuqCzuj7hI8fqDJiQc9uBG5lI5AI42TXKeCHHmi5XRQq1D68dywQvZSUZq5wwGV7bUpkYuhiiAq_Ns4W-54doz2MNNYprlCqALAPwVBAfBNJAsBPhb-0ddZ26peunNT08oT7YC2thOFyONA7z1kpziC_L-U41F2l90hb3gY8ka8CWSyp1akqAwuF4IwReZkR3Fq_LtNA.jpg"
+          "url": "https://cdn1.telesco.pe/file/bmBAbm-b9-4X8SFqBVOc66KXF0wva-3WMi1_XiH7DFZfr8mwQWF6rX1XtgWB40M63nDvLSjuxsCZbV1Y9zd4qqGVblF6-rKltJUBr4fbipdHohKItL3fiUR91YDiznB-KClYkfW8vSqj_JZnU07IN3cV1uwY4FKdZxEzG4IOj5-WuPPdYL6RLL7-_a_bWru2TU6fTNJ5VAE6P4q3F7oYh3Sq8VGkbYRCII-bddmae6gyArInxlPSACz9FqIgTnDKTymkpIJipLzafW4bOHkNU8Q5KehJJr48F8B_Rxqe0CoCgp1RFNh8CCmzfpeARn2-x0K9RTjDpk5Sa_kRdC8WCw.jpg"
         }
       ]
     },
@@ -169,7 +133,7 @@
       "date": "2026-12-02T10:09:21Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 26400,
+      "views": 27600,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -187,7 +151,7 @@
       "date": "2026-12-02T11:01:51Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 27300,
+      "views": 28700,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -217,7 +181,7 @@
       "date": "2026-12-02T21:04:52Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 26100,
+      "views": 28000,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -225,7 +189,7 @@
       "media": [
         {
           "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/FIEasxL_zTTlULL7pmNQh60cCqKOwQ5sC4VvghEvghcGNGQwkPznbHUZMgxHpwpAbE-A1Qit5v8jCUUMXNHUkau5gkvwP5z0vBVPO5Olj2PN4nxN9m6NO88JsOctH6Y2r-tPGpWRxHR46IoRZ5swdvj9vxDx3jWhaxE9UB08peK4OPEvR3wHLq6I_dVMS8wtwmHMG3pQP15ujb2-Puxu0uu4uKkLnvkba-nSolmvdBSMnXycXZ7uhLcguikPPgSI02r59K6oz7GBWcqUKS49cHUI3Wc_vmAxuT2m-CHb1ighiTlIdj4e6JAE1-ZcL9y5JB-okPR4jZ7my8-34JqH3Q.jpg"
+          "url": "https://cdn1.telesco.pe/file/IEXkLbkVTid9-uziwB7z8xXF-AYrxJsrzjk1oEzrBBGYVQRkEYr6JZobR_CEUV0JUzE6DecgXO7CW67UNcv6T6qER5fLQ4uLoaNuGl_chgMA-GxVKc604vNOQH8sOM8qtO3RMXsUFgg0e7RpwVr6mHk1x0WXRr8EeswobeEcxP1spN7TdRjh6zS00qxv4R5z31jFNYqmmDyQqJZDnyy2fw9MkjkFTGd45gWe2V-VYLXrZX8wDRYmxuyMqmHlvltjBEraL8mDzOfLpjGZtJhc6bMmOldgMa8b3oHxOyjwhlJXAuVZDburNukWDXrTf2fQWOCPVOSjFaZdYJmQg1QqkA.jpg"
         }
       ]
     },
@@ -235,7 +199,7 @@
       "date": "2026-12-04T08:36:15Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 18200,
+      "views": 22500,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -254,7 +218,7 @@
       "date": "2026-12-04T09:11:56Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 18300,
+      "views": 23800,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -272,7 +236,7 @@
       "date": "2026-12-04T14:08:20Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 13200,
+      "views": 20900,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -284,7 +248,7 @@
       "date": "2026-12-04T14:10:00Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 13100,
+      "views": 21600,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -296,7 +260,7 @@
       "date": "2026-12-04T14:43:33Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 11200,
+      "views": 21700,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -314,11 +278,47 @@
       "date": "2026-12-04T15:15:34Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 8610,
+      "views": 20900,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
       "sender_name": "Matin SenPai"
+    },
+    {
+      "id": 6036,
+      "message": "بچه‌ها مراقب باشید من به اسم سنپای فروشگاه اکانت و... ندارما",
+      "date": "2026-12-04T20:42:46Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 15900,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Matin SenPai",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://cdn1.telesco.pe/file/B36Ygqh2M8SRAIS5CwozIb1rvkCYKkqdgs-4djRwK2TPvp1ApELR_C46xCxgeZUwvLlJ_yjv5xF0ljuG-f9_7G6TWNJZM4Aerxm-1tyoFnnu4nQtozRc_NFEJG0KSgD05H7DWwhcFyUzo05rZP_-QZyNV01wdNqo8MFf6xhyqn787qHRkNY6hg3gOGYl0ybnhzPUIWCU5M4IzE69AMByYjeAsVlV-hLxX8FTSfepjt6qn_QLVWUEeJxihQL43hEvmSvhItaBVh8kZjVbhgCgT9GFNDDHnoYHePidrsKgoLYia2Uaghh7UW8_veXVa5bzmtH_eSNbTKl9f8Rk5ampeg.jpg"
+        }
+      ]
+    },
+    {
+      "id": 6037,
+      "message": "بچه ها تو رو خدا\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F98AD.png\u0026#39;)\"\u003e\u003cb\u003e😭\u003c/b\u003e\u003c/i\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F98AD.png\u0026#39;)\"\u003e\u003cb\u003e😭\u003c/b\u003e\u003c/i\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F98AD.png\u0026#39;)\"\u003e\u003cb\u003e😭\u003c/b\u003e\u003c/i\u003e",
+      "date": "2026-12-04T21:13:57Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 13100,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Matin SenPai",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://cdn1.telesco.pe/file/mp2FdPZE3mSqBC6BMYu95163nlWNef02-CtD9RS_qfs2ar4Ss4WJonFAzdGSKvpQXrEx6YDtoSckZtBJ-UObBgcaIc599KTGrnuT3EVcpXmFr2Rr7nvaM4SrS_1Y9bKshc_cc2qtV9JIjT6wuy-g9iD3Lii6ab-S5AXOXYa0NXolmMDRWTD1wipbzuHBMesFEEklZsL8Kr8ySy1UcBZC_K7KQS7C2LbvxCIIpnSAFdtCRWnQE8n1kZQ5kzCwivY5h_6PFzYk1D8pZzqxWdYlXsptkYXuf9qpj5aaQWEcA-NcyhisXCAmmz-A-DzvH0pcf8psAecf1fK3CUDNRWWWzQ.jpg"
+        }
+      ]
     }
   ],
   "last_updated": 0
