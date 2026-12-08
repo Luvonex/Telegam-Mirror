@@ -8,67 +8,12 @@
   },
   "posts": [
     {
-      "id": 6029,
-      "message": "\u003cb\u003eگوگل دیپ‌مایند CellGemma رو داده بیرون؛ مدلی که واکنش سلول به دارو رو پیش‌بینی می‌کنه\u003c/b\u003e\u003cbr/\u003e\u003cbr/\u003eمدل CellGemma دیپ‌مایند اومده تا واکنش سلول‌های انسانی به دارو رو پیش‌بینی کنه؛ یعنی هزاران استراتژی درمانی رو مجازی تست می‌کنه، قبل از اینکه دارو اصلا بره توی آزمایشگاه. روی معماری Gemma 4 E4B ساخته شده و نزدیک ۲۰ هزار توکن مخصوص ژن‌های انسانی داره، پس هر سلول رو مثل یه جمله از ژن‌های فعالش می‌خونه. توی مطالعه خودشون تنها مدلی بوده که توی هر ۳۲ تا ارزیابی بنچمارک از میانگین جمعیت بهتر عمل کرده. ردپاش هم کوچیکه و روی یه کارت گرافیک معمولی اجرا می‌شه؛ مدل و کدش روی هاگینگ‌فیس به طور کامل هست.\u003cbr/\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5375129357373165375\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9497.png\u0026#39;)\"\u003e\u003cb\u003e🔗\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"https://deepmind.google/models/gemma/cellgemma/\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eمنبع\u003c/a\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5069150690295677651\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E29C89.png\u0026#39;)\"\u003e\u003cb\u003e✉️\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"http://t.me/MatinSenPaii\" target=\"_blank\" rel=\"noopener\"\u003et.me/MatinSenPaii\u003c/a\u003e",
-      "date": "2026-12-02T21:04:52Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 37400,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Matin SenPai",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/rUCjCOS8XUzRuAYax_TCKmdVzmCAKLRDuzvXWdCODV3IHE--5TMDEKDw6zArxx4-aUJ0SyKN83fmQJr4cT8A1gxY5H1X9_PXcxrHspyZA9C1_spMkDvgXYwOzJJNnoAtQiKwXaUjoF9XcF4MU_UbIGZ9xapgO55B32HWotM885llMBWOxXH7UyFNRTy0ympzpOR3NRijwmyFZ_WLpV9xbsSkYGzF-_f24SqYCmPMp7-m5OzffDbtahjT4GbMpz2c4A0XvpLdIzwUsSWJ-gs4S_hS0-HNsyY4MmbsYIGAWyJK3xfLrhY8m1AnQ8Oy2sE3lpSL02ep7r7JMyujFJTmsA.jpg"
-        }
-      ]
-    },
-    {
-      "id": 6030,
-      "message": "این رو با MiniMax M4 ساختم. روی MiniMax Code٬ با یه پرامپت:\u003cbr/\u003e\u003cblockquote\u003emake a dynamic 15-second motion graphics video that shows what an incredible motion designer you are, like it\u0026#39;s your showreel for a résumé. go all out.\u003c/blockquote\u003e\u003cbr/\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5069150690295677651\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E29C89.png\u0026#39;)\"\u003e\u003cb\u003e✉️\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"http://t.me/MatinSenPaii\" target=\"_blank\" rel=\"noopener\"\u003et.me/MatinSenPaii\u003c/a\u003e",
-      "date": "2026-12-04T08:36:15Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 28800,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Matin SenPai",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://cdn1.telesco.pe/file/jQ27tKnsmlrpckcLwlEPZ5jEmFpqUWkXMD_37E7TPXsHSGFsc3C7bdg0DH8iXfybXyBhFn2Cooo-OxNDt6wzxOGp7PB-v8hjygKe5e462IF10fDaQ4zkTxMZLaJMROg2yPlQkuF43az8RmAgM26bXSDVa2on4M3GYhYqaxXyAApjUZwvVSd2UCAiG2vY-7PmSijaLlMrAgyCtAXaoQM-Wrxn-lLbLpkTTeZfYoehwgGwyr6-6N3swVdIGbkLWeSb_cVie5MJVHd5UJ8xtk7GJvOHKevT94CWmmKKCQuUauC5ilTFMSQA6GjzmWw10bCNlDbGwPoBBfK8UNzTR2-NQw",
-          "width": 1920
-        }
-      ]
-    },
-    {
-      "id": 6031,
-      "message": "\u003cb\u003eميني‌مکس مدل M4 رو معرفی کرده؛ ۲٫۷۴ تریلیون پارامتر با کانتکست یک میلیون توکن\u003c/b\u003e\u003cbr/\u003e\u003cbr/\u003eميني‌مکس مدل M4 رو معرفی کرده؛ یه مدل اوپن ویت چندوجهی با ۲٫۷۴ تریلیون پارامتر که فقط ۶۶ میلیاردش سر هر توکن فعاله، و کانتکستش یک میلیون توکنه.\u003cbr/\u003e\u003cbr/\u003eبه گفته خودشون روی تسک‌های کدنویسی و ایجنتی طولانی‌مدت جلوتر از مدل‌های اوپن ویت دیگه‌ست، و حافظه KV رو هم مستقیم روی SSD می‌ریزه تا کانتکست طولانی سنگین نشه.\u003cbr/\u003e\u003cbr/\u003eوزن‌ها هنوز نیومده؛ خودشون گفتن به‌زودی منتشر می‌شه.\u003cbr/\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5375129357373165375\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9497.png\u0026#39;)\"\u003e\u003cb\u003e🔗\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"https://github.com/MiniMax-AI/MiniMax-M4\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eمنبع\u003c/a\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5069150690295677651\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E29C89.png\u0026#39;)\"\u003e\u003cb\u003e✉️\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"http://t.me/MatinSenPaii\" target=\"_blank\" rel=\"noopener\"\u003et.me/MatinSenPaii\u003c/a\u003e",
-      "date": "2026-12-04T09:11:56Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 32600,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Matin SenPai",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/OG9wgRzdznEfQZd-ue0tNoTTe9F5O1MI61kTFnSUc8nDko4Z_FxNwyOBN0hUUuvYCVO1yWMXrVdQ6CdVt4O0oQ-S821pE8tus0APoB1QcqrnQNsIaHJtQ9ZXlu-D2bDShkEjojtI50mjVXnDu2Jb9ymxskCTl9RXPQS1YgMRQHnE1cACG9J7IswlljuImUJ5std4UuYnDT9_yoBmNulcUe-OFarLkX4majhe_4WW8u97lNwiMLSqc0qygALRbziOOImmL5m9bDOfxzBIWUNH06XktqetVlIJepIOpvkA1VM2UGZsAFnYnMn7iU3RP2hOFtx5lUR2Vq-dbiLqGmJIYQ.jpg"
-        }
-      ]
-    },
-    {
       "id": 6032,
       "message": "کلاد برای خودش ترمینال و مرورگر باز میکنه خیلی وقته.\u003cbr/\u003eقرار بود LLM ها بیان توی IDEها٬ انگار IDEها اومدن توی نسخه دسکتاپ LLMها",
       "date": "2026-12-04T14:08:20Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 30400,
+      "views": 31400,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -80,7 +25,7 @@
       "date": "2026-12-04T14:10:00Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 31200,
+      "views": 32200,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -92,7 +37,7 @@
       "date": "2026-12-04T14:43:33Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 33300,
+      "views": 35100,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -100,7 +45,7 @@
       "media": [
         {
           "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/dnt-yj_7buotDltuCZCRITX-l32gL9j0esRftcNUy1_yKhU_Eu2LpNsYJYJofpzCT5O5D_8oqu8v8kS_6m6kB87-GDoH0S9pcULvMeJdptLZo9bGP36RE_LfoN1R5iGunharD1qheZH0o6iSU--wZllwtv9BRByJ0ElwRQ6mWvOEx9YMGfYqPqdDYHya9ZuQa6h_vZ4_VQ4HV4qrRvkmFseJhQ-pEqwC3z068IrUJO9Os4ZzYZTRa-cNN7SRZ7jDYBnpD91NkYIA5tYxH6WJ11wuvTzQXqmRYayDjzK4EDGKOAhzne-idBTjjWSyQ8Una9PcSE_LjC_aXpJ5cEKJ7A.jpg"
+          "url": "https://cdn1.telesco.pe/file/kR9RxZ9ClLhsMTJYqqU3G8NECNB0YpmeZ8grdcS_-Qba7rQZtpRN5R-Zc68qgpAoDRYzCM1oYoRynvD8oloAdgWH5gsOzFYsoWFHyRy8lbcrhwmeqlFz-l45Ff8G-v8cRZCZ-cW-D6nm4jW97klutbx9aL3OzGku8ygZPfOMxFPVIpAPnfYidAZ-YZFW4F3cipTJ0RIBHFEopN7sYl4IEqU6I5bVikEZYJQRsYsxlMflI9lKalcwQDahpkaKLW2lvfmRg_xXBBxV51Qg1GBsX8S_bXJVcxKZUWUXTkiGT78XJ6yLWT5zkPmOavOvgJv1mXDlHYQavt2kkgOzrpeKiw.jpg"
         }
       ]
     },
@@ -110,7 +55,7 @@
       "date": "2026-12-04T15:15:34Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 33400,
+      "views": 34700,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -122,7 +67,7 @@
       "date": "2026-12-04T20:42:46Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 34500,
+      "views": 35700,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -130,7 +75,7 @@
       "media": [
         {
           "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/J-IlBMVp-AWMG1lrVN1kA51icG0SVb3Phsc3TdEp4ldg7arL7Vckp7l1s_zgWm0nnMBBrckN7-yopF1M-P-DqIZBJuxvZloUkjgDcKHuVFc8TgPsgyn_zraGc0UqhCCF5hjJaUYh1D2bP5m1c55kDoJdOE9nUu9WsxILQvGFWDvU7EKx1PQdgP5a99fuO_mHj1bGQejPNUTlJCnr57v7mLy50nYSpNG3KVCu13AV-2T6MNg2pUJdAYMAX_iE2v5GR80TtLqgnjLQuIoSBzfyacK998uk9WNdJO5fF3HW7pIvxA71ZnQXyUJhdrnKJOM_Yk7bbTGcxJcrgGvXg7ouNQ.jpg"
+          "url": "https://cdn1.telesco.pe/file/WtUVqaTQqcgNVsyCF-7QU9kOhe72DihMFblku_0vveola29vnUJKq-UpHgdUwyMJgndl2X-2cWSmCLpWFEfo2xkERwLETG3xFG9G0qMjgcp5uAHDGXC2v_mLj9O_Onx66e1pgHuDIr6rDvsKr22_nx3S68Zj2-taG_HLUmWtuRyI4Pxoo9GircjHGGhLDCC3HBB6l6pW0qDgR3rBnWrG2wf3tE8lL-cHdHehsXn8qnfTgcg-b6BwO4TwC2dR79Mb_TragZ3IHU2n2PxIVQmIFSbEUT87l0Y0tiIQJWk7E9PXvUuXgBtRTc5YIV6PyBliofZSdDJRs3zQ01Knl1IKbA.jpg"
         }
       ]
     },
@@ -140,7 +85,7 @@
       "date": "2026-12-04T21:13:57Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 34300,
+      "views": 35400,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -148,7 +93,7 @@
       "media": [
         {
           "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/PkkpOGwhcacd6hM-5L8sM9opfYBY1sdoCm4Cc4xPIknz13TOW_EGf2PbNGS42Vno6ovjMFavFYySrYWWvjBasOBlwHXGXEQnc8jsOFqE5QDY_dmzJcOXd1M295iJIXEPIHdDB7Mt0rHoUem9XYtduaTJxCJSYEEGcPKgI17oTrvAaB55zwg0X9NZt6fRrJN95MNf2mPqbR2xEB4EKX2hULr-l3bGTnyew7wvNLGHKXg_40JthClyom_47tR04LVFxzNFxIQMuSCIV3_NDV1d5gzS3QI6rCVkbI6gM4-raqLpy32eSb8sDzORiSC9H3FLMiZmTiP3qJuK0gxwHcIXTw.jpg"
+          "url": "https://cdn1.telesco.pe/file/UF6wq9LdMz8n8CBEgB9yylSfodoFj154s7NDle4cuJS5bmJ-VCbLmZmFj-sf32DCX9TepNU0zFd5GK0ygOEiCPpZAFOqXs8tc-cVWaZ7Di1i7-q5U57zYdM6c2ojdR9IVhz55kQxKAUirrp_FqEJASjknq3Pr8tE_giJpvWYI9hC4xMK3DLJyvpr1NtKHj216ml4G8cWb8BtrvDsU8NzfDIkuURdshRovv5IWjHSM4MW11ofS_sAR9UhRxnZBDetjaTk7Ua4WAcmaAUOou7mmdQK2mWTg4rlets5ezc3nkLVETGJvC2YiqJhDmN60cxQqtqRWAY5euu9Pkueo2bM6w.jpg"
         }
       ]
     },
@@ -158,7 +103,7 @@
       "date": "2026-12-05T05:18:41Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 31700,
+      "views": 32900,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -176,7 +121,7 @@
       "date": "2026-12-05T16:15:57Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 31900,
+      "views": 33500,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -184,7 +129,7 @@
       "media": [
         {
           "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/Q6I_-vwei3r0ACqXsny-PDlAZRQnhnSrNHXcSGdtOOSlbMyvEp43H-A5VWh3pSLVeuAnBMM70PgqOxHU0FLcteGBkASgAyAkpxzZmop9wA2C57pZJuOzdgc48L-wVredp2dCh5TTcx10VlItJ4rhLj5Qj5JDwAk5iZ24lI0j_SVx4eVuFPnunuKmchRgH7OJPJ1NlnyN80bR4uNCp6kgc0d6p48a3zB0zyJnmpeuYVD5Y3-F7LqTF5d3veDhqpbRuCxOil-h2dLX-jZSvEZPZWYTpr3VMC8ljCmBgT56DMxFzIALwX9tW3VYxifrd-Rvqv_9O6tnfDnlkxyy1GWqFw.jpg"
+          "url": "https://cdn1.telesco.pe/file/iKkKtgyFLMhWlQd-0Y5qYg25QnwQ8M8G1Ys-5kGynIBJ-ZIkp0zk6cmGlS3h1xnV-SVvwO7sb322qEtvsTmZgH_hBk4-kEHl8U4yrTwywvVCplkWPQS9mdmFtdeDkpuqWW8cTZwKk1745IbqX1UUDgUCwdY6AiUG-m0RWUxdOiI8jGMFkkqYvD7pXh3B2CA4pJtEdGMC-dx0-c0CO6jWUCTzSXOWDgy9TSFhqOMP1rEBHZRVUwfu084ECo8N35QhyAvWkDzDMEQlA9BEunRSZtDjDWuGh7yeXp9c3lkNvsJxR8-FlaUq19sHfhFo8UVJ8vCFVqqeB2fHiCwkQO-ONg.jpg"
         }
       ]
     },
@@ -194,7 +139,7 @@
       "date": "2026-12-05T21:25:40Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 29400,
+      "views": 30900,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -202,7 +147,7 @@
       "media": [
         {
           "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/kQH9icR3U51BHUb7CnjqJt8gxKfiM4ZPc97M9UsF8Mdm6CBNUPxPL7oaniQ07IBApFaX2CLCQ4TNyGeEUEPMtQ63kzg2N4275v_TNmh84QfgpL9RsiXsWjxv20O0Ad70mdPmdvr8vWvIJmyEj0KgQe3V46OLrkKEGI8ov5pVimIZ3TYilOXImMVh6CU7l1cvtf68ckxfG8gIsH8tQxunXwwu09pWyUgmilOEnNZNjIsnwh1mZAJea4HoY3FTTkMXiRKx1W979KRejP60u-BkyaDPPk0NxfjVBbao74uW1fDWTow6cNF6qEqFr4jRIIl5J40Y49iz1CnpD7cBh3uDqA.jpg"
+          "url": "https://cdn1.telesco.pe/file/hF_X1G1Wkvjsm5glgWl__2nTlVFdAPHB6JQZ0XJy0LG9qp8LlQhWqoqoa-AaXdk87Gf4y5-9O335iwrmlGT7Hw0nh_QAZeiVNdEppXdVDtJtPZmIsxZ8t7Zhj_TuFcAn04ZwDO9dHcvho8gtJtsgQi4kPKscBr39flPHd3QEwNzrNhMHAvy9P67zPnuBHBcX477-z_WuikpAQYSloTNlb4zcZ-6RkXvy8dwzP3I6ExiB02NP78o1lLdePjOch_KTjjpazfK8-yMSszyBBvUAiAcjpdXQrdEMgutKrxsyiaLuz7GeB6Z5kQqc2gaugr_ncJ_6cKshUmn8nz15xsxWUg.jpg"
         }
       ]
     },
@@ -212,7 +157,7 @@
       "date": "2026-12-06T10:06:13Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 25200,
+      "views": 27700,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -224,7 +169,7 @@
       "date": "2026-12-06T10:20:19Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 25300,
+      "views": 28000,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -242,7 +187,7 @@
       "date": "2026-12-06T20:23:21Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 22300,
+      "views": 26800,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -250,11 +195,11 @@
       "media": [
         {
           "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/tubV6r_lWq00XwjGQ4VMF6PN9ZOZyOXVFCjAq1m9ufudiEMti-5ZZWkZHz93UQh5g0CAGxQK6WP9ztMI-cu0ia2FTHYsZf8qk4fm6xPH7Y0Kk_sPibVEfVTDSvOR557YvB5IVRK7IHiHQxOZZTo3NIKY2-ZE_NtyvOIuiAzmmIymEhke-DEBpZeFNiWtG41HAWZURnSpp3MGqoyrJ1IldW5lozZpQQxvu2_gcKBagDwZFfedvjAHA9C549PpanvezFdv03aBavSBHYeUQjWpdttLj57ig1YT3UyOLmSoKPDy_82-RLklsTFGfaW038Z14V9Wo8cAu2YSmR54MN6Zlg.jpg"
+          "url": "https://cdn1.telesco.pe/file/NW8KeRVGz26rgIkAJQpA8mlRVtvX1KABXjISK3FUElLPEdzPBI_p9uW533Vn88ADh91yNyC9W5YRmEmiTch2OSgTrjCo-z1V46mLNZVNd_Sg8mIzgYwCdzY5x2NIETfw4eNYn3pVSw9xVcIJ_ROnVofNYroV6GKzBy04dEdcRmQIgEpevA-Dp_P_49UZxv4kLwMN6X6AYBBUcdCCUo0_BxWGJiOjoftfu3OGjVWOOFEbAoZeoS3PJRfn4_Tnsb62FM8VQPfsnIQUUjKcNstFORwrrK4mMJlIwziKJUtGXQZgKCYGAJKgjUHnAUpElzm7JZ3lur5Lgcu-E-dzaRr23Q.jpg"
         },
         {
           "type": "video",
-          "url": "https://cdn1.telesco.pe/file/TlQmmqiyKcI7n06gVHagJ0KwTg_x9JBG5RFNlwmDj3EGjIklKbAgxK3Ux1qU7xwqt8ZV_JdEBjAOn6Dk_4GouuUuo8XrgMwNTjYAZAJOi9TrAH7vdzD-qy9bMfNOUJdqP6_OmHzaHAue0K1I0FosOjQZ4dgOL7nTwunhsyc2XD_HeIoTKNPzBDp8XSqfpHK8gVlxlDNJKMMnZsl-ZlBDUKNH1S8Mqb_YXleDG-36vDBbFQU_kXEqHEeeCLM00-KmBjSLSk8Osl_2loutdG2kRPINDFedwPI98Eqdv06d26vVKw8nQgWOZ1hzp1LLwuow7IEgVv_QfNMVxGob3euiKQ"
+          "url": "https://cdn1.telesco.pe/file/lN-VR9gAkapPU49-jthF6k256fW6DFVzD2aIOERfs3LGmmsZJNrLRvC7JhKIRH06L5VI4ahVJ62FL12xh5Gmn6A7eMLhO87WMJVyb6nYVgKHO84G8eOdPZCY6IEkVmlDBBCgc3rAeGHF-EcqAjQpYhW8oVYfCiXkkEojubdfc2Z3EoDJuciFjsWblQT6Qf-SS_RAaOyCcJrgekH9d5t7fd7HMFKaFWKCRcRTHg9U3QLyDuenSzTGZtNr4F9C49aQUFU8Zhb--39mVGt4-BMOk3IycMMl1HLeS6K4fozfn8sV-nTuklcssfeo6dbm6QeH7SnRGvtzhyJQg3CJTwUyDg"
         }
       ]
     },
@@ -264,7 +209,7 @@
       "date": "2026-12-07T05:39:04Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 15200,
+      "views": 20500,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -276,7 +221,7 @@
       "date": "2026-12-07T07:01:02Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 16500,
+      "views": 24100,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -294,7 +239,7 @@
       "date": "2026-12-07T10:41:51Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 12500,
+      "views": 25100,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -312,11 +257,60 @@
       "date": "2026-12-07T10:41:58Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 12700,
+      "views": 25800,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
       "sender_name": "Matin SenPai"
+    },
+    {
+      "id": 6049,
+      "message": "این اتفاق برای من افتاد. شاید یکی از نمونه‌هایی باشم که واقعا از این رو به اون رو شدم. من بعد از آشنا شدن با پارتنرم، طی یه فرآیند زمان‌بر، عملا از لحاظ شخصیتی نجات پیدا کردم. تصمیم گرفتم خودم رو پیدا کنم، انسانیت رو بفهمم و شخصیتم رو صیقل بدم",
+      "date": "2026-12-07T16:22:55Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 17500,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Matin SenPai"
+    },
+    {
+      "id": 6050,
+      "message": "\u003cb\u003eیه ویدئوی تکامل که هر فریمش با Claude Code کشیده شده، بدون مدل ویدئویی\u003c/b\u003e\u003cbr/\u003e\u003cbr/\u003eیه ویدئوی کوتاه درباره تکامل توی ردیت گذاشته شده که هیچ مدل ویدئویی توش به کار نرفته؛ کلاد کد یه صحنه سه‌بعدی معمولی Three.js ساخته و فریم‌به‌فریم رندرش کرده. داستانش یه حوضچه‌ست و چهار تا شنا:\u003cbr/\u003eهر دور شناگر یه حیوون جلوتره، از ماهی باله‌گوشتی تا Tiktaalik و Ichthyostega و Whatcheeria، و هر بار یه کم بیشتر از آب بیرون میاد؛ در مجموع حدود ۵۰ میلیون سال.\u003cbr/\u003e\u003cbr/\u003eمدل‌های حیوون‌ها از Tripo، صداها از ElevenLabs و موزیک از Suno اومده. هر فریم حدود ۱۴ ثانیه رندر می‌گرفته و موج‌ها دقیقا هر ۴۸ ثانیه تکرار می‌شن. نویسنده می‌گه پنج نسخه ساخته تا پاشش آب شبیه آب بشه، نه یخ و برف؛ بیشتر توکن‌ها هم سر همین بازبینی فریم‌ها رفته.\u003cbr/\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5375129357373165375\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9497.png\u0026#39;)\"\u003e\u003cb\u003e🔗\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"https://www.reddit.com/r/ClaudeAI/comments/1yenrrl/i_made_this_video_with_claude_code_no_video/\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eمنبع\u003c/a\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5069150690295677651\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E29C89.png\u0026#39;)\"\u003e\u003cb\u003e✉️\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"http://t.me/MatinSenPaii\" target=\"_blank\" rel=\"noopener\"\u003et.me/MatinSenPaii\u003c/a\u003e",
+      "date": "2026-12-07T18:02:45Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 14900,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Matin SenPai",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://cdn1.telesco.pe/file/gAWB9-YFh-XCiUUoBAPPJU2R7HfoaYw3RoQDX9Axz4lfao3TOwJh3LyIt7YS8ZD7Xfwelg7gPmVIjh380RVpvobZ4M-52sghXMV_dDQJ7BDpNI-tekpwDZTEQGh4nWIJbX2TKXPCNbYvvGDwDcqJHFH06vyHoUrNj3erYLRn5DXWX3FCXheHXFPHlVrAuYhlYPSFNbHMh9hIhAxVT9jcbORtSl_Z3sD6OWWnIfDNYZVtRsX_T205GE6xmcnv3dnIocMt0--3kpTI3mEcECzUYC-aK8CBhT8UGZJE76TVoqYl3BhUDEjBKvsZgHW7lY-1RbiP48_z9cPCmN-TRL70Gw",
+          "width": 720
+        }
+      ]
+    },
+    {
+      "id": 6051,
+      "message": "چیز باحالی دارم می‌ذارم توییتر. می‌تونید دنبال کنید:\u003cbr/\u003e\u003ca href=\"https://x.com/MatinSenPai/status/2130024506840203439\" target=\"_blank\" rel=\"noopener\"\u003ehttps://x.com/MatinSenPai/status/2130024506840203439\u003c/a\u003e",
+      "date": "2026-12-07T19:42:44Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 10800,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Matin SenPai",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://cdn1.telesco.pe/file/GpyOoX4uM-sMQWs5OVwo4Nfe29lDIfktIreKQQU2xV_xgPzHREVvdPJO5sqQBsCfXik4n0SpmkvJkN24Y7Uay2vlONxL1fixAA4bSz_onxapw0xGeE441_aRTMnVRM8V0BcOdq_mf4FHw28ty00QAUQ5M7G_pLi_c2_KCy4h4_OHqWqv3G8Q3-gT4veeKydTqK0oD9FsGqzxAc7_p92VtA1LPEYe0LGbsMk6-ycneBBXtmZF3pGUcPR0dRq7rKVH7OjMTZZP1vyJUutlfugxtSAD9F33s0YzCE4VaGoK1yfiimGQCuhVCQpGPyDAIjym5OhFq7vJwBR7huhEOqEZuA.jpg"
+        }
+      ]
     }
   ],
   "last_updated": 0
