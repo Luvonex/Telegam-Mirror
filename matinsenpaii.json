@@ -3,194 +3,17 @@
     "id": 0,
     "title": "Matin SenPai",
     "username": "matinsenpaii",
-    "photo_url": "https://cdn1.telesco.pe/file/DqLaNxF-9GhIpBAzKIwb_1kuEERf0i_88zLre3TbUingD32RTl8YKy3OyRm-0mma2m5obyl43N6NWKfD-9JIVfXi8X0hU5I62n91LjvZEtfXKH3pjcMG7cSwJLozpu0EHlad_s_BcMtpAPhreAIeVpCbGtqx2-ppFgWgAM2Tw6roRut3cUDFMbQ3ulxQ4eVFm_G2rprgXLmqLlIdntBkVPCSKSUMV9dSogr_9rlyifCpOMN8BTceDETVcAn0YsyDoXBv2b7pBvXUx4qgJPbHwmCqxOxvdLI7wr_pJf_BA1p_p7fTUVxyua3JfYpsB97rXkFrQ2ZkMD7okK2wKh48wA.jpg",
+    "photo_url": "https://cdn1.telesco.pe/file/hK2rPDIMRL7ruRsGUTgGsLNfziiWGOYH7eqqu1EjarUAQsSvg02eN76yJnQ5rFEu01vm6kOC2DDWWiYoo3NSC4g_s96fY_hVj0XFIvnelPseP_fVuvCcTFDm8SRTkkVGU7RHUS6-gKhKmcrKeqyuTzXNCy6hG5Xx1uuKp9IOljgPrzgNGWRcK99mTsfuCpD476JjHtq9mAIECjNGAsMdF1TC6kM56z03tsH35NpzL3R4SQVb8V36rItbeY8W7tOV1xAV2h-ACydMdH5O1K7-EWUyKfOigIUeurimrgcf7mR0eL1Zvwe7MybPFD4--nBbsRwg8BioqBLaQIiPmiRePQ.jpg",
     "description": "متین هستم و کامپیوتر رو دوست دارم! در حال یادگیری هستم و چیزهایی که یاد میگیرم رو سعی میکنم به شما هم یاد بدم اگر به دردتون بخوره=)\n\nارتباط با من: https://linktr.ee/matinsenpai"
   },
   "posts": [
-    {
-      "id": 6054,
-      "message": "\u003cb\u003eگیت‌هاب Copilot Fusion رو پابلیک کرد؛ صدرنشین جدول ایجنت‌های کدنویسی شد با حدود یک‌سوم هزینه Claude Code\u003c/b\u003e\u003cbr/\u003e\u003cbr/\u003eایجنت Copilot Fusion به‌جای اینکه کل جلسه رو به یه مدل بسپره، هر دور رو خودش امتیاز می‌ده و می‌فرسته سراغ مدلی که به درد همون قدم می‌خوره؛ یه مدل ارزون پیش‌نویس می‌ده، یه داور قضاوتش می‌کنه و اگه کم آورد می‌ره سراغ مدل قوی‌تر. سه سطح Standard و High و Max داره و Max بیشتر از ۱۵۰ تا پلن رو باز می‌کنه.\u003cbr/\u003e\u003cbr/\u003eتوی شاخص مستقل Artificial Analysis نسخه ۲٫۱ که با کلاینت عمومی خود ایجنت‌ها اجرا می‌شه، Fusion Max از بین ۱۷ تا ایجنت اول شده با امتیاز ۶۰ و ۴٫۱۳ دلار هزینه به‌ازای هر تسک؛ کلاد کد با Opus 5.5 روی حالت max امتیاز ۵۸ گرفته با ۱۲٫۶۱ دلار، یعنی حدود سه برابر گرون‌تر. روی Terminal-Bench 4.1 هم ۷۱٫۲٪ حل کرده، ۵٫۴ واحد بالاتر از Opus 5.5 و Fable 5.2.\u003cbr/\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5375129357373165375\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9497.png\u0026#39;)\"\u003e\u003cb\u003e🔗\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eمنبع\u003c/a\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5069150690295677651\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E29C89.png\u0026#39;)\"\u003e\u003cb\u003e✉️\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"http://t.me/MatinSenPaii\" target=\"_blank\" rel=\"noopener\"\u003et.me/MatinSenPaii\u003c/a\u003e",
-      "date": "2026-12-08T11:50:19Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 30500,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Matin SenPai",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/nUJQCkR3ujoEiKVBkCMP83znVYyG5kGGtN9U4CDZGbww0PfLx4ThHzfhMXoexx_tpYDAIMExt_kmOPr_FlzxYbbbCZityrfLSRUvHhznnF4chBiRVBfzNIEt5Gxf15TBnPrOKs0fEwXWfcOMV-Udmz6DjI8pgF_WagBqBpprnwV8Y9KOc3LfdbW4E1D0uuoUtArYq0XjoREcZDqaR4zQCgXwLDzyjG1uhWuMuwhHMcokqIY0aVHENxCGRMuTImfyLiBm0HZMR3YXhMiQt9cjTa9uaPyyyb9nPE3KmFkSBUBg7Y8FfcHbnXmKz8ZENBxlMFMc69La8Yhn1VUqvg3Rqg.jpg"
-        }
-      ]
-    },
-    {
-      "id": 6055,
-      "message": "آدم یه روز اخبارو چک نکنه از دنیا عقب میمونه",
-      "date": "2026-12-08T21:51:35Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 27700,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Matin SenPai",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/lABKOsMPMZCdr1y8Dkrr2fJ8xTLzBStPDdeKgKaxlXE5aSIFnKV2IjGgAKglMTXUGOO6zw83ftknZEUbYD_aNmxmw4hHao2Ls6ayJYph43WYeuUl7RkH3fNzbCjWwUmWtCsr6zCALWv0pwGpOzKOBLXLV6ixB4S3pFw2PjsyKoY8NN5BEViuJJsR82L77ISVLD-ezwGndRPtYsvUvcflQpd8nMxRoYxz7qoTcErtQ-qB80pHZKT_Z-6EKWIOlGx24gA3_CQH5rFy6gd7MUf41oVoGfizP7dHWcScl0R6L9HWRjKHZqh9PikiRiiZkQ4VkucJ8P21L9rk27J2a2k1FA.jpg"
-        }
-      ]
-    },
-    {
-      "id": 6056,
-      "message": "\u003cb\u003eگوگل دیپ‌مایند Nano Banana 3 رو معرفی کرد؛ دقیق‌ترین مدل تصویری‌شون تا به حال.\u003cbr/\u003e\u003c/b\u003e\u003cbr/\u003eNano Banana 3 برای ویرایش قدم‌به‌قدم عکس ساخته شده؛ می‌تونید یه سوژه رو از صحنه جدا کنید، صحنه رو لایه‌لایه بشکافید و پس‌زمینه شفاف بسازید.\u003cbr/\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5375129357373165375\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9497.png\u0026#39;)\"\u003e\u003cb\u003e🔗\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"https://x.com/GoogleDeepMind/status/2130347348953845824\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eمنبع\u003c/a\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5069150690295677651\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E29C89.png\u0026#39;)\"\u003e\u003cb\u003e✉️\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"http://t.me/MatinSenPaii\" target=\"_blank\" rel=\"noopener\"\u003et.me/MatinSenPaii\u003c/a\u003e",
-      "date": "2026-12-08T21:54:56Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 29200,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Matin SenPai",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://cdn1.telesco.pe/file/mjCmLKDV3eeKYJHwW-EKe3meUf2Y833-gzMJuekWdABCXUbXf8nZen7DduvKhxWVF4SvkgOgFv7n8CmqVWQGc3a6fDGLWKaVdjDcTEmQWmcE3sb-2zUtFkQJaWbDSkQh7Nw8_Rc0I6olugD3Ib8mmiwtGQiKYqsFxTcRm_94EogURZYi1jmjdy9uNgrr9VX-QlQ7OwEiF0dXnobLQy5mzn7YGSRuCiaBI37sQXqrNU5vvy7Xl8wELUGw0y0U8Kmlc2sIexzys2ghS_wBYyXmYsfyd_47YHzbbVjkc9mvel9v62vklPlsxsnJhs7teIUgsftcUyPi2ABrcA52MEj_mA",
-          "width": 1280
-        }
-      ]
-    },
-    {
-      "id": 6057,
-      "message": "ساخت قطعه سه‌بعدی با کد، بدون باز کردن Blender\u003cbr/\u003e\u003cbr/\u003eفرض کن یه پایه ساده می‌خوای که چهار تا جای پیچ داشته باشه. با Forma می‌تونی پایه رو به شکل یه جعبه تعریف کنی و با چند تا cut جای پیچ‌ها رو دربیاری. بعد اگه فاصله سوراخ‌ها عوض شد، عددها رو توی همون فایل تغییر می‌دی و دوباره خروجی می‌گیری.\u003cbr/\u003e\u003cbr/\u003eنسخه ۰.۴.۴ سوم دسامبر منتشر شد. نمونه Quickstart با npx از یه فایل سه تا خروجی می‌ده: مدل GLB، پیش‌نمایش PNG و نقشه SVG. خود ابزار متن‌بازه و این مثال روی سیستم خودت اجرا می‌شه؛ نه کارت گرافیک لازم داره، نه API پولی. اگه بخوای AI Agent هم ازش استفاده کنه، MCP داره، ولی برای امتحان کردنش لازم نیست.\u003cbr/\u003e\u003cbr/\u003eبه نظرم جذابیتش اینه که اندازه‌های قطعه توی Git قابل ریویو می‌شن. برای قطعه‌های هندسی ساده خوبه؛ قرار نیست جای Blender رو برای انیمیشن یا ساخت کاراکتر بگیره.\u003cbr/\u003e\u003cbr/\u003eنمونه‌ای که سه تا خروجی می‌ده:\u003cbr/\u003e\u003ca href=\"https://github.com/wrong-nebula/forma#quickstart\" target=\"_blank\" rel=\"noopener\"\u003ehttps://github.com/wrong-nebula/forma#quickstart\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003eتغییرات نسخه جدید:\u003cbr/\u003e\u003ca href=\"https://github.com/wrong-nebula/forma/releases/tag/v0.4.4\" target=\"_blank\" rel=\"noopener\"\u003ehttps://github.com/wrong-nebula/forma/releases/tag/v0.4.4\u003c/a\u003e",
-      "date": "2026-12-09T07:21:01Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 26700,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Matin SenPai",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://cdn4.telesco.pe/file/p22TdtOiyyxWAgqeVRiQYB1K8QXarNk8hOEOGDaeHuty3QHKlaWwDWKlyYfqr_5GzvxyrIqj0ilGnsl2vgsMSJ0y87asI_tSUJpc-TFNY9_LlHRnlnKbtX13vSHOoQYoSN1W2T0kt2XrPHayccpnWcs66X4O80W3GCXUPV0N-u3I7leQMjKg5NMKbldjaa7qzMQmNEX2C27ZpPC3ZPo9Z3rB0IQId29GP6u7xuEzvrf0I31A0Y0tEPaZLXunQOtes19_lfnGfh5h6m5n5w2xQcMEdPrP-Xnhl_EvSIrjGYVbKccuJa_X-GWiR1VaUjPndYhQ3iZbH0IODJy0yvlXLg.jpg"
-        }
-      ]
-    },
-    {
-      "id": 6058,
-      "message": "به به\u003cbr/\u003eبنازم متا\u003cbr/\u003eاگه درست باشه و قدرتش از دیپ‌سیک بیشتر باشه فوق‌العادست",
-      "date": "2026-12-09T16:52:28Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 24000,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Matin SenPai",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/nXayryGFwkD99Hvx7EubokhjUHGsivyK-nio35_NWSXF9CQ_Ttp5nEm4Ni3IZfqHv_J6s4QRP1Lxa9ed-5HddICr2ItiaDvx1m8Jf3XnVKrca4ieJNLG1ItTIq9WtgRobMSGEl6uqEXAmg8lubTYuJPePj48N1QuXpCi2Eyn7ubk4wsePN4jh0J9xIJ28Tnm6P9V-O1HxLKkDa-QeljfI996S3sTcAvmBv8PnkqfAmBM35S20JN_wRF_as8Yuxv3cx2uX1sJw4bOxu8mccPgvpDOm-10xrQHLf2z1DZGPDkIgVCu_3pxCT2AChTxhOHt72Qg78jGh-7tndq1UoQYHw.jpg"
-        }
-      ]
-    },
-    {
-      "id": 6059,
-      "message": "\u003ctg-emoji emoji-id=\"5330280024673101519\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F8DB7.png\u0026#39;)\"\u003e\u003cb\u003e🍷\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003eدرود به همه رفقا...\u003cbr/\u003eبا آپدیت \u003ca href=\"?q=%23%D9%81%DB%8C%D9%84%D8%AA%D8%B1%DB%8C%D9%86%DA%AF\"\u003e#فیلترینگ\u003c/a\u003e پروتوکل محبوب aether که میتونستید در اپ های محبوبی مثل pattng/Mahsang و... استفاده کنید دچار محدودیت شده و تنها روش دور زدن این محدودیت در این زمان عوض کردن SNI در خود کانفیگ هست.(طبق ویدیو میتونید عوض کنید)\u003cbr/\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5312536423851630001\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F92A1.png\u0026#39;)\"\u003e\u003cb\u003e💡\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003eتوضیحات مراحل داخل ویدیو:\u003cbr/\u003e\u003cbr/\u003e\u003cblockquote\u003eمرحله اول ساخت کانفیگ(aether)\u003cbr/\u003eمرحله دوم نام گذاری(دلخواه)\u003cbr/\u003eمرحله سوم پروتوکل(masque/http2)\u003cbr/\u003eمرحله چهارم عوض کردن sni(مهم)\u003cbr/\u003eمرحله پنجم تست پینگ و اتصال\u003cbr/\u003e\u003c/blockquote\u003e\u003ctg-emoji emoji-id=\"6100657257605763582\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9497.png\u0026#39;)\"\u003e\u003cb\u003e🔗\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003eلیست sni های متصل بروز میشود:(روی تک تک کلید کنید کپی میشه)\u003cbr/\u003e\u003cbr/\u003e\u003ccode\u003echatgpt.com\u003c/code\u003e\u003cbr/\u003ewww.\u003ccode\u003echatgpt.com\u003c/code\u003e\u003cbr/\u003e\u003ccode\u003echat.openai.com\u003c/code\u003e\u003cbr/\u003ews.\u003ccode\u003echatgpt.com\u003c/code\u003e\u003cbr/\u003eandroid.\u003ccode\u003echat.openai.com\u003c/code\u003e\u003cbr/\u003e\u003ccode\u003etcr9i.chat.openai.com\u003c/code\u003e\u003cbr/\u003e\u003ccode\u003echess.com\u003c/code\u003e\u003cbr/\u003e\u003ccode\u003ecloudflareinsights.com\u003c/code\u003e\u003cbr/\u003e\u003ccode\u003egrok.com\u003c/code\u003e\u003cbr/\u003e\u003ccode\u003eelsevier.com\u003c/code\u003e\u003cbr/\u003e\u003ccode\u003eqaraati.ir\u003c/code\u003e\u003cbr/\u003e\u003ccode\u003eiranva.ir\u003c/code\u003e\u003cbr/\u003e\u003ccode\u003eapp.hubspot.com\u003c/code\u003e\u003cbr/\u003e\u003ccode\u003emasterwow.ir\u003c/code\u003e\u003cbr/\u003e\u003ccode\u003eilovepdf.com\u003c/code\u003e\u003cbr/\u003e\u003ccode\u003etgju.org\u003c/code\u003e\u003cbr/\u003e\u003ccode\u003ehcaptcha.com\u003c/code\u003e\u003cbr/\u003e\u003ccode\u003egithub.com\u003c/code\u003e \u003cbr/\u003e\u003ccode\u003esciencedirect.com\u003c/code\u003e\u003cbr/\u003e\u003ccode\u003eelsevier.com\u003c/code\u003e\u003cbr/\u003e\u003ccode\u003eresearchgate.net\u003c/code\u003e\u003cbr/\u003e\u003ccode\u003ehyundai.com\u003c/code\u003e\u003cbr/\u003e\u003ccode\u003everizon.com\u003c/code\u003e\u003cbr/\u003e\u003ccode\u003escopus.com\u003c/code\u003e\u003cbr/\u003e\u003ccode\u003esourceforge.net\u003c/code\u003e\u003cbr/\u003e\u003ccode\u003espeedtest.net\u003c/code\u003e\u003cbr/\u003e\u003ccode\u003enpmjs.com\u003c/code\u003e\u003cbr/\u003e\u003ccode\u003etandfonline.com\u003c/code\u003e\u003cbr/\u003e\u003ccode\u003espeedtest.org\u003c/code\u003e\u003cbr/\u003e\u003ccode\u003eqaraati.ir\u003c/code\u003e\u003cbr/\u003e\u003ccode\u003eiranva.ir\u003c/code\u003e\u003cbr/\u003e\u003ccode\u003eyahoo.com\u003c/code\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cbr/\u003eنمونه های \u003ca href=\"?q=%23%DA%A9%D8%A7%D9%86%D9%81%DB%8C%DA%AF\"\u003e#کانفیگ\u003c/a\u003e با تنظیمات اعمال شده:(میتونید استفاده کنید)\u003cbr/\u003e\u003cbr/\u003e\u003cpre\u003eaether://?protocol=masque\u0026amp;scan=balanced\u0026amp;ip=v4\u0026amp;transport=h2\u0026amp;sni=openai.com\u0026amp;fingerprint=firefox#%DB%8C%DA%A9%20%D9%86%D8%A7%D9%85%20%D8%AF%D9%84%D8%AE%D9%88%D8%A7%D9%87%20%D8%A8%D8%B2%D8%A7%D8%B1%DB%8C%D8%AF\u003c/pre\u003e\u003cbr/\u003e\u003cpre\u003eaether://162.159.198.75:443?protocol=masque\u0026amp;scan=balanced\u0026amp;ip=both\u0026amp;transport=h2\u0026amp;fingerprint=firefox\u0026amp;masque_sni=chatgpt.com#Aether%20%3E%20masq\u003c/pre\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"6190431999761588564\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F93B1.png\u0026#39;)\"\u003e\u003cb\u003e📱\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e\u003ca href=\"https://github.com/patterniha/PattNG/releases/tag/2.4.5-P80\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eدانلود آخرین نسخه برنامه(گیتهاب)\u003cbr/\u003e\u003c/a\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"6190208266325205456\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9982.png\u0026#39;)\"\u003e\u003cb\u003e🙂\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e\u003ca href=\"https://t.me/xsdown/14\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eدانلود اخرین نسخه از تلگرام\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003eنکته مهم:حتما sni رو تغییر بدید اگر حالت پیش فرض براتون کار میکنه نشون دهنده فعال بودن ipv6 در نت شماست که نیازی به این تغییرات نیست همچنین نوع ادیت کردن sni در هر اپلیکیشن متفاوته ولی همه پشتیبانی میکنن و مثل همیشه این روش کاملا \u003ca href=\"?q=%23%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86\"\u003e#رایگان\u003c/a\u003e هست و کمتر از ۳۰ ثانیه میتونید خودتون و خانواده خودتون رو به اینترنت آزاد متصل کنید\u003ctg-emoji emoji-id=\"5377498341074542641\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E280BC.png\u0026#39;)\"\u003e\u003cb\u003e‼️\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e\u003cbr/\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5449455694870748968\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9293.png\u0026#39;)\"\u003e\u003cb\u003e💓\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003eبا تشکر از:\u003cbr/\u003e\u003ca href=\"https://t.me/patterniha\" target=\"_blank\"\u003e@patterniha\u003c/a\u003e\u003cbr/\u003e\u003ca href=\"https://t.me/CluvexStudio\" target=\"_blank\"\u003e@CluvexStudio\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cbr/\u003e\u003ca href=\"https://t.me/xsfilterrnet\" target=\"_blank\"\u003e@xsfilterrnet\u003c/a\u003e \u003ctg-emoji emoji-id=\"6190717907144549033\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9982.png\u0026#39;)\"\u003e\u003cb\u003e🙂\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e",
-      "date": "2026-12-09T18:21:41Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 21000,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Matin SenPai",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://cdn4.telesco.pe/file/t3fi9YBi23iWiULI2rGAbub0BQJ89Exs5iSstypXS6xDVZ_Ib9_wBMzXJTZDW-uCKn3-AoAHp0qYBr8yDTceYAV8BT9toelU_rJ-vMPHilxH2HQRqKZaGgQnTsp6ahzAkSQIOA4-Zes47uMcHwqiTBSwJk-ekHzNGkBqGB-XISYHmyYPpAuLxp_tnAcDGhztLuqGnBiduU_z54EfpHWVN1-iwOwBk5QbJyLR1HfgBPQJ0_Wr80pl9KHlT_FPy7jDAunPEH6WbuL5cQrsogSfUTm3R5VBx_KLuAWJrlIwuTPrRpojNHFypKmHLpzInMNL1yvFYufryqJUQ78q-XbZ_g",
-          "width": 390
-        }
-      ]
-    },
-    {
-      "id": 6060,
-      "message": "\u003cb\u003ePattNG v2.4.5-P81\u003c/b\u003e:\u003cbr/\u003e\u003ca href=\"https://github.com/patterniha/PattNG\" target=\"_blank\" rel=\"noopener\"\u003ehttps://github.com/patterniha/PattNG\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cb\u003ePattN v8.0.3-P48\u003c/b\u003e:\u003cbr/\u003e\u003ca href=\"https://github.com/patterniha/PattN\" target=\"_blank\" rel=\"noopener\"\u003ehttps://github.com/patterniha/PattN\u003c/a\u003e",
-      "date": "2026-12-09T18:29:02Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 20000,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Matin SenPai"
-    },
-    {
-      "id": 6061,
-      "message": "\u003cb\u003eهرمس ایجنت از بتا بیرون اومد؛ نسخه 1.0.0 رسید\u003c/b\u003e\u003cbr/\u003e\u003cbr/\u003eNous Research نسخه 1.0.0 هرمس ایجنت رو منتشر کرد؛ بزرگ‌ترین بازطراحی کاربری‌ش تا حالا. دسکتاپ و وب‌اپ تازه حالا با ماشین لوکال، سرورهای ریموت و هرمس کلاد یه اکوسیستم یکپارچه‌ان.\u003cbr/\u003e\u003cbr/\u003eمهم‌ترین آپدیت‌ها:\u003cbr/\u003e1- چت گروهی چندماشینه\u003cbr/\u003e2- کش پرامپت که حدود ۱۵٪ هزینه API رو کم می‌کنه\u003cbr/\u003e3- دسترسی دسکتاپ با مجوز برای ایجنت‌های ریموت و کلاد\u003cbr/\u003e4- مهاجرت ایجنت از لوکال به کلاد\u003cbr/\u003e5- اینستالرهای تازه که آپدیت رو حدود ۵۰ برابر سریع‌تر می‌کنن (کاربرهای فعلی با نصب دوباره به آپدیت سریع می‌رسن)\u003cbr/\u003e\u003cbr/\u003eدانلودش رایگانه؛ پلن پولی هم یه ایجنت کلاد ۲۴ ساعته می‌ده که با یه کلیک راه می‌افته.\u003cbr/\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5375129357373165375\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9497.png\u0026#39;)\"\u003e\u003cb\u003e🔗\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"https://x.com/NousResearch/status/2130395444509323555\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eمنبع\u003c/a\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5069150690295677651\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E29C89.png\u0026#39;)\"\u003e\u003cb\u003e✉️\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"http://t.me/MatinSenPaii\" target=\"_blank\" rel=\"noopener\"\u003et.me/MatinSenPaii\u003c/a\u003e",
-      "date": "2026-12-09T20:36:02Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 27300,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Matin SenPai",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://cdn1.telesco.pe/file/WPWREkdeZ3XDfA0fWKDZRhPqX3ARvfuJpZfz9fZvEZcFgRn5mQZLZMIb9zkU9XxRYVGzrH6YB__oNsPOMI1m1CU2CB--mQpnUIx9AK0kQTuJ--NckT47MPQG6PEhQS_vKJrqoFljDAwf90lVHPcCosZNluqw8BDjWNFUvbwGa_aGKfYApeJpL5U3zNbPBzOmdfowowVOAcudtqrtQNdQyiMsn9DA0O2ZBMtXmcLzWa5vcELwadKC5eh9wamsyLt5Ladmo_xNlnXVPOt6CCzBESHmPkoC2xcFiJLQ_d0py6z_hQ4bT8crT3F73-Rt9d5eUedsSB6N3PvI_C3E3ZOiSg",
-          "width": 720
-        }
-      ]
-    },
-    {
-      "id": 6062,
-      "message": "\u003cb\u003eکمپانی Anthropic استفاده از Claude برای شکستن رمزنگاری رو ممنوع کرد\u003c/b\u003e\u003cbr/\u003e\u003cbr/\u003eکمپانی Anthropic از امروز استفاده از Claude برای ساختن روش تازه برای شکستن رمزنگاری‌های پرکاربرد رو ممنوع کرده؛ یعنی دیگه نمی‌شه ازش خواست ریاضی پشت این رمزها رو حل کنه. فیلترها همین حالا روی Opus 5.5 و Fable 5.2 و Mythos 5.2 فعاله و به گفته خودشون زیر ۰٫۰۰۶ درصد نشست‌های Opus رو درگیر می‌کنه.\u003cbr/\u003e\u003cbr/\u003eماجرا از گزارش نیویورک تایمز شروع شد: مدل‌های آنتروپیک و اوپن‌ای‌آی یه ضعف توی رمزنگاری منحنی بیضوی پیدا کردن؛ همون رمزی که بیت‌کوین و بانک‌ها روش سوارن. ضعف رو آنتروپیک اکتبر پیدا کرده، اوپن‌ای‌آی نوامبر تکرارش کرده.\u003cbr/\u003e\u003cbr/\u003eخود آنتروپیک قبول داره فیلترها ممکنه تحقیق مجاز نظریه اعداد رو هم بگیرن؛ ولی اضافه کردن رمزنگاری به اپ و رفع باگ‌های موجود هنوز آزاده. هم‌زمان ریاضی‌دان خودشون ادعا کرده با کمک کلاد فرضیه ریمان رو حل کرده؛ ولی فعلا فقط ۴۱ تا فایل Lean داده که اثبات‌ها ناقصه.\u003cbr/\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5375129357373165375\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9497.png\u0026#39;)\"\u003e\u003cb\u003e🔗\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eمنبع\u003c/a\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5069150690295677651\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E29C89.png\u0026#39;)\"\u003e\u003cb\u003e✉️\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"http://t.me/MatinSenPaii\" target=\"_blank\" rel=\"noopener\"\u003et.me/MatinSenPaii\u003c/a\u003e",
-      "date": "2026-12-10T03:45:09Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 27800,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Matin SenPai",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/iE7HdIJXjaKy5BnmwaPXEUDbe3hTUSIAEG8ak4eKPdjpgONRc9P02IFogXAH9ksFC45gfqH5gh1Ud66TE0lIlpt5AJwB8GksQlpakLhRer_IG4QB14jEWm537YC2NquPJriRXvlfToJslTQEx_AnaDZsVUkGleVdYSFYZboIIaiTfsPKjvG21-0MVrO78lUJoCqRm4M9meV-gH5RPhN2TveBzPGpH-v8PP61YqCFeratX1NJmKPQfJdr1Wi-4KNsvcAoGbbm3dxR7lk__9glRSnBeMWJ0G7wZ1rkAoMRlKr_guBF2DuVAax6cqRSHcWjah5Ne45OK5LDzkx1pW3UZg.jpg"
-        }
-      ]
-    },
-    {
-      "id": 6063,
-      "message": "\u003cb\u003eیه شایعه توی توییتر ادعا می‌کنه دیپ‌سیک V5 داره روی چیپ‌های هواوی آموزش می‌بینه\u003c/b\u003e\u003cbr/\u003e\u003cbr/\u003eپست 0x0SojalSec می‌گه آموزش V5 تقریبا کاملا روی چیپ‌های Huawei Ascend 950DT انجام می‌شه و هیچ GPU انویدیایی توش دخیل نیست(کاری که مینی‌مکس کرده بود اخیرا). طبق همین ادعا:\u003cbr/\u003e\u003cbr/\u003e1- مدل حدود ۲ تریلیون پارامتره (از ۱٫۶ تریلیون بیشتر شده)\u003cbr/\u003e2- نسخه ۸ تریلیون پارامتری هم توی نقشه‌ی راهه\u003cbr/\u003e3- دیپ‌سیک کامل روی چیپ‌های Ascend 950DT رفته\u003cbr/\u003e4- لیانگ ون‌فنگ، بنیان‌گذار دیپ‌سیک، مقیاس‌پذیری روی سخت‌افزار هواوی رو یکی از بزرگ‌ترین شرط‌های شرکت دونسته\u003cbr/\u003e\u003cbr/\u003eدیپ‌سیک هنوز V5 رو رسما اعلام نکرده و هیچ‌کدوم از این‌ها تایید نشده؛ گزارش‌های معتبرتر می‌گن برنامه آموزش روی Ascend 950 برای ۲۰۲۷ـه.\u003cbr/\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5375129357373165375\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9497.png\u0026#39;)\"\u003e\u003cb\u003e🔗\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"https://modelbrief.app/deepseek-v5/\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eمنبع\u003c/a\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5069150690295677651\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E29C89.png\u0026#39;)\"\u003e\u003cb\u003e✉️\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"http://t.me/MatinSenPaii\" target=\"_blank\" rel=\"noopener\"\u003et.me/MatinSenPaii\u003c/a\u003e",
-      "date": "2026-12-10T10:46:40Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 26700,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Matin SenPai",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/ME00NkFCxSgyVRlNzdPKc_3LHU6FD6MsvyNjAaUOYHgu1sNlCqYE7DSU2TYfozG6h62L3vJJ4nOslSCiWhxcEIaCd5SDOLiyJ_Ly_bIiuD0tKiP0FjIkU_3lQepPAbFHI8TMPTsfQ-7ibK9GfDr9kNmbrsfL7a5cCUZLWya9Xf3YwtXNU5ObfbJk-ndP3Ch2psb4J6n49meONXNyMou-PsPSCokLk5ZU7ZaYzHsNF1iUupINzyIPPpTNROK9D6-jmqIGsX9Bh35y23qf5VIcxJn59kW1KDeg8wSEUvA0CBOCWeLGojrQyX-tNHouCOJPLj8xZ009WfEdfqshfoNJnw.jpg"
-        }
-      ]
-    },
     {
       "id": 6064,
       "message": "\u003cb\u003eرستم و دیو سپید رو با هوش مصنوعی ساختم | ۴۵ ثانیه، فقط با یک پرامپت\u003c/b\u003e\u003cbr/\u003e\u003cbr/\u003eهزار سال پیش فردوسی نبرد رستم و دیو سپید رو با کلمه‌ها نقاشی کرد. من خواستم ببینم می‌شه همین صحنه رو امروز با یه پرامپت ساخت یا نه.\u003cbr/\u003e\u003cbr/\u003eاین ویدیو با حمایت Higgsfield ساخته شده.\u003cbr/\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5071261477743100913\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F93B9.png\u0026#39;)\"\u003e\u003cb\u003e📹\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003eتماشا در یوتوب: \u003ca href=\"https://youtu.be/a4oSxnVQezg\" target=\"_blank\" rel=\"noopener\"\u003ehttps://youtu.be/a4oSxnVQezg\u003c/a\u003e",
       "date": "2026-12-11T15:22:52Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 17400,
+      "views": 23900,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -208,7 +31,7 @@
       "date": "2026-12-11T15:54:42Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 15400,
+      "views": 22600,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -220,7 +43,7 @@
       "date": "2026-12-11T15:54:58Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 15300,
+      "views": 22600,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -232,7 +55,7 @@
       "date": "2026-12-11T15:55:05Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 15100,
+      "views": 21900,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -244,7 +67,7 @@
       "date": "2026-12-11T15:55:16Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 15200,
+      "views": 21700,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -256,7 +79,7 @@
       "date": "2026-12-11T15:55:42Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 15200,
+      "views": 21500,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -268,7 +91,7 @@
       "date": "2026-12-11T15:56:01Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 15300,
+      "views": 21300,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -280,7 +103,7 @@
       "date": "2026-12-11T16:28:48Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 14300,
+      "views": 21900,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -298,7 +121,7 @@
       "date": "2026-12-11T18:31:39Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 10800,
+      "views": 21700,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -316,7 +139,7 @@
       "date": "2026-12-11T20:02:02Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 5940,
+      "views": 22000,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -325,6 +148,148 @@
         {
           "type": "photo",
           "url": "https://cdn1.telesco.pe/file/Kv8fwH7O0bXOrE0d9IetfU6MW5qb4ONTKHwIFXFCy9jacza6Sjx9i1qYYLHaDqjw24gh65RiAOlMQUWrdmMzYyB8UPbQ5qaJ4EoypRCmegXCP0QyWPNUEtf9-29HbkV-xjmGwa3kup4pZ1uSgP9K3kg_9armm91mSnfUW43WtbAxTG8KgLtkwmDR2xCjF59J9Nu_DssE9YE5ZwCP7S1xNXrOvHpQ4lSrc-9hWmpsj7MijTgY5986HKmNeY-u0wF6IRGAWJVvr-nIWcxYlvYckalhTArMv-AkH4G9wQWexxNiJ4RLcRtvBAEXN4-hBYX9rW3Va2ynjA-gmzjGxy3VDg.jpg"
+        }
+      ]
+    },
+    {
+      "id": 6074,
+      "message": "",
+      "date": "2026-12-11T22:06:02Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 19600,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Matin SenPai"
+    },
+    {
+      "id": 6075,
+      "message": "بریم ورژن جدید هرمس دسکتاپ رو نصب کنیم ببینیم چی به چیه\u003cbr/\u003eهمه گفتن فوق‌العاده شده و از خامی در اومده و مشکلاتش حل شده(همینطور حجمش هم 4 گیگ شده\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9882.png\u0026#39;)\"\u003e\u003cb\u003e😂\u003c/b\u003e\u003c/i\u003e)",
+      "date": "2026-12-11T22:18:06Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 19400,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Matin SenPai"
+    },
+    {
+      "id": 6076,
+      "message": "خب، روی مک حجمش 800 مگابایته",
+      "date": "2026-12-11T22:19:31Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 19900,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Matin SenPai"
+    },
+    {
+      "id": 6077,
+      "message": "طراحیش واقعا چشم‌نواز شده و خفن",
+      "date": "2026-12-11T22:33:35Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 19500,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Matin SenPai",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://cdn1.telesco.pe/file/nBt5vWiU8TAx5b_m1R741Iua_6t-Y1wbZvLodnsWGplu7FDjjSWg4N-7QpvmKLl64U38Fllq1SNk9slK9xCTilSLPt7WdNeomC-YdeSbwIbPu87mpmlP58LbHu5XjJ4Kv9wPNnftpa_TJ-Dd9_pJEIEB9IheJX2UWZCsK8k_uv-h_97y3uVgQqngQKgX1H9YegAfuA5BlcYzfk-5s15S9yk-sVZEABSFsnfXiLq_kNnZxbv-6tdFIU8dZR5-DD2entLdiuqIW6yB5_rRBHvStoBrAFCDEW9fkGB_JGI10r8yjEEckYq_hke6UBnhnimLsqDZF6JyRrv_sg87mpFtaQ.jpg"
+        }
+      ]
+    },
+    {
+      "id": 6078,
+      "message": "این وسط GPT 6.3 Astra هم اومده و باحاله",
+      "date": "2026-12-11T22:44:50Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 18900,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Matin SenPai"
+    },
+    {
+      "id": 6079,
+      "message": "خب، باید بگم که کم کم دوباره داره از هرمس خوشم میاد",
+      "date": "2026-12-11T22:51:33Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 19100,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Matin SenPai",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://cdn1.telesco.pe/file/MJSAEwhuDagrL2ai3RNMpU8ErhWutZPupc-qjWI1bUakCmpsAoCqZW1dkw6G4uW_I1pvwiNiw2X0QqfGEivRiYJBvhA_5yjTRtBCFCH7A5I9KkvQI9AuSsMX5FvCDtqdBIclDdAJHe0Oy_QST3CsdwVhYX5c9oiZYVeHMTNxAxG7aSLDTH_yUe9KGhqZDslROWhrj9bzC0VyTmJ3xHHLHy9vGcfcwm1m9J54maHWPkPfaBjqPDbJUZ2u93sEkp0O01maslrlhKjw2wg6JHR3EGc-ctHOX2QtC7sNiCf9a2OnBn76KYWOz1DbANopYOYqG7fzThT0M9Oaw6vM8JcxfQ.jpg"
+        }
+      ]
+    },
+    {
+      "id": 6080,
+      "message": "\u003cb\u003eهارنس سنگین مدل ضعیف‌تر رو نجات می‌ده، مدل قوی رو خفه می‌کنه\u003c/b\u003e\u003cbr/\u003e\u003cbr/\u003eتوی r/AI_Agents خلاصه‌ی مقاله Freehand v2 از Microsoft Research رو گذاشتن؛ ۵ تا بنچمارک و ۱۹۱ دور ارزیابی. طرز کارش این شکلیه که هارنس سبک فقط یه ابزار bash داره و پرامپتش حدود ۲۰۰ کلمه‌ست، در برابر هارنس‌های رسمی با هزاران کلمه دستور و بیشتر از ۲۰ تا ابزار.\u003cbr/\u003e\u003cbr/\u003eروی Terminal-Bench 4 مدل‌های رده پایین با هارنس رسمی ۵٫۱ تا ۶٫۷ امتیاز(از ۱۰۰) جلوتر بودن؛ مثلا کلاد کد با Sonnet 5.5 شد ۴۱٫۶٪ در برابر ۳۴٫۹٪.\u003cbr/\u003e\u003cbr/\u003eولی روی مدل‌های frontier ورق برمی‌گرده: Freehand توی هر ۱۱ حالت برده، میانگین ۵٫۱ امتیاز جلوتر و هزینه‌ی هر تسک ۴۵٪ کمتر؛ ۳٫۸۹ دلار در برابر ۷٫۱۴ دلار.\u003cbr/\u003e\u003cbr/\u003eفعلا همه‌ی تست‌ها توی کانتینر با دسترسی shell بوده و استک بدون shell هنوز تست نشده.\u003cbr/\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5375129357373165375\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9497.png\u0026#39;)\"\u003e\u003cb\u003e🔗\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"https://www.reddit.com/r/AI_Agents/comments/1yiecvr/heavy_agent_harnesses_lift_lowertier_models_by_51/\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eمنبع\u003c/a\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5069150690295677651\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E29C89.png\u0026#39;)\"\u003e\u003cb\u003e✉️\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"http://t.me/MatinSenPaii\" target=\"_blank\" rel=\"noopener\"\u003et.me/MatinSenPaii\u003c/a\u003e",
+      "date": "2026-12-12T06:33:01Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 13200,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Matin SenPai",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://cdn1.telesco.pe/file/XidWqh44Aie_wHDe81Yysu6KOZl24UA4D9r_i7_cb30W2X47iTC1F6gT7AX92LCjPPp2UejMICrNlMhJ6ILWs_J3OAvQ2UwmgVLaYaECPu2183HB6Jh9KEchhxwiesRnti5geDdokuWBFmb5uEDJ909qWpF7hzs1Nzc0fTicKNA5Nq6KrTosE1TJo4Hp2HvLLY8Wlf8GBbAr9NzQsFgpkomVWGf2caJyj7yA1Xc0Gy8kL_vEPWc4eZx7KKT46cn2H8w4PZCoYzMt_xO0BjqFcufEbiwM6Dw5pI1jgx3b1dz09eiT8zW5ERvCZgcFQdbpL4zdlgE1dFm59zVdbjjEUA.jpg"
+        }
+      ]
+    },
+    {
+      "id": 6081,
+      "message": "\u003cb\u003eپیشرفت Astra توی سه ماه؛ همون صحنه، این بار صددرصد با کد\u003c/b\u003e\u003cbr/\u003e\u003cbr/\u003eپیتر گوستف سه ماه پیش با GPT-6 Astra صحنه‌ی معروف کریگ فدریگی توی اپل پارک رو توی بلندر بازسازی کرده بود؛ خروجی محو و شبح‌مانند بود. حالا با GPT-6.3 Astra دوباره سراغ همون صحنه رفته، ولی این بار بدون بلندر و صددرصد با کد C++ رندر گرفته.\u003cbr/\u003e\u003cbr/\u003eویدیوی اول مال سپتامبره، ویدیوی دوم مال امروز. خودتون مقایسه کنید چقدر به اصل صحنه نزدیک‌تر شده؛ شیشه‌ها، بازتاب‌ها و جزئیات اتاق خیلی بهتر درومدن، هرچند خود شخصیت هنوز بافت شطرنجی داره.\u003cbr/\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5375129357373165375\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9497.png\u0026#39;)\"\u003e\u003cb\u003e🔗\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"https://x.com/petergostev/status/2131487507871322476\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eمنبع\u003c/a\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5069150690295677651\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E29C89.png\u0026#39;)\"\u003e\u003cb\u003e✉️\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"http://t.me/MatinSenPaii\" target=\"_blank\" rel=\"noopener\"\u003et.me/MatinSenPaii\u003c/a\u003e",
+      "date": "2026-12-12T07:41:02Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 10900,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Matin SenPai",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://cdn1.telesco.pe/file/pq-NqHCXAUuQBFXYryretaGFE_s1iL_hhAXjo3UaeG5xjpJOveVjjnOXOyYk4lph6tMdNEpKWDkxCD9CSpsv-JnKvxa6tzBOWdl5RZ48qIUpgoi5ZQ27qEm3G2HIzswtvIKI-6yIO66hpA3k787sxNR5m4dVz6Ei1ZckG-BczBlOKQHxDMYCIVbXIfbS0W47UU23Q5osQDX7oY17JeP3872X65VPjJB7JuZpKwZa5VpO2ZeCgV98yvlse3Ul6iemTmPYtu942h0tSl01nKAMrB_w5Ded7oHIy_i_ulbBXHMEOd9QAxRhi0BEH9_V-rPGAYICYjifdAkzgohs3d9BJg"
+        },
+        {
+          "type": "video",
+          "url": "https://cdn1.telesco.pe/file/hgdHDXUXavrb14dJq5JenIk5TQcwl_0b6Ho7KA7h5V3Pgo77b2e83BUJjfexK-86_qEl3Q20_ggiO9pKO03bXMNr1hJMAudnMs631W4MY5mTwJo5FjcuwKW1MzkYVK2Zpg6FP-0BtlgnkcnV_SNN3wLtxzivYHs4ta_0stkKDg5l4s_8ylAhGXQYWCJcXOh-bTdPs3WlHTVX_cP2dd26xvjuBFlxy6ghKBEdZk7A-I6nAhCHOgeq2k4xNYYhkNf_fQZW-P5rk74pTn_dhirrJSvKKbE13IH8lNONR59lRv48zClpsJ-bdnyVOymopclNc_fPXo9XnQBxV1LUy0OOQw"
+        }
+      ]
+    },
+    {
+      "id": 6083,
+      "message": "\u003cb\u003eQwen-SVG علی‌بابا عکس و ویدیو و صدا رو به جای پیکسل، به شکل کد جنریت می‌کنه\u003c/b\u003e\u003cbr/\u003e\u003cbr/\u003eیعنی خروجی یه فایل SVGـه که می‌تونید بخونیدش و دستی ادیتش کنید؛ شکل‌ها می‌شن path، متن می‌شه text و حرکت هم با transform ساخته می‌شه. قشنگ‌ترین بخشش صداست: صدا به یه سری ضریب کسینوسی تبدیل می‌شه که همون توی مرورگر دیکد می‌شه و توی مثال خودشون ۱۰۷ خط کد، ۷۳ هزار سمپل صدا رو بازسازی می‌کنه.\u003cbr/\u003e\u003cbr/\u003eمزیتش برای شما اینه که اگه یه رنگ یا یه حرکت رو دوست نداشتید، لازم نیست کل کار رو از اول جنریت کنید؛ همون یه خط کد رو عوض می‌کنید. برای موشن گرافیک و طراحی یعنی کنترل خروجی دست خودتونه. به قول \u003ca href=\"https://x.com/0xKaveh/status/2131086443439112426\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eکاوه\u003c/a\u003e، عکس و ویدیو و صدا بالاخره یه زبون مشترک پیدا کردن.\u003cbr/\u003e\u003cbr/\u003eفقط فعلا مدل و کد قابل اجرا منتشر نشده؛ روی گیت‌هاب فقط پیپر و نمونه فایل‌هاست و خودشون هم گفتن این تازه نقطه شروعه.\u003cbr/\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5375129357373165375\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9497.png\u0026#39;)\"\u003e\u003cb\u003e🔗\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"https://github.com/QwenLM/Qwen-SVG\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eریپو\u003c/a\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5069150690295677651\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E29C89.png\u0026#39;)\"\u003e\u003cb\u003e✉️\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"http://t.me/MatinSenPaii\" target=\"_blank\" rel=\"noopener\"\u003et.me/MatinSenPaii\u003c/a\u003e",
+      "date": "2026-12-12T10:16:01Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 4050,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Matin SenPai",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://cdn1.telesco.pe/file/aaNmIFPv_OlhBx5hC4JnXsQHMviBlYti0yjYQFJ2pVF4xQvGm6m-nxPzCgN3bqtvZB_G4Q38NGAqVkNrl2nkZANE4dmmytgAyrFq0FfDORPfJtd-MayJse9oNP-4631q4h06xBVsUX1ColYVZk1Pk5Ii_P2AekCIyeTee7wOTCHoQ1YZu7uQERQU-u8kdDLlPg4AqI_x2cs5Xg4rjiYciO5BweprGA-GiXIAHzmujKAiS5o8dTofXjMg_PnVqzPtGC53pd36io8bAzs7WZ110vQOxENeoTLW6GSIizir67Af8_yIhMaoHf9gLzPVGLLDkxNzdXXtP8deUUFu-Ob5Rw.jpg"
         }
       ]
     }
