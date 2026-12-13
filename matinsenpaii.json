@@ -8,54 +8,12 @@
   },
   "posts": [
     {
-      "id": 6069,
-      "message": "شما هم اگه دوست داشتید میتونید بهش بگید بسازه واستون. این کانالشه: \u003ca href=\"https://t.me/Erisina\" target=\"_blank\" rel=\"noopener\"\u003ehttps://t.me/Erisina\u003c/a\u003e",
-      "date": "2026-12-11T15:55:42Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 23100,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Matin SenPai"
-    },
-    {
-      "id": 6070,
-      "message": "بریم یه کم اخبار ai رو سر بزنیم ببینم چه خبر شد این یکی دو روز",
-      "date": "2026-12-11T15:56:01Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 22800,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Matin SenPai"
-    },
-    {
-      "id": 6071,
-      "message": "\u003cb\u003eکمپانی Anthropic ایجنت کاری Claude Duet رو بدون لیست انتظار توی بیشتر از ۱۵۰ کشور پابلیک کرد\u003c/b\u003e\u003cbr/\u003e\u003cbr/\u003eایجنت Claude Duet دیگه از پیش‌نمایش تحقیقاتی دراومده؛ یه اپ جداگونه‌ست که روی Claude Opus 5.5 کار می‌کنه، مرورگر ابری خودش رو داره و به بیشتر از ۱۵٬۰۰۰ اینتگریشن وصل می‌شه. صبح‌ها خلاصه اولویت‌ها و تداخل‌های تقویم رو براتون می‌فرسته، ایمیل و تقویم و چت‌هاتون رو زیر نظر می‌گیره و کارها رو خودش شروع می‌کنه. حتی می‌تونه سشن‌های کلاد کد رو از داخل اپ راه بندازه. فعلا فقط برای مشترک‌های Pro و Max و Ultra و Team بازه و توی اتحادیه اروپا، بریتانیا و سوئیس هنوز نیومده.\u003cbr/\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5375129357373165375\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9497.png\u0026#39;)\"\u003e\u003cb\u003e🔗\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eمنبع\u003c/a\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5069150690295677651\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E29C89.png\u0026#39;)\"\u003e\u003cb\u003e✉️\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"http://t.me/MatinSenPaii\" target=\"_blank\" rel=\"noopener\"\u003et.me/MatinSenPaii\u003c/a\u003e",
-      "date": "2026-12-11T16:28:48Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 23800,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Matin SenPai",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/IAW9gpm7c4EF7t_f_Y_gebGemGMZMd2zoBHx4ZsGbDDxXI0lyLNCwxTxZdTbfxbHVJ5Kn2luO6FSwjQp-3qYt74TxsqprKnH6Optd50TVLyJLv4DvXdMvUlbJQYHduUhhchAuZSd_iT6Ts9cpMhSqq7HR6DJm3-GVEYsEQpuNx9RQp2vh-WWU6ZI8J0mDOuYBjUfCHHd_RQcdb0iMLr7G0CpThPQ8Ih9OveJ8kjQDz_pfDv5DFwQOq9DGMB3gTyJEh9qrD7mq0wzTR9runYWljLCLIh3p39znV7TN9oWBLnMU4VrYC8qJ1JQ1NTsBMWvRMaTzqtYZAdZBXnc7ORC2Q.jpg"
-        }
-      ]
-    },
-    {
       "id": 6072,
       "message": "\u003cb\u003eمدل داخلی Model 7 کمپانی Anthropic بدون اینکه فکرش رو بنویسه، از همه مدل‌های قبلی جلو زده\u003c/b\u003e\u003cbr/\u003e\u003cbr/\u003eکمپانی Anthropic توی آپدیت ریسک ۱۰ دسامبرش از یه مدل داخلی به اسم Model 7 گفته که هنوز پابلیک نشده و عددهای خودشون عجیبه.\u003cbr/\u003e\u003cbr/\u003eبدون Chain of Thought، یعنی بدون اینکه قدم‌به‌قدم فکرش رو بنویسه، مسئله‌هایی رو نصف وقتی حل می‌کنه که Sonnet 5.5 برای حلشون به طور میانه حدود ۱۴٬۰۰۰ توکن فکر کردن لازم داره؛ مدل قبلی حدود ۱٬۶۰۰ بود. توی تست Synthetic Reasoning خودشون هم حداقل ۲٫۹ گرفته، در حالی که Mythos 5.2 روی ۱ و مدل قبلی حدود ۱٫۶۵ بود.\u003cbr/\u003e\u003cbr/\u003eخود Anthropic می‌گه این جهش از خط روند بیرونه و برآورد ۱۴٬۰۰۰ توکنی خطای زیادی داره.\u003cbr/\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5375129357373165375\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9497.png\u0026#39;)\"\u003e\u003cb\u003e🔗\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"https://www.reddit.com/r/singularity/comments/1yi2qf1/we_are_going_vertical_anthropics_model_7_just/\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eمنبع\u003c/a\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5069150690295677651\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E29C89.png\u0026#39;)\"\u003e\u003cb\u003e✉️\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"http://t.me/MatinSenPaii\" target=\"_blank\" rel=\"noopener\"\u003et.me/MatinSenPaii\u003c/a\u003e",
       "date": "2026-12-11T18:31:39Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 23900,
+      "views": 25500,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -73,7 +31,7 @@
       "date": "2026-12-11T20:02:02Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 24500,
+      "views": 26100,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -91,7 +49,7 @@
       "date": "2026-12-11T22:06:02Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 23300,
+      "views": 25800,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -103,7 +61,7 @@
       "date": "2026-12-11T22:18:06Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 23100,
+      "views": 25500,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -115,7 +73,7 @@
       "date": "2026-12-11T22:19:31Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 23500,
+      "views": 26300,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -127,7 +85,7 @@
       "date": "2026-12-11T22:33:35Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 23100,
+      "views": 25900,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -145,7 +103,7 @@
       "date": "2026-12-11T22:44:50Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 22500,
+      "views": 25100,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -157,7 +115,7 @@
       "date": "2026-12-11T22:51:33Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 23100,
+      "views": 25200,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -175,7 +133,7 @@
       "date": "2026-12-12T06:33:01Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 20700,
+      "views": 23400,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -183,7 +141,7 @@
       "media": [
         {
           "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/XidWqh44Aie_wHDe81Yysu6KOZl24UA4D9r_i7_cb30W2X47iTC1F6gT7AX92LCjPPp2UejMICrNlMhJ6ILWs_J3OAvQ2UwmgVLaYaECPu2183HB6Jh9KEchhxwiesRnti5geDdokuWBFmb5uEDJ909qWpF7hzs1Nzc0fTicKNA5Nq6KrTosE1TJo4Hp2HvLLY8Wlf8GBbAr9NzQsFgpkomVWGf2caJyj7yA1Xc0Gy8kL_vEPWc4eZx7KKT46cn2H8w4PZCoYzMt_xO0BjqFcufEbiwM6Dw5pI1jgx3b1dz09eiT8zW5ERvCZgcFQdbpL4zdlgE1dFm59zVdbjjEUA.jpg"
+          "url": "https://cdn1.telesco.pe/file/hpnVYz8zw-wcrJsHWJYMAOozkt32FFPQ61YpV2M24-PEoZAX4YM_cYnL2zI5N8QFlapihNA25p_rYV9UrZ2qmFqiv2P6v4mctn0ibIEZH5Z_7nr33vE3V6UshT_vP4PowxXcjki5FUhCdHQ4UfGFVQftosN_8Dq9SUoTDbb0MLDj3r8HKJf9ByMaQnzMMM2Rg1fHwrnh-TqvjZJ8AS8FSbNYtJhYyeh2srDVNmiInz_-mC23qlph6d-LdvtTacHr3ITAJNyljny0NuvCnQKM41nZV62SmDdkOCWgSLTmMS_BYNNHvenUejC6BYyBg1mdrJCtU2rnaUQNfMom1Miz7g.jpg"
         }
       ]
     },
@@ -193,7 +151,7 @@
       "date": "2026-12-12T07:41:02Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 20400,
+      "views": 23500,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -201,11 +159,11 @@
       "media": [
         {
           "type": "video",
-          "url": "https://cdn1.telesco.pe/file/pq-NqHCXAUuQBFXYryretaGFE_s1iL_hhAXjo3UaeG5xjpJOveVjjnOXOyYk4lph6tMdNEpKWDkxCD9CSpsv-JnKvxa6tzBOWdl5RZ48qIUpgoi5ZQ27qEm3G2HIzswtvIKI-6yIO66hpA3k787sxNR5m4dVz6Ei1ZckG-BczBlOKQHxDMYCIVbXIfbS0W47UU23Q5osQDX7oY17JeP3872X65VPjJB7JuZpKwZa5VpO2ZeCgV98yvlse3Ul6iemTmPYtu942h0tSl01nKAMrB_w5Ded7oHIy_i_ulbBXHMEOd9QAxRhi0BEH9_V-rPGAYICYjifdAkzgohs3d9BJg"
+          "url": "https://cdn1.telesco.pe/file/Np5SY0qD1oeVZey5Ow1p0MHWoQlLX_QZ7jmIuqf7Qy9-t55r3lf7VdUFAPUWi_m8xJ4ao0eIMwkizdBxbdvcSgKLkmIyozV_qUWP3RNUjw8HThB_Fr7eP62tZ8I6-eJJ0ZT5SPYb5kRk0ln2MuIObJ1OPquD5vpt3_RIJJLIfL4WInovhWPk7-8F5kjc2L43VBdN0iPXO7LB4645NM5Ic09ActirbALozTL-JHvY-AkRN6za7mGXzK_lZhO7AfqlFE07FGnuoyxSz7ijSvQit4TH42oy1sJVQAeZMQgFhr14w2nswDc5DOngTCpZBtJCbmhPsCt79KI73bO-7BgKDQ"
         },
         {
           "type": "video",
-          "url": "https://cdn1.telesco.pe/file/hgdHDXUXavrb14dJq5JenIk5TQcwl_0b6Ho7KA7h5V3Pgo77b2e83BUJjfexK-86_qEl3Q20_ggiO9pKO03bXMNr1hJMAudnMs631W4MY5mTwJo5FjcuwKW1MzkYVK2Zpg6FP-0BtlgnkcnV_SNN3wLtxzivYHs4ta_0stkKDg5l4s_8ylAhGXQYWCJcXOh-bTdPs3WlHTVX_cP2dd26xvjuBFlxy6ghKBEdZk7A-I6nAhCHOgeq2k4xNYYhkNf_fQZW-P5rk74pTn_dhirrJSvKKbE13IH8lNONR59lRv48zClpsJ-bdnyVOymopclNc_fPXo9XnQBxV1LUy0OOQw"
+          "url": "https://cdn1.telesco.pe/file/Jl3OyljfkQzLvCMk81VYqRh_wjfzSF8z0ebFMdNd8yj9kSE6BqvcMZSptcayOuG2G6wViAcTXowke03WHHDYlCDlZQQQLeh-oi6GnNfFpIKDKlU3FTEgdkeUuAh2nbAWGyn9ls8XYgdpF9cVmtSmoC4Y9EUqT3IdSNvQEdGL5jGsNlNdjqgJqZa6wKsxtb_xcicNd5VRRfpAywKfYQwIW_cq8oJHHwX2JlnZM4TSS_Us081FQE6YiisGlWTEebBIsG5EyvT48iiywKedqBzuaTdXkgqjUksPYtBOanCyo9gVpKApLyE7KrAUQsMHN10LMfxzr4tuDV9VcTYaIOb2QA"
         }
       ]
     },
@@ -215,7 +173,7 @@
       "date": "2026-12-12T10:16:01Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 19500,
+      "views": 23700,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -223,7 +181,7 @@
       "media": [
         {
           "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/aaNmIFPv_OlhBx5hC4JnXsQHMviBlYti0yjYQFJ2pVF4xQvGm6m-nxPzCgN3bqtvZB_G4Q38NGAqVkNrl2nkZANE4dmmytgAyrFq0FfDORPfJtd-MayJse9oNP-4631q4h06xBVsUX1ColYVZk1Pk5Ii_P2AekCIyeTee7wOTCHoQ1YZu7uQERQU-u8kdDLlPg4AqI_x2cs5Xg4rjiYciO5BweprGA-GiXIAHzmujKAiS5o8dTofXjMg_PnVqzPtGC53pd36io8bAzs7WZ110vQOxENeoTLW6GSIizir67Af8_yIhMaoHf9gLzPVGLLDkxNzdXXtP8deUUFu-Ob5Rw.jpg"
+          "url": "https://cdn1.telesco.pe/file/YO8ShkVVtsG-b3vTnqVRSG_YCj1JwKQa7lo2KbFzGLPc7wkePcgYp4KL2nV0wSll9FOVzi4Ti5bWsaUxHQqKoIlVn-yeQEGG-khiDcy6PKIykgj1H3ku7Gke6mpNIvlcSvfpeeq1x0QKJlpJpuzmKCBTxbe-42w4sKCLqprgQWMv4-tht-TvBQwKYMCt-JBjlhvItNkRE4Sqb5lt1CArQXKylda379y5rkFfG0C9ts-n6Yv6hPtEaDIHAw_98ArGuEYAE8MTSvC4dKDoUnAJvBRYqGmiOL8lkKR0WWo_mNuLbgOVwr0DEiuVKmK5cr4jhVWURE-p7yLpgIuBBLQZvg.jpg"
         }
       ]
     },
@@ -233,7 +191,7 @@
       "date": "2026-12-12T19:00:10Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 14900,
+      "views": 22200,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -255,7 +213,7 @@
       "date": "2026-12-12T19:35:12Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 13500,
+      "views": 22400,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -267,7 +225,7 @@
       "date": "2026-12-12T19:50:12Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 13300,
+      "views": 24900,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -285,11 +243,61 @@
       "date": "2026-12-12T20:17:01Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 9800,
+      "views": 24500,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
       "sender_name": "Matin SenPai"
+    },
+    {
+      "id": 6089,
+      "message": "\u003cb\u003eویدئوی بازی مصر و آرژانتین رو دادن به GPT-6.3 Astra، خودش آنالیز تاکتیکی ساخت\u003c/b\u003e\u003cbr/\u003e\u003cbr/\u003eیه نفر ویدئوی فوتبال مصر و آرژانتین رو داده به مدل و گفته آنالیز کن مشکل از کجا بوده که گل خوردن؛ مدل هم این ویدیوی کامل رو ساخته: بازیکن‌ها رو ردیابی می‌کنه، اسمشون رو می‌نویسه، مسیر حرکت و پاس رو با فلش نشون می‌ده و لحظه‌ی گل رو باز می‌کنه.\u003cbr/\u003e\u003cbr/\u003e\u003ca href=\"https://x.com/ImanOracle/status/2131509743391006779\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eایمان\u003c/a\u003e عزیز که این رو توییت کرده می‌گه انتظار انفجار یوتیوب و اینستاگرام رو داشته باشید؛ یعنی همین سبک آنالیز ویدیویی که تا دیروز کار تیم آنالیز بود، حالا با یه پرامپت درمیاد.\u003cbr/\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5830429258350076075\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9982.png\u0026#39;)\"\u003e\u003cb\u003e🙂\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"https://x.com/ImanOracle/status/2131509743391006779\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eمنبع\u003c/a\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5830185042214659019\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9982.png\u0026#39;)\"\u003e\u003cb\u003e🙂\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"http://t.me/MatinSenPaii\" target=\"_blank\" rel=\"noopener\"\u003et.me/MatinSenPaii\u003c/a\u003e",
+      "date": "2026-12-13T04:05:09Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 24300,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Matin SenPai",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://cdn1.telesco.pe/file/Ta4NdcoHiE7if2adff95yKKfYWzshbQ2jhsb6yiGpnlgdyphS15X6_Z1GqgDT87OqCjzyHH8YCIgzacfooOu5PEWyJxMqriUh6kNLKRSVXqI_wHJRJxKAB5kZCs8LtJ52XsH7HFz5xBFWremmFwwO2X2YTBiuZzyaykUGL3ZuOLjdY65dQM19Dal_ax3gA5vhUss6LeqZalKtySvfAv9KgKfIYCc7WVyN0DQUbWORdEp0Z10dep9mgvYTyldYK0E86-38qPfbl94DQpj0R0umPm14JaAGBsahfCkIpacxa35b1fT2yLRLq2XBAOmRDnGPXuygVnSE62sQdxHZX-K8A",
+          "width": 1280
+        }
+      ]
+    },
+    {
+      "id": 6090,
+      "message": "این چی بود خوندم",
+      "date": "2026-12-13T08:23:01Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 19700,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Matin SenPai"
+    },
+    {
+      "id": 6091,
+      "message": "با یه پرامپت ۵ خطی به GPT-6.3 astra گفتم یه سایت برام بسازه در مورد هواپز و اجزاش و نحوه کارش\u003cbr/\u003eبعد که پشمام ریخت بهش گفتم ویدئوی دمو هم برام بساز\u003cbr/\u003eدوتا نسخه عمودی و افقی داد بهم\u003cbr/\u003eحقیقتا زبانم قاصره\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E29C8D.png\u0026#39;)\"\u003e\u003cb\u003e✍️\u003c/b\u003e\u003c/i\u003e\u003ca href=\"https://x.com/amirhossein693/status/2131840301811548196\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eamirhossein693\u003c/a\u003e",
+      "date": "2026-12-13T14:36:31Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 10200,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Matin SenPai",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://cdn4.telesco.pe/file/c-sGtAhLQGrb5qKARvM8YurZCPlV9ZzIqfpwM4whW1CcwDUh7_hrl5RKL9GvDF8ZzFpS94xJQIKhm6ICMDmugX3UqfJogqdVU9it39EPDsvDTtmqG488k2ET-APLFCnXmDOEkffRjWrqy4Wra3j_uSslGN2b2Sh49t66yUSSNRaqWfnNSxecjGkxp8cIZ86uK3eZfeq42kGJprbwOF6Jctf4a8s3jcENr1OEr826HqfBi9r1q5O91h4LJa2j1n-2DmEFZGXtjcCkRCECc4v8tZc9OTmWhSqjLDhpXS5PmRIKurOsRm8B5El_1Z_QrMuqlxh8xA8V3NxX6eNBf8pcbw",
+          "width": 1280
+        }
+      ]
     }
   ],
   "last_updated": 0
