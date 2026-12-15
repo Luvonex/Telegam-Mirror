@@ -8,86 +8,12 @@
   },
   "posts": [
     {
-      "id": 6081,
-      "message": "\u003cb\u003eپیشرفت Astra توی سه ماه؛ همون صحنه، این بار صددرصد با کد\u003c/b\u003e\u003cbr/\u003e\u003cbr/\u003eپیتر گوستف سه ماه پیش با GPT-6 Astra صحنه‌ی معروف کریگ فدریگی توی اپل پارک رو توی بلندر بازسازی کرده بود؛ خروجی محو و شبح‌مانند بود. حالا با GPT-6.3 Astra دوباره سراغ همون صحنه رفته، ولی این بار بدون بلندر و صددرصد با کد C++ رندر گرفته.\u003cbr/\u003e\u003cbr/\u003eویدیوی اول مال سپتامبره، ویدیوی دوم مال امروز. خودتون مقایسه کنید چقدر به اصل صحنه نزدیک‌تر شده؛ شیشه‌ها، بازتاب‌ها و جزئیات اتاق خیلی بهتر درومدن، هرچند خود شخصیت هنوز بافت شطرنجی داره.\u003cbr/\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5375129357373165375\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9497.png\u0026#39;)\"\u003e\u003cb\u003e🔗\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"https://x.com/petergostev/status/2131487507871322476\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eمنبع\u003c/a\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5069150690295677651\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E29C89.png\u0026#39;)\"\u003e\u003cb\u003e✉️\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"http://t.me/MatinSenPaii\" target=\"_blank\" rel=\"noopener\"\u003et.me/MatinSenPaii\u003c/a\u003e",
-      "date": "2026-12-12T07:41:02Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 25800,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Matin SenPai",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://cdn1.telesco.pe/file/vsThpsXDgweJmEl_V4FI6-AHZpTP2ikDelDpkXhlRcN3i3YX8npcCCRwpPbZDPsUbAPMJabUMmEe1SEdgFFlKqBqmV9ddGwSjWlXnW1_oyLrwTqr813R33IfszkSMcaUyXovN25S7I0qJhK_HBWGQpzN6fbyKyo_rf5OYwLcSnclcp84hVVJJlFeo3Ez4KI21cB8bpETqq26j4amAqn7cqRF41OZDirWWqACaRwtdFxlhoRJVY0OhReYKXJS9jj67ELBGEvHkApzDOjnAMXSemnI2C1mvMG9uDQOO0qO5kcKKIssITkkW9S0I1iptu9InzvvVGi-CRe4outPkMfi9Q"
-        },
-        {
-          "type": "video",
-          "url": "https://cdn1.telesco.pe/file/L2KwMdnUB7AehyYuI_T0yWYiNTChxOpGEanIMUQQnEyq5vaqP93lgke0jX9XN97MXVlogUhofD4tEk7WLFLzmt6f4m6feNOWPfaw-6ISDHliI76yasxfPSpmeJFwnQ6RkDGV3LKfs5-zmpGQfXe6JNqbCE7Z0DTKO6rKFx3W_B0Yqzl84MAh3ghwej7bMLvo_1OIJ1azuHsDQo7UKFr_DcMf_1bAjKxqSLPeCopFGxZcaxNHPGpgx90cfxnS3QW5qQcLJqgdnYthmdpmDQ7pXA9GTCuenpzDPoTjSd7di9IBDAPgrmAAWM1OIAI0t6f9QwFzQh0H8PLpbSHsFmSaxw"
-        }
-      ]
-    },
-    {
-      "id": 6083,
-      "message": "\u003cb\u003eQwen-SVG علی‌بابا عکس و ویدیو و صدا رو به جای پیکسل، به شکل کد جنریت می‌کنه\u003c/b\u003e\u003cbr/\u003e\u003cbr/\u003eیعنی خروجی یه فایل SVGـه که می‌تونید بخونیدش و دستی ادیتش کنید؛ شکل‌ها می‌شن path، متن می‌شه text و حرکت هم با transform ساخته می‌شه. قشنگ‌ترین بخشش صداست: صدا به یه سری ضریب کسینوسی تبدیل می‌شه که همون توی مرورگر دیکد می‌شه و توی مثال خودشون ۱۰۷ خط کد، ۷۳ هزار سمپل صدا رو بازسازی می‌کنه.\u003cbr/\u003e\u003cbr/\u003eمزیتش برای شما اینه که اگه یه رنگ یا یه حرکت رو دوست نداشتید، لازم نیست کل کار رو از اول جنریت کنید؛ همون یه خط کد رو عوض می‌کنید. برای موشن گرافیک و طراحی یعنی کنترل خروجی دست خودتونه. به قول \u003ca href=\"https://x.com/0xKaveh/status/2131086443439112426\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eکاوه\u003c/a\u003e، عکس و ویدیو و صدا بالاخره یه زبون مشترک پیدا کردن.\u003cbr/\u003e\u003cbr/\u003eفقط فعلا مدل و کد قابل اجرا منتشر نشده؛ روی گیت‌هاب فقط پیپر و نمونه فایل‌هاست و خودشون هم گفتن این تازه نقطه شروعه.\u003cbr/\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5375129357373165375\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9497.png\u0026#39;)\"\u003e\u003cb\u003e🔗\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"https://github.com/QwenLM/Qwen-SVG\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eریپو\u003c/a\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5069150690295677651\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E29C89.png\u0026#39;)\"\u003e\u003cb\u003e✉️\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"http://t.me/MatinSenPaii\" target=\"_blank\" rel=\"noopener\"\u003et.me/MatinSenPaii\u003c/a\u003e",
-      "date": "2026-12-12T10:16:01Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 26200,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Matin SenPai",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/IKHtaAqbY0H-Q63atjOj0YFBmxUuJFX2RRKrfLkRj5kyStOk_BIKEKyZafJ1eBfxOFk06tR8KFOzwfnEk7Eu6-fwTpyMI1vVIG-0TNGumDGVlkK0tc6KK0ht6rSDOXw3SwDUhOtOaEzQqu_xJRUREW_BIT1iIbyTQc7StsUvMWwzmYrLzdYvKJGRaA5TWEeOS4ZATd6jQVrnULNBn3vApDseMkE3oJsaXzg7gAQsPk21IksFj3IIzoC_5pv9x4KtSgIHr0KhAB1uVFzLlGBiRXjSU0TDksDVs5z6FYhecBhh1WINCYCVjGpH9jd2p93Giug_Dzcd7b6CAZE7JKgOnQ.jpg"
-        }
-      ]
-    },
-    {
-      "id": 6084,
-      "message": "\u003cb\u003eمدل‌های OpenAI دارن صحنه‌های سه‌بعدی تعاملی رو مستقیم توی مرورگر می‌سازن\u003c/b\u003e\u003cbr/\u003e\u003cbr/\u003eویدیوی اول: یه نفر به \u003ca href=\"https://x.com/jxnlco/status/2131489154492166262\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eجیسون\u003c/a\u003e از OpenAI گفت «اینو بازسازی کن» و اون صحنه‌ی Spot از Spider-Verse رو با Codex به‌صورت یه صحنه‌ی سه‌بعدی تعاملی توی مرورگر درآورد؛ دوربین دور شخصیت می‌چرخه، روی تندریل‌های جوهری زوم می‌کنه و حالت Explore هم داره که خودتون دوربین رو دست بگیرید و حتی وایرفریم صحنه رو ببینید. کل کار حدود ۲۵ دقیقه طول کشیده.\u003cbr/\u003e\u003cbr/\u003eویدیوی دوم رو \u003ca href=\"https://x.com/AmirStillAlive/status/2131494209974841431\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eامیر\u003c/a\u003e فرستاده؛ می‌گه مدل GPT-6.3 Astra توی استفاده‌ی روزمره عملکرد بی‌نظیری داشته و جبران مدل‌های قبلی OpenAI رو کرده و این بازی اول‌شخص شهری کامل روی مرورگر ران شده. می‌گه اگه اشتراک دارید لیمیت‌تون توی این مدل سه برابر شده، تستش کنید.\u003cbr/\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5375129357373165375\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9497.png\u0026#39;)\"\u003e\u003cb\u003e🔗\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"https://x.com/jxnlco/status/2131489154492166262\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eمنبع\u003c/a\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5069150690295677651\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E29C89.png\u0026#39;)\"\u003e\u003cb\u003e✉️\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"http://t.me/MatinSenPaii\" target=\"_blank\" rel=\"noopener\"\u003et.me/MatinSenPaii\u003c/a\u003e",
-      "date": "2026-12-12T19:00:10Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 26400,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Matin SenPai",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://cdn1.telesco.pe/file/BQ4OhkpXW-qjlQx08BwHFKFsz3wWzF-ICm7cFWgaYSd1DEhv64DcRzSC_foI8RA6Wr-k_5Oyy-AySkdkDGH3YU6cmdY4ePM3ZyfCnBpyb0QYDpuxT4Uc7VUfSeVo9x7r-GRUq7QnOOwj8rfeFJwxDfEmQpbUaGJBZzHqx7pCO4v9K-Dp9w9yE0dQDeXqg0cSKVpIk-WgrTHbsIZfqpwuI6POOHiY37TeyJ6fkp3a36Gtyhigo21weFTJdWTfCk9mK4NXGSKFY484dOerTlQW6cDMBWCZwm4Gp3SEMmZjOjwVH2rD4nAwwnUEo5GFrxzb7roFvwFsFqM2VhKZpznDPg"
-        },
-        {
-          "type": "video",
-          "url": "https://t.me/MatinSenPaii/6085?single"
-        }
-      ]
-    },
-    {
-      "id": 6086,
-      "message": "",
-      "date": "2026-12-12T19:35:12Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 26000,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Matin SenPai"
-    },
-    {
       "id": 6087,
       "message": "\u003cb\u003eیه برنامه‌نویس ایرانی با GPT-6.3 Astra یه مانیتور زنده برای ویندوز ساخته\u003c/b\u003e\u003cbr/\u003e\u003cbr/\u003e\u003ca href=\"https://x.com/sajjadmrx/status/2131822105398292615\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eسجاد\u003c/a\u003e برنامه‌ای به اسم Trace ساخته که لحظه‌ای نشون می‌ده توی ویندوز چه خبره: هر پروسس رو انتخاب کنید، روی نقشه می‌بینید به کجاها ریکوئست می‌زنه، چه فایل‌هایی رو می‌خونه و می‌نویسه و کجای رجیستری دست می‌بره. اگه توی فایروال اتفاقی بیفته، مثلا رولی عوض بشه، نوتیف می‌ده و می‌گه کدوم برنامه این کار رو کرده.\u003cbr/\u003e\u003cbr/\u003eبا Rust نوشته شده، نسخه پرتابل و نصبیش توی گیت‌هاب هست و سرویس نصب نمی‌کنه و رول فایروال رو دست نمی‌زنه. فقط حواستون باشه دسترسی ادمین می‌خواد و بیلدهاش ساین نشده‌ان، پس ویندوز موقع اجرا هشدار می‌ده.\u003cbr/\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5830429258350076075\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9982.png\u0026#39;)\"\u003e\u003cb\u003e🙂\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"https://github.com/sajjadmrx/Trace\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eریپو\u003c/a\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5830185042214659019\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9982.png\u0026#39;)\"\u003e\u003cb\u003e🙂\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"http://t.me/MatinSenPaii\" target=\"_blank\" rel=\"noopener\"\u003et.me/MatinSenPaii\u003c/a\u003e",
       "date": "2026-12-12T19:50:12Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 29300,
+      "views": 30300,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -95,7 +21,7 @@
       "media": [
         {
           "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/rBQ5D5FK2W-mmFPoyxxQsJHpKlJhbTJdN9gBBDiM1sNmPtntxKdc4w1v4Bgexf4HL1OXpK3pqIioCR-qIHLd4rsL8z5g3x0WlOxmIrLI2VOyIzR0Jp19oG4AoQyK6acfM_QfIW5llffrEmVjsHLXZAb-gloJKnrWNwn8pxh2PMVjB09BO-m5KxI8Uf7dUi0XiK00r0Wobll_YG0NGd3WJM3507iv3w3aMPl6FhPJbXJtyH51tlPyfr9L3HoVuShWOXyuwYMD8WlmfTguOVoPeunmZwMwjGwcJeiN0PYvEyvmmEwnDL674b_FtGW1TZyDJOP3a2-1JqhZWu4aoAQxMg.jpg"
+          "url": "https://cdn1.telesco.pe/file/R2QeUCr5lwihqSHfTOB9XUJQ48XXgg-CK61JOQqj1FJO_EoAyLlf4YSJkvQ6RglA3qBBhskmBZwb-rhadQ7OU_iSdYG7djJjc2YexzYgJ5XRzwHvnPOIJc7kuCZKv3CkRWE1_Y8h0QW9Kj9BlltaI8XMzQrDpqtB5wBLcFIpE5x6eNfbOKhS_iHjCREW7PXgi8xamwz-wjLbZtDLyW0YJOEf_bEt2jjk_Tvrls2irUcfQp4gyGbCEtLzUwmw_b5F_RvGhXNV4tE8yTSJn37ZG8zzwL1k-Oq7LhG_IGDsNZU5dg28_fG8ZBqKdraAv3PLCrRkGLc9bWZsfvBgOEIRyw.jpg"
         }
       ]
     },
@@ -105,7 +31,7 @@
       "date": "2026-12-12T20:17:01Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 29100,
+      "views": 29800,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -117,7 +43,7 @@
       "date": "2026-12-13T04:05:09Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 31200,
+      "views": 32500,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -125,7 +51,7 @@
       "media": [
         {
           "type": "video",
-          "url": "https://cdn1.telesco.pe/file/Fb7SGBGb5gNHRZFof4sV7sYBCd43LbQzEtYe1E-0sQYPQ_mnojewFpMKZQYXPmO4ZbBL3ZASHZIdojnNX6e639EyxuM609Fl7FaBPVPhAL7JBGHLr_aJVx2B-9GCV8qr-oJ57t6DPcT_ncAhSsb_I0QWbjt-8ZbF1K8PGgdtYYZ0QLrtSA_nKQuN-NdNszvxuHPku3jXiMH1ObP8aOAg3ZsTKFJJXpp8QPfz_Svs6NkeSD2j-Ck7Kxw5l2_Fj75IP3LP7K-_TH9lGBpsfM0T44cTWkMfG6YoRh2tsOFmBXa0j_3P3tEMn0QxkcfaSZYB287IwsK5q4UqT1_TO9DFuA",
+          "url": "https://cdn1.telesco.pe/file/hoE83g51nrlNWxfmEsy--ZRBMmE6HN4Xbe2_pg8hHuSdYj_SCcKb6t0irst39_VCOWwy0qAPIGqQaatY-siSUroG-5tCoOIS5kwosjQSxrAs5_Ynyrrvr0GKHnhDbDnxpRUgnthWyXLILSnOcgaG8ElF3lpnY3N0o53nZLvBdr74SBIYrJ7At28VU8Orrmon6fybuhWCCFdIVrUb8Plwi6JNtyx6Pem_jf0jCGAsjltt7Zc2rVOOsTHZEsms2AKdGDgMlXNyekecC_6u7fLI1fJnG6pl-ahmBYOvLUcoWTRjDPhe3abqbyfE1NMiibd14IBfR-wgl-1u1w7Ltqn2QQ",
           "width": 1280
         }
       ]
@@ -136,7 +62,7 @@
       "date": "2026-12-13T08:23:01Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 28200,
+      "views": 29600,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -148,7 +74,7 @@
       "date": "2026-12-13T14:36:31Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 29200,
+      "views": 31200,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -156,7 +82,7 @@
       "media": [
         {
           "type": "video",
-          "url": "https://cdn4.telesco.pe/file/BhEKl3e9DmLKmdidJdggUhGrIpkcvs18BB2DrWhH2huc0iX2-tjXE0Ec_4PSR8HhlLq0YxGvshSr-JcOyiQqRPRQUWPO8ptAxTgiqZxxH6TLACc68d_d1MxRhiQ9sSAJIEtDZTDosUCDNyX-u2dXURD9A32DiCCMobDZbz61h8lbYC3RC_my4dg_QA1wEqOjYPvoYzy1HdvbuZ52_8wkKwSq75sLo6j5jm25BmMyoLZMXgFoe2o7agj-nxdhIaHOIWkda4J0E5iH6UfCoyB8tyGf2ls6TbjYDZ_txAQ1YjDXhccA0C7SxPKvGuCRo992njgJEjZ9LT-hZ6WJyEO1FA",
+          "url": "https://cdn4.telesco.pe/file/eHodpCas_Msxk78y44mnhRcdZkYKiRTxwOtw2d5lx2gjtXH-aY_DV6OKB58XmqwkgVUrpA4wW0jAbqcZ4eH3bbisl6EwmR9QGPCYuPQcVyV1N1FJoS0vNw-GLHu8ClXjNz-xdJLT7Hf0uiM3-DudKfnIFCxNQdT4UhNA2QAfJnLD5Ff7jqmoSpbvTKgx36yhXaQNiE3TqS97v_lJa7GmSt2wFQvyzBhLtaAu27oprPvXsV-e5ztlrdWgTpf6v4jeX5tI3FS35y-_4-E16O9IbbMVRtKhgcNCMGEspoJAYBo8amHBEO5v6FD60wldB_dNwdPgT2VhTDbwWVYMVTfc2Q",
           "width": 1280
         }
       ]
@@ -167,7 +93,7 @@
       "date": "2026-12-13T18:55:32Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 26100,
+      "views": 28400,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -175,7 +101,7 @@
       "media": [
         {
           "type": "video",
-          "url": "https://cdn4.telesco.pe/file/Sta3k8uX7zf7GFPz9PfwWKPU-WZ-SWy8U34v1XFkMMLkZ5LGEP6X_WEFylXTpcHU5LW9p06gPB2DdZGM18CX3QxLZyCDJUzLHhvH5yPP_WUKmqCDFoyGBBPwtnHfm1vwag_f5oRwXt1lLscZE7hc89wctwiH6qPRZQ3eVG41nMe811WwcbpYSdynB4ructk1zHQbLq8bR5CEWCkBwA_9iCyktoHy4REbblKACf9KSA659TgcQC2vBdu0rJ8mzLTXDuSLVP5MAn3IpM4CNGabKOaxOw9Iwpb1aXX9WIuniTdREIE2_CQIZlOnsIREH6dAhD7x7mojG4MGchuImsiq-g",
+          "url": "https://cdn4.telesco.pe/file/lZDbkMVdyZMPliE3m17HjomMnIOatTuu7YCsCsnrl-bJEa752tOr6rRYDAhGVZA-XwjZsCiCXuhHYxGidQ7RpoU897zOjFN6YuZFZcgQ70HCfNnAa48dgvJ64etoKkswmGc4yycyiUzMCIBLZ5yv6WKzE_C-9nrMQNXr-souw6GzDcr9S-g6dCmYOKcu7weLGA5pJlRt0OjCaat0Zo1Jx-KT9D2HkmYC_h5oRF0acgx-3MNS4xXwPhA9xUi_yWPm6d149pg1L_qCSgRGNT4-VPCaIlxNE_BqIa9nFNI6aFFgLwtwxZmuxf79GEXqBJLs6_Lvpi4GeZuF0OeIoBKVTw",
           "width": 1280
         }
       ]
@@ -186,7 +112,7 @@
       "date": "2026-12-13T19:10:03Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 24400,
+      "views": 26400,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -194,7 +120,7 @@
       "media": [
         {
           "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/QOfANGG-ZPaauN2bNdN8bjapDywlzPrldv6paFxtNrGlazhFmxup1-A_eRdzRdIBsnO4-AIwdF7LMHTdl-VcyLJiECaPOtZV8cYlBCKvkmRkGI81RFDqFVbgH2zve6l06_kmUEycJD8fsVYvM4KF4Bi9RawQY-zhEW05Rd19tMLDMyEeyl9rHEqLjV7-mE3pwYHJjqVthmwJtNN9Oxf0SN51rotRrbWYQ3OhABBTiNrf_NTGoeJt9EKK7P9ko6nfXyqDuuXcqGAQYg6-txGc38yabiQyHXPQxKDFueSoRRrRpKs8_rnMHjanLqJ4UjkmhZwZj7Hz0MqvSvIH8arSIQ.jpg"
+          "url": "https://cdn1.telesco.pe/file/RQ5_LEJ3c_FVansRV4AbsI7mm_pR-Plba9NTbPY0Dr8Mb5gHAvHNge4Ig9qGgdPH630ZkzNM2cnl5gZ-aLxsCfhPEfJzNZGmaMWRp3Md0YG0uWrhkTsn5mzht_iMuYlI8ohYVE8QBoYK7z248M0kWo44_tOoXOzzy3BDWbYboW1j2LRlbCzi3U5J2X2wzNTVqJU5HHElNWnn7ziyjVZ7JGfLlPLh4iVIm3qBzsfdZSpKQoGnkSiP6UhAsuKtI74X37ftxCYua4Ct7ZANjtVyqTlgw0IG1JcneuG7L69xcs58E3RIfMjnkvVs8TvWmD_CbbwpKXRND39kKfQ0Tt78PA.jpg"
         }
       ]
     },
@@ -204,7 +130,7 @@
       "date": "2026-12-13T19:12:03Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 24700,
+      "views": 26800,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -212,7 +138,7 @@
       "media": [
         {
           "type": "video",
-          "url": "https://cdn1.telesco.pe/file/rEFERmzR_VVTUXeR96YtrIG04vy2lqlz9hetiCbV9XR_UFSiiCNhzEioDepdsTETBcnv-Fdi0urvV_rGMDQMkRbA13HM4mK4DBqU90EkfMuOM4f9xfQ7faSHWH1LTdDR9wZCQdjf27v5EwQ8xnTqPTFSDB2FA2vJEacqorCA5A11MK5XItxBUVxcrLoUahNb8vtD-UoBmBSofWcDP92YcZ9XRrjniUnjicLD_orzQn-LJV53ptGIj1OowXft-9GoQE9bIuM3wBNg-b-jNiCcxZukgYrJ9KmZgNRx59Opqfe5_WMfTjDsMPCVsBLMDrvo7aE-pvyMjR6Cg0upegNTbQ",
+          "url": "https://cdn1.telesco.pe/file/T9a7cBz6VeEnZpS5nVc2iQda0nWgvKy8GzibCpRDVMZeXJLZAyXkyDWGDKreZTKHKPxH07hX3iaybZoT59QSokOuKsO5Cr9pSibDif9AdFL2i84GdJpkXGwgvSNyjoC6fQka7I2kBfPD9OUYdZUTqMuAK_uO7QlrJwoMiCGvxevbjua48qn9Pc1vI03VjquerTzG-wL3ro7XJ8zfeU5zM3RpjA7nzSGltECD1p9TqA6mW9jp-xYHO3_fEdQOIFRYZuuktVQSRDMO0QyGDBbTfWATkGuacVSY2rUCnvzL9rCUi1sRy4VKUS22KKrxGEog_S6qh7YHtRpkOqwR_AscFg",
           "width": 2560
         }
       ]
@@ -223,7 +149,7 @@
       "date": "2026-12-13T19:12:32Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 24800,
+      "views": 26800,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -235,7 +161,7 @@
       "date": "2026-12-13T20:18:01Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 24800,
+      "views": 27400,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -243,7 +169,7 @@
       "media": [
         {
           "type": "video",
-          "url": "https://cdn1.telesco.pe/file/oD95x__D0kOSLe_on-VcelaL9zfbiUc16Ntsl4IYaMdCKilmaVO4yWWoelMmZqidsuPSCufoMlFxRu9mjWxasW6PsE41qaPhpGnXhvKZX9LqxSDRv0v1rkXqNeVWPe7Z6Vbj4hxhoZhI5XHmA8YjHqE_ivl87OW_G-TIssp4fjMblG3jiEhO9nPhTXnf6sB4cc8_GtNxURcIK7OVNr_lipMmYJzXyNWr5MFxPNcZpNnaZtiDa-BupB2Cpe1wJoTqL4zWmUhiYsslIk-9rHg6Yh1eaS0S52FjGo739iHzxjDmlbyq6EW7QaWzYMCXTvcG-X8m-73TH7zyVVGEmvGtEw",
+          "url": "https://cdn1.telesco.pe/file/FU5sAElYryGCOkQEuOYWKiheLIzoAU1JGvuH_4ozMowN_2ayXOWs_7zzBBTAtggAjNM4kJAD6JbOz4Mc9FEcyyQYDOm8raiAj2x-VR-C8ybWZpX-j94ZA-mGKlMQYuq_Fsj73BfoKIXOtfyZSjoKcOsx-XlkI_GOM-zov0x3H_RR0ywlvybpccMpgZkg5ikOgp1tNSTy6O-bakDLIRaf8sAhoapzmcodeHdvpptDUk2FDjgnCiXJoZymJ4OtIc5hHMxcEwN5vvU2VtSa-MHGxI9yHgqfoVLT7e8NJlixYrKuiMPmzC0gEPOGCo5UiuQ6JYf-eYIbhkGNgq1On-6mCA",
           "width": 1280
         }
       ]
@@ -254,7 +180,7 @@
       "date": "2026-12-14T07:56:44Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 19500,
+      "views": 23800,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -262,7 +188,7 @@
       "media": [
         {
           "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/msaE_sdv2y0nOjKlRhy3OgdfhPZ9KnZ7MMQqCowEhSlg6QV6HzwC8-H1Wjt8kE3qSmJAYiEfIxcTey1wdq1lkk1ibvkXsHZVJNnUMfcfcIMkDck1Yk8vyFp4QVg8w2yy2SuOcFNhiXOpYRU_qciMMXRKFqfHr2SFXBJH4rziOjrDWzRRlLJF6_-EeSAwnAbedMf78F93HjrEKkgHUsXhjtBIfRr-OJn-ALH6mWLb2-OLgdK2aHqci1UxVDkzrZXtbiFIm9fPuU8ohmvDM0F-XiId1vdYULFoIYR6KcuWPMTWyXX0DQuzKwzQ1FtFfTW9HvBi2itUFbrlBnM6J4abag.jpg"
+          "url": "https://cdn1.telesco.pe/file/W8TLe3lysq2aiSD3yRrnbP6Q4_3Q-Kx28rd6eJO21ieQ8NFZR19lVZQmLsbE-v4kEM6Lt2qvct7IwOsVK9-uFYmiOeiXP8Fez-q9-KZ0xariDu0El52RFrQY03oPqHDxTXW7tWYKB9-VQ_eFQfVfyArKq9G7DVHB01cEeDctq1kptEt2hUtUOrwIbl2GKRSFDV2qUsyRqpvcbGj5wIfUJ4CfqvI8ORx0QpapSshichpEg1yoZfLRs6g7kK43pvoxh0QEHMrdN0uFp6HuLlqCb01u1uc_ElqZ9i8TCDkhptqoTNJD6zvQ5658D4bsCMnbAImV3ssDfkXyi29bRQED-A.jpg"
         }
       ]
     },
@@ -272,7 +198,7 @@
       "date": "2026-12-14T08:10:30Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 18900,
+      "views": 23500,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -284,7 +210,7 @@
       "date": "2026-12-14T14:22:19Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 13900,
+      "views": 20700,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -296,7 +222,7 @@
       "date": "2026-12-14T14:25:32Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 13900,
+      "views": 22100,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -304,13 +230,79 @@
       "media": [
         {
           "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/aq7nU3EHbe00h7ibjpQRHYTfirkHrUNmhGcb_8INAO0Xgu2rpOFOyaBeogclf57lJ1Vej1DUFM964syE-5KSIUvaK2RjD7o6pNSaCbE78vruLNypv76RvJ9QMZpIMVsHDly1xYze_KrhfQb5ui54aioviSCBhVK-hiHnmlXlGFEHNPG6Y4321yF3ESc3a3WNtprcHrhEs7nG3F4YlCRXawbr-h5RWDYlYXuynrml4NQsyR-BavuctmcKdUwdQmQ6aMMkkOKoJDx7hT3BpvbZNfcj6m4N7U8QjtvKYQdBzffpmQH920JTaR9zqqDz5Q4aAVNyR_uxEPRCIjzRVh42WQ.jpg"
+          "url": "https://cdn1.telesco.pe/file/otgY4L-G2MzrWF-_NjTpYcKk95Ne-A9YOgSbuN9kjjXXnTF_Ov4GfxXxpeiXcymmQmyAEKQbg9oklpZb7wuF9IlvStSGo2rCr2gPNU9f-TVfFtRDDsitNmpJUaogGAeTMOG68a7yk5qxexVc-QhpKDay1kxzZ5dHZmx_O3ca8gAwvzGE0DL-v_ozzlNjxcurKxd-qF9THN7g2V3r4C4wOvdy_T0NQskysGzcD_31kCNwZiR_j1Z0ipoSLkdp4AHss0kdMAbLsCaiRZnhtOX_GPX3kuEZ8zHazIcD9Wibz4zmoC_MU7XuZ_iD3uThC5w8pURPvy2Ur0ewvqZIddma3A.jpg"
         },
         {
           "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/fLgjvNierV4TspF9UuvcQs38lLpHrpMPgx8HXyk47zjvs2C1p30kgAVxIB6geTkqgaLC92j2pVvPIw5GGjyIH70gmBDDL5hgL57eU-JXrORyWQ2QJSPB585hF7O6V5WBgEcp73Nvfn2VjxyJ7JIy_l9wI1DXOrGE2NhQURJCC4tkkOLilgA2m_RapcBHljlAog6k139CxPSKXpAM83aXy35IN2QHEulBSca41fhpf6KFg9Ea8U00-sS47RkXQZTi1qt6uS73WpooJdxJ0hQw7lUFQfeTLrtNnBY2wMcCseeC0kxPAhTSZTyIfD0x9bP6m9iqo3QqEUOq88XHt3FSKA.jpg"
+          "url": "https://cdn1.telesco.pe/file/g7ickcwt28YAxTsFylERS77cEWmT70wFkT9yidfdn2pDxh10M8lUu3Yi6QrSKa9XXmGZzi_9IJ4w-_V5Lhrruv6h8-JD1bnoe9y3WqI7AKG-Oaj_UNh3anLkesBaQvYuJypwpsbYpU45hA1u0yXrpoGOJgm7H9d8ZKkkN4GJxtPB7DKfk7dREg-5As_i-4XBfzwdTBsGMh7lMr50qB0AeRNeZGGUteF26FtTxAfcdWSA2nXjYMFjQuB-2WGATRQWgcAovGTv_AkMmJaYw4UU6nzBzQyarll5niA0TREKxgnuCLy4QCVramacF8PDc1y2cQjJF1Fw4jEuGMdbeVp1bQ.jpg"
         }
       ]
+    },
+    {
+      "id": 6102,
+      "message": "\u003cb\u003eبا هوش مصنوعی انیمه ساختم! | آموزش کامل Kling 4.5 + استفاده رایگان\u003c/b\u003e\u003cbr/\u003e\u003cbr/\u003eتوی این ویدئو یه صفحه مانگای سیاه‌سفید از خودم ساختم و قدم‌به‌قدم تبدیلش کردم به یه صحنه‌ی مبارزه‌ی انیمه‌ای با موزیک و SFX، بدون اینکه دست به هیچ نرم‌افزاری بزنم. کل کار رو سپردم دست Claude و خودش همه‌چی رو با Kling 4.5 ساخت. قهرمانش منم و دشمنش هم Bug ئه(\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9882.png\u0026#39;)\"\u003e\u003cb\u003e😂\u003c/b\u003e\u003c/i\u003e)\u003cbr/\u003e\u003cbr/\u003eچیا انجام میدیم؟\u003cbr/\u003e- ساخت کاراکتر شیت با Nano Banana 3\u003cbr/\u003e- ساخت صفحه مانگای شش‌پنلی (کاراکترم یه سر رفت چرنوبیل و دو تا سر درآورد \u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9882.png\u0026#39;)\"\u003e\u003cb\u003e😂\u003c/b\u003e\u003c/i\u003e)\u003cbr/\u003e- کلک فریم اول و آخر Kling 4.5\u003cbr/\u003e- حرکت معروف هل دادن عینک انیمه‌ای\u003cbr/\u003e- درفت 480p و آپ‌اسکیل به 1080p که کردیتتون هدر نره\u003cbr/\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5364112491381006601\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F8693.png\u0026#39;)\"\u003e\u003cb\u003e🆓\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e Kling 4.5 رو می‌تونید رایگان تست کنید! با ثبت‌نام از لینک توی دیسکریپشن ویدئو، ۴ تا ویدئوی رایگان می‌تونید بسازید: دو تا 480p، یه دونه 720p و یه دونه 1080p\u003cbr/\u003e\u003cbr/\u003eپرامپت‌ها و اسکیل Higgsfield برای Claude Code رو هم پایین همین پست می‌ذارم واستون\u003cbr/\u003e\u003cbr/\u003eاین ویدیو با حمایت Higgsfield ساخته شده.\u003cbr/\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5071261477743100913\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F93B9.png\u0026#39;)\"\u003e\u003cb\u003e📹\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e تماشا در یوتوب: \u003ca href=\"https://youtu.be/zhgQi9_89MU\" target=\"_blank\" rel=\"noopener\"\u003ehttps://youtu.be/zhgQi9_89MU\u003c/a\u003e",
+      "date": "2026-12-15T14:56:13Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 16200,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Matin SenPai",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://cdn1.telesco.pe/file/e0T3jucwBicH0O2w9-8REZTruc-pyg69dio-cGi449QwuADQWN6N0ts5FNMHdBZMaVN-DLlTVi1Ak_LhEIWyTaJA0xnSHAYGtt3p32yjkwxXC80auaeV3RXIU_4HXDYgzl8HhV6n7eJ0bDrU22vcubhhFSDedhC-592Zlu-eZSKXABVOJkWziVWojNhCcCl203O45Usw0fCgdsa-MU9JwdXeyumNf178QCr4ibELEZXQeUNG0Guhexr1D7vgupQzIaDuIgj_cGGkJV4-MWiepP1FAtKmdxM0ifV3HE98RX8rwBrzdClf7hNxwDHc36VSONeCzzyBeXRNhKuzrEE4Cg.jpg"
+        }
+      ]
+    },
+    {
+      "id": 6103,
+      "message": "\u003ca href=\"?q=%23Kling\"\u003e#Kling\u003c/a\u003e",
+      "date": "2026-12-15T15:00:36Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 15700,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Matin SenPai"
+    },
+    {
+      "id": 6104,
+      "message": "\u003ca href=\"?q=%23Kling\"\u003e#Kling\u003c/a\u003e",
+      "date": "2026-12-15T15:14:40Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 15200,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Matin SenPai"
+    },
+    {
+      "id": 6105,
+      "message": "\u003ca href=\"https://x.com/MatinSenPai/status/2132898190793855442?s=20\" target=\"_blank\" rel=\"noopener\"\u003ehttps://x.com/MatinSenPai/status/2132898190793855442?s=20\u003c/a\u003e",
+      "date": "2026-12-15T17:59:07Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 11100,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Matin SenPai"
+    },
+    {
+      "id": 6106,
+      "message": "میوز اپ دسکتاپ داد\u003cbr/\u003eالون لبز هم ورژن ۲.۵ دوبله‌اش رو داد که موزیک هم میخونه\u003ctg-emoji emoji-id=\"5370646412243510708\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F98AD.png\u0026#39;)\"\u003e\u003cb\u003e😭\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e چه خبره امروز",
+      "date": "2026-12-15T18:04:29Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 10700,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Matin SenPai"
     }
   ],
   "last_updated": 0
