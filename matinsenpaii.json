@@ -3,155 +3,17 @@
     "id": 0,
     "title": "Matin SenPai",
     "username": "matinsenpaii",
-    "photo_url": "https://cdn1.telesco.pe/file/PmxUKmiNNlzbZDuV0WAXX69r2PZhtWPen8Fc_M5NN6k2K33oXJxD3wW4sIc1KEsbXnkBukkpA5Bg3Ucr0lkXxGdV3I0OjMgPom_PYrBL_f3WO-u7G3x-W7EZa7cDLe78vNm3Cn1gUDaBc6KCyA5IMX8KGXI8RmkeXfKNZfG_4N_mtY68lyEbrJvj8jDGmhyw_CJu5iE3TWgacrGZd_eJCTfDdeSCnloyGau8WNguGp_TfCcyProgWARSZuDUwFvFCg0ZWi8E3sahuWu88faZvz6xnvtve67vlbuu_0F1fK0KSMcebxmUAyctu-brm5VEtRRoCtqIqLww6f8UqWu1DQ.jpg",
+    "photo_url": "https://cdn1.telesco.pe/file/PD3xBtLF4prLrTgf9KfzTim_iZHeey6nZ_UA3olpNp1GjllVRNFlqimbc_qXmxqvTVwI1EWwYfB1GjVV-qPXPQdBtg4zf3IR37bsi6qF411aYLvDfs-5OMqjTv7b5bKUVskIFknn1CIIYVDqNNartgYcf3n_jc44nOk1CZrhE_IJWAHnnHoTFjg4s8_sJKKkWubiVAqF2Xqt8VX4ccR98Wu46nJqmUBrIDPuXjS5hxemfTS2AnDxzgcgOZdunLUNqHNnAVrjbAxjnGW5QI7IfzsNEJ-Rb09H3vPE4l86tkUeUmYb79lV1NRVY9DB5ZMB0hrnTYfT1Ja4y35nQmh5EA.jpg",
     "description": "متین هستم و کامپیوتر رو دوست دارم! در حال یادگیری هستم و چیزهایی که یاد میگیرم رو سعی میکنم به شما هم یاد بدم اگر به دردتون بخوره=)\n\nارتباط با من: https://linktr.ee/matinsenpai"
   },
   "posts": [
-    {
-      "id": 6072,
-      "message": "\u003cb\u003eمدل داخلی Model 7 کمپانی Anthropic بدون اینکه فکرش رو بنویسه، از همه مدل‌های قبلی جلو زده\u003c/b\u003e\u003cbr/\u003e\u003cbr/\u003eکمپانی Anthropic توی آپدیت ریسک ۱۰ دسامبرش از یه مدل داخلی به اسم Model 7 گفته که هنوز پابلیک نشده و عددهای خودشون عجیبه.\u003cbr/\u003e\u003cbr/\u003eبدون Chain of Thought، یعنی بدون اینکه قدم‌به‌قدم فکرش رو بنویسه، مسئله‌هایی رو نصف وقتی حل می‌کنه که Sonnet 5.5 برای حلشون به طور میانه حدود ۱۴٬۰۰۰ توکن فکر کردن لازم داره؛ مدل قبلی حدود ۱٬۶۰۰ بود. توی تست Synthetic Reasoning خودشون هم حداقل ۲٫۹ گرفته، در حالی که Mythos 5.2 روی ۱ و مدل قبلی حدود ۱٫۶۵ بود.\u003cbr/\u003e\u003cbr/\u003eخود Anthropic می‌گه این جهش از خط روند بیرونه و برآورد ۱۴٬۰۰۰ توکنی خطای زیادی داره.\u003cbr/\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5375129357373165375\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9497.png\u0026#39;)\"\u003e\u003cb\u003e🔗\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"https://www.reddit.com/r/singularity/comments/1yi2qf1/we_are_going_vertical_anthropics_model_7_just/\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eمنبع\u003c/a\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5069150690295677651\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E29C89.png\u0026#39;)\"\u003e\u003cb\u003e✉️\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"http://t.me/MatinSenPaii\" target=\"_blank\" rel=\"noopener\"\u003et.me/MatinSenPaii\u003c/a\u003e",
-      "date": "2026-12-11T18:31:39Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 25600,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Matin SenPai",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/nEpo2-UevU3cFFSF-cZee2z5-FxAIQLAkdStnla6_4H3pMCZOTbS-SZXYOg9iUMri4Ms083vkT5wNNAiNZ1IefpgasaiBJeWnhSoAQIqviUPmOJmrXuIKfjGYkonbA4JkfGxVIT7rQL6oQkWK1YoYFkfsly5Zbxr78bOM3PvP4-WiO9BvBInjTx-Vrrg1YzZeveVkkxnU6ONifN6h6z_i9zc1lra-5kRAeURqcpf5ImP-9QZcjYET2vTmDVNtwtb4_SjK8oKvcvNGaIvfxrTIEaZLc_r3XhlZEmqgCT3LgYi1spAwjv3DF8tQDfhVopul_DUPGqO29FzBbi43eyvRA.jpg"
-        }
-      ]
-    },
-    {
-      "id": 6073,
-      "message": "\u003cb\u003eاوپن ای آی برای اولین بار گفت هر درخواست ChatGPT چقدر برق می‌خوره\u003c/b\u003e\u003cbr/\u003e\u003cbr/\u003eاوپن ای آی عددهای مصرف خودش رو منتشر کرده: درخواست معمولی ChatGPT و Codex فقط ۰٫۳۳ وات‌ساعت برق می‌خوره، ولی میانگین کلی ۲٫۹ وات‌ساعته؛ یعنی نزدیک ۹ برابر.\u003cbr/\u003e\u003cbr/\u003eدلیلش همون ۱۰٪ درخواست سنگینه که به ۲٫۷ وات‌ساعت می‌رسن؛ کارهایی مثل بازنویسی کل کدبیس یا تحلیل داده‌ی بزرگ. آب خنک‌کاری هم از ۰٫۰۰۲ میلی‌لیتر برای درخواست معمولی می‌رسه به ۱ میلی‌لیتر برای اون ده درصد.\u003cbr/\u003e\u003cbr/\u003eعددها مال خود اوپن ای آیه و ترافیک API و پیش‌آموزش مدل توش حساب نشده، پس کل مصرف کمپانی رو نشون نمی‌ده.\u003cbr/\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5375129357373165375\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9497.png\u0026#39;)\"\u003e\u003cb\u003e🔗\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eمنبع\u003c/a\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5069150690295677651\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E29C89.png\u0026#39;)\"\u003e\u003cb\u003e✉️\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"http://t.me/MatinSenPaii\" target=\"_blank\" rel=\"noopener\"\u003et.me/MatinSenPaii\u003c/a\u003e",
-      "date": "2026-12-11T20:02:02Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 26100,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Matin SenPai",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/gz2HOVSkGimI1ni60s9F3MoprZHMSJUsAqM-k3xoCNCuPgWFxWKBHqWlMGQtSvqkgKNmeSGnJ8ZwNgdYetAh44mSLQwse2WVOUtjn46Vb2Y5BUl6h_IicD0E87920Up5Kwt7QWQsStWmuUyi4avv3GLAurw5UOHKgCfm3fxq6D9zfZkNaDcFIifQ9nCLhPK2lY7DmhTY-BntsJzPH_3Gr87jqwg8r7qwbtVpADBTMVEEwoFbbOkLFRc7kz0UX8YZhBvfieByIx8PVSmsn46e8nZLO7yLABrBYm4JBNDg2O8pVE2nSxO12brRiDJ0dF6Qte6OOrR_iczjNod3S-93Cg.jpg"
-        }
-      ]
-    },
-    {
-      "id": 6074,
-      "message": "",
-      "date": "2026-12-11T22:06:02Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 25800,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Matin SenPai"
-    },
-    {
-      "id": 6075,
-      "message": "بریم ورژن جدید هرمس دسکتاپ رو نصب کنیم ببینیم چی به چیه\u003cbr/\u003eهمه گفتن فوق‌العاده شده و از خامی در اومده و مشکلاتش حل شده(همینطور حجمش هم 4 گیگ شده\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9882.png\u0026#39;)\"\u003e\u003cb\u003e😂\u003c/b\u003e\u003c/i\u003e)",
-      "date": "2026-12-11T22:18:06Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 25500,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Matin SenPai"
-    },
-    {
-      "id": 6076,
-      "message": "خب، روی مک حجمش 800 مگابایته",
-      "date": "2026-12-11T22:19:31Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 26300,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Matin SenPai"
-    },
-    {
-      "id": 6077,
-      "message": "طراحیش واقعا چشم‌نواز شده و خفن",
-      "date": "2026-12-11T22:33:35Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 25900,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Matin SenPai",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/F-mpVyluPJDQaBwsGJxCCNFdqAPKoGJ_VS-XdMVuGox4_lkl94VXjdta0GrFcH4ngzFUFbHryA_B_oDfU6oiVMZPin7SWOZ_bMqsbeKWrfYxPOnL1OOx-W5TfZd372yYOqK5_wNTb-p26aZnXRw3UqM4S2DFXVqIDkka5M1i_TZfBcsjlvh9JhDLDCZYCIyGiuqr3XDufUNrwxKwyiNydS0fRqpH2G595L3FiqStnlA4bW7Yy9JmYmuJLp93T70QLh355qSDL1rJVNu238zWBKexnIc9Y2vPP0Sy36MI5mevC5aS8ltAbAzboAJISqtk9VsXY2VMtJZD-m3cQn7Kpg.jpg"
-        }
-      ]
-    },
-    {
-      "id": 6078,
-      "message": "این وسط GPT 6.3 Astra هم اومده و باحاله",
-      "date": "2026-12-11T22:44:50Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 25100,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Matin SenPai"
-    },
-    {
-      "id": 6079,
-      "message": "خب، باید بگم که کم کم دوباره داره از هرمس خوشم میاد",
-      "date": "2026-12-11T22:51:33Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 25300,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Matin SenPai",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/mgufjhpzmZjtL92wdxsd94NUWWDU5JNsKzCSf0jMgJUCpDDJC9Qo06SqYg_hRgs5WYcCg2-x6UzfWG0BXt1E1MvJ4Z-7qCy1bEvjhwrk7jEEl_lxLf97YDVts_Vq6vqobf8vBiohQUmqZMiTGCYccTfQ5fbSUFf6-1MY6xCTLg0Xx1r83ck9taFY54J7bsj-ljPu2i0prVrElykeWKk0TxPMjjAoGf_-fmEAsdbxSM7S2PcV7bH5bl9RX11dbdzP6ZBP6TGjsWgr_zUhI9iSZIg7--pKQV1Jyncy0kpouMeg1jW3tWkqvxEIfYMznPozjkmHI0AURB9dM0xiaUkwkg.jpg"
-        }
-      ]
-    },
-    {
-      "id": 6080,
-      "message": "\u003cb\u003eهارنس سنگین مدل ضعیف‌تر رو نجات می‌ده، مدل قوی رو خفه می‌کنه\u003c/b\u003e\u003cbr/\u003e\u003cbr/\u003eتوی r/AI_Agents خلاصه‌ی مقاله Freehand v2 از Microsoft Research رو گذاشتن؛ ۵ تا بنچمارک و ۱۹۱ دور ارزیابی. طرز کارش این شکلیه که هارنس سبک فقط یه ابزار bash داره و پرامپتش حدود ۲۰۰ کلمه‌ست، در برابر هارنس‌های رسمی با هزاران کلمه دستور و بیشتر از ۲۰ تا ابزار.\u003cbr/\u003e\u003cbr/\u003eروی Terminal-Bench 4 مدل‌های رده پایین با هارنس رسمی ۵٫۱ تا ۶٫۷ امتیاز(از ۱۰۰) جلوتر بودن؛ مثلا کلاد کد با Sonnet 5.5 شد ۴۱٫۶٪ در برابر ۳۴٫۹٪.\u003cbr/\u003e\u003cbr/\u003eولی روی مدل‌های frontier ورق برمی‌گرده: Freehand توی هر ۱۱ حالت برده، میانگین ۵٫۱ امتیاز جلوتر و هزینه‌ی هر تسک ۴۵٪ کمتر؛ ۳٫۸۹ دلار در برابر ۷٫۱۴ دلار.\u003cbr/\u003e\u003cbr/\u003eفعلا همه‌ی تست‌ها توی کانتینر با دسترسی shell بوده و استک بدون shell هنوز تست نشده.\u003cbr/\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5375129357373165375\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9497.png\u0026#39;)\"\u003e\u003cb\u003e🔗\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"https://www.reddit.com/r/AI_Agents/comments/1yiecvr/heavy_agent_harnesses_lift_lowertier_models_by_51/\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eمنبع\u003c/a\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5069150690295677651\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E29C89.png\u0026#39;)\"\u003e\u003cb\u003e✉️\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"http://t.me/MatinSenPaii\" target=\"_blank\" rel=\"noopener\"\u003et.me/MatinSenPaii\u003c/a\u003e",
-      "date": "2026-12-12T06:33:01Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 23500,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Matin SenPai",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/hpnVYz8zw-wcrJsHWJYMAOozkt32FFPQ61YpV2M24-PEoZAX4YM_cYnL2zI5N8QFlapihNA25p_rYV9UrZ2qmFqiv2P6v4mctn0ibIEZH5Z_7nr33vE3V6UshT_vP4PowxXcjki5FUhCdHQ4UfGFVQftosN_8Dq9SUoTDbb0MLDj3r8HKJf9ByMaQnzMMM2Rg1fHwrnh-TqvjZJ8AS8FSbNYtJhYyeh2srDVNmiInz_-mC23qlph6d-LdvtTacHr3ITAJNyljny0NuvCnQKM41nZV62SmDdkOCWgSLTmMS_BYNNHvenUejC6BYyBg1mdrJCtU2rnaUQNfMom1Miz7g.jpg"
-        }
-      ]
-    },
     {
       "id": 6081,
       "message": "\u003cb\u003eپیشرفت Astra توی سه ماه؛ همون صحنه، این بار صددرصد با کد\u003c/b\u003e\u003cbr/\u003e\u003cbr/\u003eپیتر گوستف سه ماه پیش با GPT-6 Astra صحنه‌ی معروف کریگ فدریگی توی اپل پارک رو توی بلندر بازسازی کرده بود؛ خروجی محو و شبح‌مانند بود. حالا با GPT-6.3 Astra دوباره سراغ همون صحنه رفته، ولی این بار بدون بلندر و صددرصد با کد C++ رندر گرفته.\u003cbr/\u003e\u003cbr/\u003eویدیوی اول مال سپتامبره، ویدیوی دوم مال امروز. خودتون مقایسه کنید چقدر به اصل صحنه نزدیک‌تر شده؛ شیشه‌ها، بازتاب‌ها و جزئیات اتاق خیلی بهتر درومدن، هرچند خود شخصیت هنوز بافت شطرنجی داره.\u003cbr/\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5375129357373165375\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9497.png\u0026#39;)\"\u003e\u003cb\u003e🔗\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"https://x.com/petergostev/status/2131487507871322476\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eمنبع\u003c/a\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5069150690295677651\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E29C89.png\u0026#39;)\"\u003e\u003cb\u003e✉️\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"http://t.me/MatinSenPaii\" target=\"_blank\" rel=\"noopener\"\u003et.me/MatinSenPaii\u003c/a\u003e",
       "date": "2026-12-12T07:41:02Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 23500,
+      "views": 25800,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -159,11 +21,11 @@
       "media": [
         {
           "type": "video",
-          "url": "https://cdn1.telesco.pe/file/Np5SY0qD1oeVZey5Ow1p0MHWoQlLX_QZ7jmIuqf7Qy9-t55r3lf7VdUFAPUWi_m8xJ4ao0eIMwkizdBxbdvcSgKLkmIyozV_qUWP3RNUjw8HThB_Fr7eP62tZ8I6-eJJ0ZT5SPYb5kRk0ln2MuIObJ1OPquD5vpt3_RIJJLIfL4WInovhWPk7-8F5kjc2L43VBdN0iPXO7LB4645NM5Ic09ActirbALozTL-JHvY-AkRN6za7mGXzK_lZhO7AfqlFE07FGnuoyxSz7ijSvQit4TH42oy1sJVQAeZMQgFhr14w2nswDc5DOngTCpZBtJCbmhPsCt79KI73bO-7BgKDQ"
+          "url": "https://cdn1.telesco.pe/file/vsThpsXDgweJmEl_V4FI6-AHZpTP2ikDelDpkXhlRcN3i3YX8npcCCRwpPbZDPsUbAPMJabUMmEe1SEdgFFlKqBqmV9ddGwSjWlXnW1_oyLrwTqr813R33IfszkSMcaUyXovN25S7I0qJhK_HBWGQpzN6fbyKyo_rf5OYwLcSnclcp84hVVJJlFeo3Ez4KI21cB8bpETqq26j4amAqn7cqRF41OZDirWWqACaRwtdFxlhoRJVY0OhReYKXJS9jj67ELBGEvHkApzDOjnAMXSemnI2C1mvMG9uDQOO0qO5kcKKIssITkkW9S0I1iptu9InzvvVGi-CRe4outPkMfi9Q"
         },
         {
           "type": "video",
-          "url": "https://cdn1.telesco.pe/file/Jl3OyljfkQzLvCMk81VYqRh_wjfzSF8z0ebFMdNd8yj9kSE6BqvcMZSptcayOuG2G6wViAcTXowke03WHHDYlCDlZQQQLeh-oi6GnNfFpIKDKlU3FTEgdkeUuAh2nbAWGyn9ls8XYgdpF9cVmtSmoC4Y9EUqT3IdSNvQEdGL5jGsNlNdjqgJqZa6wKsxtb_xcicNd5VRRfpAywKfYQwIW_cq8oJHHwX2JlnZM4TSS_Us081FQE6YiisGlWTEebBIsG5EyvT48iiywKedqBzuaTdXkgqjUksPYtBOanCyo9gVpKApLyE7KrAUQsMHN10LMfxzr4tuDV9VcTYaIOb2QA"
+          "url": "https://cdn1.telesco.pe/file/L2KwMdnUB7AehyYuI_T0yWYiNTChxOpGEanIMUQQnEyq5vaqP93lgke0jX9XN97MXVlogUhofD4tEk7WLFLzmt6f4m6feNOWPfaw-6ISDHliI76yasxfPSpmeJFwnQ6RkDGV3LKfs5-zmpGQfXe6JNqbCE7Z0DTKO6rKFx3W_B0Yqzl84MAh3ghwej7bMLvo_1OIJ1azuHsDQo7UKFr_DcMf_1bAjKxqSLPeCopFGxZcaxNHPGpgx90cfxnS3QW5qQcLJqgdnYthmdpmDQ7pXA9GTCuenpzDPoTjSd7di9IBDAPgrmAAWM1OIAI0t6f9QwFzQh0H8PLpbSHsFmSaxw"
         }
       ]
     },
@@ -173,7 +35,7 @@
       "date": "2026-12-12T10:16:01Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 23700,
+      "views": 26200,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -181,7 +43,7 @@
       "media": [
         {
           "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/YO8ShkVVtsG-b3vTnqVRSG_YCj1JwKQa7lo2KbFzGLPc7wkePcgYp4KL2nV0wSll9FOVzi4Ti5bWsaUxHQqKoIlVn-yeQEGG-khiDcy6PKIykgj1H3ku7Gke6mpNIvlcSvfpeeq1x0QKJlpJpuzmKCBTxbe-42w4sKCLqprgQWMv4-tht-TvBQwKYMCt-JBjlhvItNkRE4Sqb5lt1CArQXKylda379y5rkFfG0C9ts-n6Yv6hPtEaDIHAw_98ArGuEYAE8MTSvC4dKDoUnAJvBRYqGmiOL8lkKR0WWo_mNuLbgOVwr0DEiuVKmK5cr4jhVWURE-p7yLpgIuBBLQZvg.jpg"
+          "url": "https://cdn1.telesco.pe/file/IKHtaAqbY0H-Q63atjOj0YFBmxUuJFX2RRKrfLkRj5kyStOk_BIKEKyZafJ1eBfxOFk06tR8KFOzwfnEk7Eu6-fwTpyMI1vVIG-0TNGumDGVlkK0tc6KK0ht6rSDOXw3SwDUhOtOaEzQqu_xJRUREW_BIT1iIbyTQc7StsUvMWwzmYrLzdYvKJGRaA5TWEeOS4ZATd6jQVrnULNBn3vApDseMkE3oJsaXzg7gAQsPk21IksFj3IIzoC_5pv9x4KtSgIHr0KhAB1uVFzLlGBiRXjSU0TDksDVs5z6FYhecBhh1WINCYCVjGpH9jd2p93Giug_Dzcd7b6CAZE7JKgOnQ.jpg"
         }
       ]
     },
@@ -191,7 +53,7 @@
       "date": "2026-12-12T19:00:10Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 22200,
+      "views": 26400,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -199,7 +61,7 @@
       "media": [
         {
           "type": "video",
-          "url": "https://cdn1.telesco.pe/file/dLa2IrGPhGBxbrLMpcONtmdze3t0RO2XrdnXv11WyL10eqtAO7hepDUaaUZ6tbGpm5F7nr63KQy_JODfkdpMjyuIJonPxEq34ETBk6qsHRU-X6BjmNP_bKjpF2u3_fgHBLTlikcEIF3wXg_Ea1L5pu8Uk0a6MDWjEiElBQC_13pRh8aCci480LSJoU0MfZZ2Mrpn-UMEvW2pqNTKFmU4j2M_Rft3gA03abPi6Pe1A1e3LlqeIkC_mrNhVzFgkshq6Pxx6HUVLV9DmxLUDGpysGgzjLYQKtnfI56W-KIuZtBIK8exVE4TutTEXkzumsb3AFVkKXu0wo_PUTodCcghuA"
+          "url": "https://cdn1.telesco.pe/file/BQ4OhkpXW-qjlQx08BwHFKFsz3wWzF-ICm7cFWgaYSd1DEhv64DcRzSC_foI8RA6Wr-k_5Oyy-AySkdkDGH3YU6cmdY4ePM3ZyfCnBpyb0QYDpuxT4Uc7VUfSeVo9x7r-GRUq7QnOOwj8rfeFJwxDfEmQpbUaGJBZzHqx7pCO4v9K-Dp9w9yE0dQDeXqg0cSKVpIk-WgrTHbsIZfqpwuI6POOHiY37TeyJ6fkp3a36Gtyhigo21weFTJdWTfCk9mK4NXGSKFY484dOerTlQW6cDMBWCZwm4Gp3SEMmZjOjwVH2rD4nAwwnUEo5GFrxzb7roFvwFsFqM2VhKZpznDPg"
         },
         {
           "type": "video",
@@ -213,7 +75,7 @@
       "date": "2026-12-12T19:35:12Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 22500,
+      "views": 25900,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -225,7 +87,7 @@
       "date": "2026-12-12T19:50:12Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 25000,
+      "views": 29300,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -233,7 +95,7 @@
       "media": [
         {
           "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/XLkECfpdkmZpW8qcFz-TyGEJIocgj2SdirtS-KGMnOskSB6yUw3eIkR1ZTQNeD8gtQ4tPRXEXXc9vwotgdj6V6B_kmTRz68Vb5o_M8YCWT6k-B9O26WRCyFZ621m-cazssBzCHTiRvCsHqC9ook99BtOAL8z-A-Trj0RY0WwjkqDd_Cx-48DXmymyr4iGPQqvSeUCcNc9vX6sfBHRbvFK3n_TlTVDDAlolcpecViXhneVbK6mkrp5zv5xob-Qp1rmIjm_ppYLjutFMUZqmDDnmgFiQR4PU4V-JlCAxxvsPf3L1L6gl9RxnsQn0jqaSjm7TzojlxUMEooHnokzwh19A.jpg"
+          "url": "https://cdn1.telesco.pe/file/rBQ5D5FK2W-mmFPoyxxQsJHpKlJhbTJdN9gBBDiM1sNmPtntxKdc4w1v4Bgexf4HL1OXpK3pqIioCR-qIHLd4rsL8z5g3x0WlOxmIrLI2VOyIzR0Jp19oG4AoQyK6acfM_QfIW5llffrEmVjsHLXZAb-gloJKnrWNwn8pxh2PMVjB09BO-m5KxI8Uf7dUi0XiK00r0Wobll_YG0NGd3WJM3507iv3w3aMPl6FhPJbXJtyH51tlPyfr9L3HoVuShWOXyuwYMD8WlmfTguOVoPeunmZwMwjGwcJeiN0PYvEyvmmEwnDL674b_FtGW1TZyDJOP3a2-1JqhZWu4aoAQxMg.jpg"
         }
       ]
     },
@@ -243,7 +105,7 @@
       "date": "2026-12-12T20:17:01Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 24600,
+      "views": 29100,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -255,7 +117,7 @@
       "date": "2026-12-13T04:05:09Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 24400,
+      "views": 31200,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -263,7 +125,7 @@
       "media": [
         {
           "type": "video",
-          "url": "https://cdn1.telesco.pe/file/Ta4NdcoHiE7if2adff95yKKfYWzshbQ2jhsb6yiGpnlgdyphS15X6_Z1GqgDT87OqCjzyHH8YCIgzacfooOu5PEWyJxMqriUh6kNLKRSVXqI_wHJRJxKAB5kZCs8LtJ52XsH7HFz5xBFWremmFwwO2X2YTBiuZzyaykUGL3ZuOLjdY65dQM19Dal_ax3gA5vhUss6LeqZalKtySvfAv9KgKfIYCc7WVyN0DQUbWORdEp0Z10dep9mgvYTyldYK0E86-38qPfbl94DQpj0R0umPm14JaAGBsahfCkIpacxa35b1fT2yLRLq2XBAOmRDnGPXuygVnSE62sQdxHZX-K8A",
+          "url": "https://cdn1.telesco.pe/file/Fb7SGBGb5gNHRZFof4sV7sYBCd43LbQzEtYe1E-0sQYPQ_mnojewFpMKZQYXPmO4ZbBL3ZASHZIdojnNX6e639EyxuM609Fl7FaBPVPhAL7JBGHLr_aJVx2B-9GCV8qr-oJ57t6DPcT_ncAhSsb_I0QWbjt-8ZbF1K8PGgdtYYZ0QLrtSA_nKQuN-NdNszvxuHPku3jXiMH1ObP8aOAg3ZsTKFJJXpp8QPfz_Svs6NkeSD2j-Ck7Kxw5l2_Fj75IP3LP7K-_TH9lGBpsfM0T44cTWkMfG6YoRh2tsOFmBXa0j_3P3tEMn0QxkcfaSZYB287IwsK5q4UqT1_TO9DFuA",
           "width": 1280
         }
       ]
@@ -274,7 +136,7 @@
       "date": "2026-12-13T08:23:01Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 19900,
+      "views": 28200,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -286,7 +148,7 @@
       "date": "2026-12-13T14:36:31Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 10800,
+      "views": 29200,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -294,8 +156,159 @@
       "media": [
         {
           "type": "video",
-          "url": "https://cdn4.telesco.pe/file/c-sGtAhLQGrb5qKARvM8YurZCPlV9ZzIqfpwM4whW1CcwDUh7_hrl5RKL9GvDF8ZzFpS94xJQIKhm6ICMDmugX3UqfJogqdVU9it39EPDsvDTtmqG488k2ET-APLFCnXmDOEkffRjWrqy4Wra3j_uSslGN2b2Sh49t66yUSSNRaqWfnNSxecjGkxp8cIZ86uK3eZfeq42kGJprbwOF6Jctf4a8s3jcENr1OEr826HqfBi9r1q5O91h4LJa2j1n-2DmEFZGXtjcCkRCECc4v8tZc9OTmWhSqjLDhpXS5PmRIKurOsRm8B5El_1Z_QrMuqlxh8xA8V3NxX6eNBf8pcbw",
+          "url": "https://cdn4.telesco.pe/file/BhEKl3e9DmLKmdidJdggUhGrIpkcvs18BB2DrWhH2huc0iX2-tjXE0Ec_4PSR8HhlLq0YxGvshSr-JcOyiQqRPRQUWPO8ptAxTgiqZxxH6TLACc68d_d1MxRhiQ9sSAJIEtDZTDosUCDNyX-u2dXURD9A32DiCCMobDZbz61h8lbYC3RC_my4dg_QA1wEqOjYPvoYzy1HdvbuZ52_8wkKwSq75sLo6j5jm25BmMyoLZMXgFoe2o7agj-nxdhIaHOIWkda4J0E5iH6UfCoyB8tyGf2ls6TbjYDZ_txAQ1YjDXhccA0C7SxPKvGuCRo992njgJEjZ9LT-hZ6WJyEO1FA",
           "width": 1280
+        }
+      ]
+    },
+    {
+      "id": 6092,
+      "message": "هر بار یه مدل جدید مثل GPT-6.3 Astra یا Gemini Neon میاد بیرون، نصف تایم لاین سریع میگن به AGI رسیدیم. \u003cbr/\u003e\u003cbr/\u003eولی دمیس هاسابیس یه تست خیلی تمیز برای AGI گذاشته که کل این بحث رو می‌ریزه به هم.\u003cbr/\u003e\u003cbr/\u003eمیگه یه مدل رو فقط با دانش تا سال ۱۹۰۱ آموزش بدید، بعد ببینید می‌تونه مثل اینشتین در سال ۱۹۰۵ نسبیت خاص رو کشف کنه یا نه.\u003cbr/\u003e\u003cbr/\u003eدقیقا مثل همون مثال بازی Go که خودش می‌زنه. میگه AlphaGo حرکت ۳۷ رو پیدا کرد، ولی یه AGI واقعی باید بتونه از صفر یه بازی به عمق و ظرافت Go اختراع کنه.\u003cbr/\u003e\u003cbr/\u003eحرفش اینه که مغز انسان تنها مدرکیه که نشون میده هوش عمومی اصلا شدنیه، پس استانداردش خیلی بالاتر از انجام دادن کارای اقتصادی روزمره‌ست. اگه مدلی از همچین تستی رد شه، اون وقت میشه فرستادش سراغ مساله‌های باز امروز مثل ماده تاریک یا نظریه ریسمان. ساختن یه فرضیه درست از حل کردن یه مساله آماده سخت‌تره.\u003cbr/\u003e\u003cbr/\u003eبه نظرم صنعت فعلا داره سمت ابزارهای خیلی قوی برای کارهای واقعی میره و تا یه هوش مصنوعی که خودش سوال علمی جدید بسازه هنوز راه داریم. نکته مثبت حرف هاسابیس اینه که معیار رو از بنچمارکای حفظی می‌بره سمت خلاقیت علمی واقعی، هرچند از اون طرف برای کارای روزمره هم قرار نیست حتما منتظر اینشتین دیجیتال بمونیم.\u003cbr/\u003e\u003cbr/\u003eدمیس حقیقتا نابغه است!\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E29C8D.png\u0026#39;)\"\u003e\u003cb\u003e✍️\u003c/b\u003e\u003c/i\u003e\u003ca href=\"https://x.com/0xKaveh/status/2132097003031060700\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003e0xKaveh\u003c/a\u003e",
+      "date": "2026-12-13T18:55:32Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 26100,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Matin SenPai",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://cdn4.telesco.pe/file/Sta3k8uX7zf7GFPz9PfwWKPU-WZ-SWy8U34v1XFkMMLkZ5LGEP6X_WEFylXTpcHU5LW9p06gPB2DdZGM18CX3QxLZyCDJUzLHhvH5yPP_WUKmqCDFoyGBBPwtnHfm1vwag_f5oRwXt1lLscZE7hc89wctwiH6qPRZQ3eVG41nMe811WwcbpYSdynB4ructk1zHQbLq8bR5CEWCkBwA_9iCyktoHy4REbblKACf9KSA659TgcQC2vBdu0rJ8mzLTXDuSLVP5MAn3IpM4CNGabKOaxOw9Iwpb1aXX9WIuniTdREIE2_CQIZlOnsIREH6dAhD7x7mojG4MGchuImsiq-g",
+          "width": 1280
+        }
+      ]
+    },
+    {
+      "id": 6093,
+      "message": "این بازی اسپایدرمنیه رو که با آسترا ساختن میتونید از اینجا بازی کنید: \u003ca href=\"https://25d.earthtojake.com/\" target=\"_blank\" rel=\"noopener\"\u003ehttps://25d.earthtojake.com\u003c/a\u003e",
+      "date": "2026-12-13T19:10:03Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 24400,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Matin SenPai",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://cdn1.telesco.pe/file/QOfANGG-ZPaauN2bNdN8bjapDywlzPrldv6paFxtNrGlazhFmxup1-A_eRdzRdIBsnO4-AIwdF7LMHTdl-VcyLJiECaPOtZV8cYlBCKvkmRkGI81RFDqFVbgH2zve6l06_kmUEycJD8fsVYvM4KF4Bi9RawQY-zhEW05Rd19tMLDMyEeyl9rHEqLjV7-mE3pwYHJjqVthmwJtNN9Oxf0SN51rotRrbWYQ3OhABBTiNrf_NTGoeJt9EKK7P9ko6nfXyqDuuXcqGAQYg6-txGc38yabiQyHXPQxKDFueSoRRrRpKs8_rnMHjanLqJ4UjkmhZwZj7Hz0MqvSvIH8arSIQ.jpg"
+        }
+      ]
+    },
+    {
+      "id": 6094,
+      "message": "اینم ویدئوش\u003cbr/\u003eاینم کدش: \u003ca href=\"https://github.com/earthtojake/2.5d\" target=\"_blank\" rel=\"noopener\"\u003ehttps://github.com/earthtojake/2.5d\u003c/a\u003e",
+      "date": "2026-12-13T19:12:03Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 24700,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Matin SenPai",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://cdn1.telesco.pe/file/rEFERmzR_VVTUXeR96YtrIG04vy2lqlz9hetiCbV9XR_UFSiiCNhzEioDepdsTETBcnv-Fdi0urvV_rGMDQMkRbA13HM4mK4DBqU90EkfMuOM4f9xfQ7faSHWH1LTdDR9wZCQdjf27v5EwQ8xnTqPTFSDB2FA2vJEacqorCA5A11MK5XItxBUVxcrLoUahNb8vtD-UoBmBSofWcDP92YcZ9XRrjniUnjicLD_orzQn-LJV53ptGIj1OowXft-9GoQE9bIuM3wBNg-b-jNiCcxZukgYrJ9KmZgNRx59Opqfe5_WMfTjDsMPCVsBLMDrvo7aE-pvyMjR6Cg0upegNTbQ",
+          "width": 2560
+        }
+      ]
+    },
+    {
+      "id": 6095,
+      "message": "یادداشت سازنده:\u003cbr/\u003e\u003cbr/\u003eاین بازی با یه پرامپت (وان‌شات) ساخته نشد.\u003cbr/\u003e\u003cbr/\u003eحدود ۶۸ تا پرامپت، طی ۲۳ ساعت، با Astra 6.3 توی حالت persistent بود.\u003cbr/\u003e\u003cbr/\u003eباید فیدبک‌های خیلی دقیق می‌دادم تا استایل و فیزیکش درست دربیاد، کلی هم تستش کردیم و بازی‌اش کردیم، و دو بار هم از صفر شروع کردیم.",
+      "date": "2026-12-13T19:12:32Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 24800,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Matin SenPai"
+    },
+    {
+      "id": 6096,
+      "message": "مدل جدید GPT-6.3 آسترا دیگه صداتون رو به متن تبدیل نمی‌کنه، بلکه خود صوت و حتی لحن حرف زدنتون رو مستقیم می‌شنوه.\u003cbr/\u003e\u003cbr/\u003eاوپن‌ای‌آی فقط با صدای ضربه‌های راکت توی یه ویدیوی تنیس، کل زمین بازی و برخورد توپ رو به‌صورت سه‌بعدی بازسازی کرده.\u003cbr/\u003e\u003cbr/\u003eیعنی مدل از روی صدا می‌فهمه توپ کجا خورده، با چه سرعتی رفته و بازیکن‌ها کجان، بدون اینکه اصلاً تصویری دیده باشه.\u003cbr/\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5470060791883374114\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E29C8D.png\u0026#39;)\"\u003e\u003cb\u003e✍️\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e\u003ca href=\"https://x.com/AppleFarsii/status/2132165075137912955\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eاپل فارسی\u003c/a\u003e",
+      "date": "2026-12-13T20:18:01Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 24800,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Matin SenPai",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://cdn1.telesco.pe/file/oD95x__D0kOSLe_on-VcelaL9zfbiUc16Ntsl4IYaMdCKilmaVO4yWWoelMmZqidsuPSCufoMlFxRu9mjWxasW6PsE41qaPhpGnXhvKZX9LqxSDRv0v1rkXqNeVWPe7Z6Vbj4hxhoZhI5XHmA8YjHqE_ivl87OW_G-TIssp4fjMblG3jiEhO9nPhTXnf6sB4cc8_GtNxURcIK7OVNr_lipMmYJzXyNWr5MFxPNcZpNnaZtiDa-BupB2Cpe1wJoTqL4zWmUhiYsslIk-9rHg6Yh1eaS0S52FjGo739iHzxjDmlbyq6EW7QaWzYMCXTvcG-X8m-73TH7zyVVGEmvGtEw",
+          "width": 1280
+        }
+      ]
+    },
+    {
+      "id": 6097,
+      "message": "\u003cb\u003eکمپانی MiniMax مدل DeepSeek رو گذاشته داخل اشتراک کدنویسی خودش؛ ۷۲٪ توکن کمتر\u003c/b\u003e\u003cbr/\u003e\u003cbr/\u003eمدل DeepSeek Flash حالا جزو همه‌ی پلن‌های M کمپانی MiniMax شده. طرز کارش این شکلیه که توی MiniMax Code، مدل M4 پلن می‌چینه و نظارت می‌کنه و قدم‌های تکی کار رو Flash انجام می‌ده.\u003cbr/\u003e\u003cbr/\u003eعددهای خود کمپانی روی ۱۱۱ تا تسک مهندسی اینه: ترکیب این دوتا حدود ۰٫۶۸۱ تا ۰٫۶۸۸ گرفته، در برابر ۰٫۷۰۰ برای M4 تنها؛ یعنی یه ذره کیفیت کمتر، ولی هزینه‌ی توکن ۷۲٪ پایین‌تر.\u003cbr/\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5828136609102438835\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9982.png\u0026#39;)\"\u003e\u003cb\u003e🙂\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"https://www.reddit.com/r/LLMDevs/comments/1yk5zfa/minimax_now_puts_deepseeks_model_inside_its_own/\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eمنبع\u003c/a\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5830185042214659019\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9982.png\u0026#39;)\"\u003e\u003cb\u003e🙂\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"http://t.me/MatinSenPaii\" target=\"_blank\" rel=\"noopener\"\u003et.me/MatinSenPaii\u003c/a\u003e",
+      "date": "2026-12-14T07:56:44Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 19500,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Matin SenPai",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://cdn1.telesco.pe/file/msaE_sdv2y0nOjKlRhy3OgdfhPZ9KnZ7MMQqCowEhSlg6QV6HzwC8-H1Wjt8kE3qSmJAYiEfIxcTey1wdq1lkk1ibvkXsHZVJNnUMfcfcIMkDck1Yk8vyFp4QVg8w2yy2SuOcFNhiXOpYRU_qciMMXRKFqfHr2SFXBJH4rziOjrDWzRRlLJF6_-EeSAwnAbedMf78F93HjrEKkgHUsXhjtBIfRr-OJn-ALH6mWLb2-OLgdK2aHqci1UxVDkzrZXtbiFIm9fPuU8ohmvDM0F-XiId1vdYULFoIYR6KcuWPMTWyXX0DQuzKwzQ1FtFfTW9HvBi2itUFbrlBnM6J4abag.jpg"
+        }
+      ]
+    },
+    {
+      "id": 6098,
+      "message": "کمپانی MiniMax مدل DeepSeek رو گذاشته داخل اشتراک کدنویسی خودش؛ ۷۲٪ توکن کمتر  مدل DeepSeek Flash حالا جزو همه‌ی پلن‌های M کمپانی MiniMax شده. طرز کارش این شکلیه که توی MiniMax Code، مدل M4 پلن می‌چینه و نظارت می‌کنه و قدم‌های تکی کار رو Flash انجام می‌ده.…",
+      "date": "2026-12-14T08:10:30Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 18900,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Matin SenPai"
+    },
+    {
+      "id": 6099,
+      "message": "آقا بیدار شید دیپ سیک مدل جدید داد",
+      "date": "2026-12-14T14:22:19Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 13800,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Matin SenPai"
+    },
+    {
+      "id": 6100,
+      "message": "\u003cb\u003eمدل DeepSeek-V4.1-Flash-1214 معرفی شد\u003c/b\u003e\u003cbr/\u003e\u003cbr/\u003eکم کم عددهای تاریخ مدلهای دیپ‌سیک V4.1 داره از دستم در میره اما شاهکار کرده حقیقتا\u003cbr/\u003eاین سومین مدل ارتقا یافته‌ی DeepSeek-V4.1 flash هستش و با قوی‌تر شدن قابلیت‌های ایجنتیک و سرعت بیشتر، اومد که رنده کنه بازار رو\u003cbr/\u003eمنم خودم اطلاعی نداشتم اما یه تسک ران کرده بودم از یه ساعت پیش روی api دیپ‌سیک که گویا از همین مدل داشته استفاده میشده و از قدرتش شگفت زده شدم",
+      "date": "2026-12-14T14:25:32Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 13800,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Matin SenPai",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://cdn1.telesco.pe/file/aq7nU3EHbe00h7ibjpQRHYTfirkHrUNmhGcb_8INAO0Xgu2rpOFOyaBeogclf57lJ1Vej1DUFM964syE-5KSIUvaK2RjD7o6pNSaCbE78vruLNypv76RvJ9QMZpIMVsHDly1xYze_KrhfQb5ui54aioviSCBhVK-hiHnmlXlGFEHNPG6Y4321yF3ESc3a3WNtprcHrhEs7nG3F4YlCRXawbr-h5RWDYlYXuynrml4NQsyR-BavuctmcKdUwdQmQ6aMMkkOKoJDx7hT3BpvbZNfcj6m4N7U8QjtvKYQdBzffpmQH920JTaR9zqqDz5Q4aAVNyR_uxEPRCIjzRVh42WQ.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://cdn1.telesco.pe/file/fLgjvNierV4TspF9UuvcQs38lLpHrpMPgx8HXyk47zjvs2C1p30kgAVxIB6geTkqgaLC92j2pVvPIw5GGjyIH70gmBDDL5hgL57eU-JXrORyWQ2QJSPB585hF7O6V5WBgEcp73Nvfn2VjxyJ7JIy_l9wI1DXOrGE2NhQURJCC4tkkOLilgA2m_RapcBHljlAog6k139CxPSKXpAM83aXy35IN2QHEulBSca41fhpf6KFg9Ea8U00-sS47RkXQZTi1qt6uS73WpooJdxJ0hQw7lUFQfeTLrtNnBY2wMcCseeC0kxPAhTSZTyIfD0x9bP6m9iqo3QqEUOq88XHt3FSKA.jpg"
         }
       ]
     }

@@ -3,17 +3,17 @@
     "id": 0,
     "title": "Farsi VOA",
     "username": "farsivoa",
-    "photo_url": "https://cdn1.telesco.pe/file/qYlNTb4t7FBmsbR6cuqC6ObmCS0mNFo8ivcIQIug0Ih5HSJFtRCZmdgC6rz2IQbJXPd-E7sdlvANlb-zudh_98bxX-YjJDm5_9yzqY2lA5LyTrFbs6xPE8vVWJj_GqW5ddA322zAnoIHCgqTDPdcECjTe3WvMqRTW0RmLLsvr7Tqzi-ogS6EO94P8JZO9Htx4L_8gtPaEozvLM_QiDT0btkhE9hW1feHd5CZZ1efuSB5inP0JH9FQr1g9zCAgBubf1dzuAHAyF0gXGFOOLD7noEAxFzE0Erl3T1IklxTag5XxGAJu2fwebhlv-_hrToz0veyadKKdI5ufgTIKaykmA.jpg",
+    "photo_url": "https://cdn1.telesco.pe/file/Y1y2E7s7a2wU0d-FIy4b9R8mVqVtce1Y0og0nxBmIvF3-gwWJq9fd1iNfzaZpcooD31J8s_8QrRb3TfCD9p919wbcoa6JtW5Dmn9AITDefn-tKZDs85Yo-uk7V8W3Hjr0aBYMZFphCJ1NeS-iNsfEJyHfUkGY9jGX1szDYaDtJoDS9xsHIKkCvGrPmESXbjQgqSrYFOXDSyDz-Bdc993XrdYO3x86grCntA1ZR1-CLWilOZjZqcQ6kDk-7fUK-t1foHR5_7AvDnKdj0IHqc0X6ke8xxgAifYcNhc-O96a2rUfCssQpJXjI72nfMrC9tkpAP8cYD5cQezcsfZAk148A.jpg",
     "description": "تنها کانال رسمی بخش فارسی صدای آمريكا\nعكس، خبر و فيلم هاى خود را براى ما بفرستيد:\n@sendVOA"
   },
   "posts": [
     {
-      "id": 240383,
-      "message": "یکشنبه ۲۲ آذر ۱۴۰۵، بازنشستگان تأمین اجتماعی در شوش تجمع کرده و نسبت به تورم و گرانی، دستمزدهای ناچیز و نامتناسب با هزینه‌های زندگی، خدمات درمانی نامناسب، بیکاری و گسترش فقر در میان کارگران و بازنشستگان اعتراض کردند.",
-      "date": "2026-12-13T13:56:22Z",
+      "id": 240573,
+      "message": "رفع اختلال گسترده در اینستاگرام، فیس‌بوک و واتس‌اپ؛ متا حمله سایبری را رد کرد\u003cbr/\u003e\u003ca href=\"https://t.me/FarsiVOA\" target=\"_blank\"\u003e@FarsiVOA\u003c/a\u003e",
+      "date": "2026-12-14T21:45:43Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 1900,
+      "views": 1380,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -21,18 +21,18 @@
       "media": [
         {
           "type": "video",
-          "url": "https://cdn4.telesco.pe/file/T0bIDGfW50ONICv60HtFxNxXpTFxPXSxRSgLi7YD5hztNVdhL0P8ZDzWUzeI72tO5paVyQovMIk1DvIGbH4a62JsurXzw8IqlVgKjE5szMbfvs5OE07VdO43mV2l169f9IIpSH44CJYVJ5HBgAcb9WZs-qu323Em4foJzuh1rZI-C1gatBa8dA1VXRLWffTe2ZKgS0TMeqvVKWI65U-haog1SzTmTe8oQE0JtCsyyUDzDCVPG0VUAcL8epMOAm-VDj5IsDafsvSz0GMLPAjuLaoAs5kyOaZhMZdfsbER7Ej2VFL69vcxdu9g211pWBSqudoPcbssD7Bvkjr-yG_0pA",
-          "width": 1920
+          "url": "https://cdn1.telesco.pe/file/GO9JozY-TQ7g_xw4P9VstV4FAOOsGQmMaxZC3RVjpPKwu9opZpXrnbyol9EU6Dlq8Kpp0CaMNsoTTBqaqQg-oH6evEhIOtFkekXnaKVXJP3P4fU4Brx-a03KVQZ8oXwtWopDaqgQc37uwpa8_WeIPf5J-4Wtx-tzX-xF06aoEQiFG8I8WHLvKK2Tjzqfq4YHDejHGAjfogwC1enscFF5OeVCD9YrKGU2oaZhrMy-nuvAtdkUrqiI36-S3VKcjFeluGP5X1zj6q6d0KHmz-aZ2MN5F1C_r5jHeExTMsyXLDOq_19A7SBk0YMg0iGbBuJrVo4KIU04pg0pStgTX_nvfg",
+          "width": 640
         }
       ]
     },
     {
-      "id": 240384,
-      "message": "افزایش قیمت دارو و کمبود تجهیزات پزشکی دسترسی بازنشستگان ایران به خدمات درمانی را دشوار کرده است. در گیلان، سالمندترین استان کشور، بیش از ۱.۳ میلیون نفر تحت پوشش تامین اجتماعی هستند، اما این سازمان تنها دو بیمارستان در این استان دارد که فاقد امکانات آنژیوگرافی هستند.",
-      "date": "2026-12-13T13:59:25Z",
+      "id": 240574,
+      "message": "نشست چهارجانبه در ایران؛ منافع منطقه‌ای در برابر حقوق مردم افغانستان\u003cbr/\u003e\u003ca href=\"https://t.me/FarsiVOA\" target=\"_blank\"\u003e@FarsiVOA\u003c/a\u003e",
+      "date": "2026-12-14T21:57:01Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 1960,
+      "views": 1290,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -40,18 +40,18 @@
       "media": [
         {
           "type": "video",
-          "url": "https://cdn1.telesco.pe/file/tOGjTF9tGInXIkPuTCNAvewmWZt1Um3ug8ZEdfAmua0EStUzIJhoUkGV6FcCzvXonFn6r9eNQiRH4X3-nRw6zUp3VZDBukOcbHU2ryJlMSJCqF5uuoMZOn4Z0tLqjBkqcypOGEbU3deXB7isuuwvxyF8X5QC1_kGv5ADPUg5VTuN93CiTjzTk8n5dsDnSEjKhlEEk5hOaVSsUwzrsNdWf6W16QAO9TZqqijfwbznWxVjh4DXcEHDSTmPhRHsFZwM0di2Fv27T7YuP42V0O1sm91tkxZmitNVebLswbYlS7fZJSyVmruqv8vrPJ8cbBgfgqioKvlCjr5aN9epP-oJyw",
-          "width": 1280
+          "url": "https://cdn1.telesco.pe/file/sBp1JTW-KfUI-5aj76dI8k-zNvzjpBqKXOOZlT2Y-6QWOzFaE__SAi_0LwZWduBMKR64stwMY5enPWx-pSju0Wx0mCPqv0-AvCx5ukCIVmIr02S8PtxYVnsrGTilfC8ll-_n0HQb4CdVknf67avkJrf6pdIAaZc07Wko5wd-m7dtKOvdlGGEEj1nUG0BqPLng4ucHZT5OFkiDkMfBE8nIIxjn9_RSKRGhYv10Z2S6XoWqCqQXLTAAuCkibZxzW_pLCb5vxp5hq2IQvqJlC-iQuvThxj82NCYaluey8Fmf7HajHZUqwyV0EZcYrNiSgknQiXOtQEepSAp2MaVKeEV7w",
+          "width": 1080
         }
       ]
     },
     {
-      "id": 240385,
-      "message": "حساب وابسته به وزارت جنگ آمریکا روز شنبه ۲۱ آذر تصاویری از پرواز هواپیمای رئیس جمهوری آمریکا مشهور به «ایر فورس وان» بر فراز ورزشگاه مت‌لایف پیش از آغاز مسابقه موسوم به «بازی آمریکا» را منتشر کرد.\u003cbr/\u003e\u003cbr/\u003e\u003ca href=\"https://t.me/FarsiVOA\" target=\"_blank\"\u003e@FarsiVOA\u003c/a\u003e",
-      "date": "2026-12-13T14:02:02Z",
+      "id": 240575,
+      "message": "پوشش ویژه نشست گروه ۲۰ | پرزیدنت ترامپ: چنان ضربه‌ای به جمهوری اسلامی زدیم که با ۱ سال قبلش فرق دارد\u003cbr/\u003e\u003ca href=\"https://t.me/FarsiVOA\" target=\"_blank\"\u003e@FarsiVOA\u003c/a\u003e",
+      "date": "2026-12-14T22:00:48Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 2090,
+      "views": 1220,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -59,177 +59,27 @@
       "media": [
         {
           "type": "video",
-          "url": "https://cdn1.telesco.pe/file/gDx4A78UddHzZ5AVa62yLFInly7bZBD47h3GomKoHL7VZ7Miz6xao38ri5ec-y6Fbvs0xSuTptVxWQWaZZB09qwnh8UwOQh0SYxI_Bsan2UDUEKY0R81Pza2gBfschZ0Eo6zRx1H1a3NU8AKoy0TvSOhU-IFwIFjMWza9MGY1NlQ1nptU5oMr_JIXHpFv7dF7zmLfya_Pvp_2bjkL82xMLIjNiXv_dkYOPBPScku6ghiuVloIbrJrgKxqKi178O11tIkTOZHxhLgGmw9fpHmjgwwarwQkHTfXHbnyM19qhc2qkMVXVKHozREdyZTJRtD7RHInWBM85rEErV_Em5aHg",
-          "width": 1920
+          "url": "https://cdn1.telesco.pe/file/ACYmQ3Qb8xlR-6qE8hmekXLdqhd-6JrXrJWk5oNFVDC_Qy9MGQvBwZ19A7qgusW57F9SiiZ1CYUSHF_ViHPUXJlNrTwoa9SCvxjzXiZL0KXinZxpaI-jHiX-v-WS3__dLK_-uqGQbxIlikRiyjG3mvOJazTAiSB1ZnTDqcB_jsgmdKmlrQWflvg4KVOV-aE4swglJfd2rKTQkAZ9RL28_8Xw6K627R8u6okcIvxSwvADVPVpJ1LwLh3IlWwZErdEmROfgfSstDFuCPy_GhObqcYBekjOajMZx5dI6NiQgQNAgOL3cAic-xiyp7xtg_UIUx3eYyTeq2_GCCKw-cMjbA",
+          "width": 640
         }
       ]
     },
     {
-      "id": 240386,
-      "message": "\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F94BA.png\u0026#39;)\"\u003e\u003cb\u003e🔺\u003c/b\u003e\u003c/i\u003eروسیه از حمله به سه کشتی باری در دریای سیاه خبر داد؛ تشدید حملات به زیرساخت‌های اوکراین\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E297BE.png\u0026#39;)\"\u003e\u003cb\u003e◾️\u003c/b\u003e\u003c/i\u003eوزارت دفاع روسیه روز یکشنبه ۲۲ آذر اعلام کرد نیروهای این کشور در جریان حملات پهپادی شبانه سه کشتی باری را در بندر اودسا و آب‌های دریای سیاه هدف قرار داده‌اند.\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E2AC87.png\u0026#39;)\"\u003e\u003cb\u003e⬇️\u003c/b\u003e\u003c/i\u003e بیشتر بخوانید:\u003cbr/\u003e\u003cbr/\u003e\u003ca href=\"https://ir.voanews.com/a/russia-attacks-cargo-ships-black-sea/8234449.html/?nocach=1\" target=\"_blank\" rel=\"noopener\"\u003ehttps://ir.voanews.com/a/russia-attacks-cargo-ships-black-sea/8234449.html/?nocach=1\u003c/a\u003e",
-      "date": "2026-12-13T14:04:28Z",
+      "id": 240576,
+      "message": "\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F94BA.png\u0026#39;)\"\u003e\u003cb\u003e🔺\u003c/b\u003e\u003c/i\u003eهشدار وزارت خارجه آمریکا به شهروندان خود: به هیچ دلیلی به ایران سفر نکنید؛ هم‌اکنون آنجا را ترک کنید\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E297BE.png\u0026#39;)\"\u003e\u003cb\u003e◾️\u003c/b\u003e\u003c/i\u003eوزارت امور خارجه آمریکا در یک هشدار امنیتی که ۱۱ دسامبر (۲۰ آذر) صادر شده است از شهروندان خود خواست به هیچ دلیلی به ایران سفر نکنند و در صورت حضور در این کشور «هم‌اکنون» ایران را ترک کنند.\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E2AC87.png\u0026#39;)\"\u003e\u003cb\u003e⬇️\u003c/b\u003e\u003c/i\u003e بیشتر بخوانید:\u003cbr/\u003e\u003ca href=\"https://ir.voanews.com/a/8234984.html\" target=\"_blank\" rel=\"noopener\"\u003ehttps://ir.voanews.com/a/8234984.html\u003c/a\u003e\u003cbr/\u003e\u003ca href=\"https://t.me/FarsiVOA\" target=\"_blank\"\u003e@FarsiVOA\u003c/a\u003e",
+      "date": "2026-12-14T22:13:14Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 2340,
+      "views": 1200,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
       "sender_name": "Farsi VOA"
     },
     {
-      "id": 240387,
-      "message": "برنامه‌های فشرده رئیس جمهوری امریکا به عنوان میزبان گروه بیست",
-      "date": "2026-12-13T14:45:19Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 1710,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Farsi VOA",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://cdn1.telesco.pe/file/GjEx7frt99O2CcCkm7RQPAJNVoajjFDOCAuv-UCnTZHn-cA8Wu6SfaoRZRp363C-XWaSIvd840wzLDHXvhbR7iLxppA01MRRRxIsX_1UP4ftY4q6hRu12ERLe1JdsW-6RLT0_phEm-xH2C1fI-vHhlpC1dGAUcuc0qU1WuBFJS5gPOlEL0PzS3L0rp6GFCXf_Cr1wGlNw__7lwqaMNE8LOFyYErmYzHcQP3YA7qdrkq2Vh0zTxCCQjhpCjsMdGsdEgTAYtXl2_QrzLhMtRbw6t7hPqRfRLt6Q6vMWUQVuvOuS9WUuL3r92wF6ncpnpYf3FgEYxs6DS1u5YgVKrWt6g",
-          "width": 1280
-        }
-      ]
-    },
-    {
-      "id": 240388,
-      "message": "حسن هاشمیان می‌گوید آمریکا پس از ناکامی نیروی موقت سازمان ملل در لبنان «یونیفل» به دنبال تشکیل ائتلافی بین‌المللی برای احیای حاکمیت دولت لبنان است؛ ابتکاری که می‌تواند معادلات امنیتی منطقه و نفوذ جمهوری اسلامی در این کشور را تحت تأثیر قرار دهد.",
-      "date": "2026-12-13T14:56:07Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 1580,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Farsi VOA",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://cdn1.telesco.pe/file/l_50zTg1Q4eCFy1Cd5WGpIVV9H74tE7JNtKeX9PiS_KpxlWUQXL1rJ7YOZMyKNsZW1W2mSWwDnF43-S2trXdVIL4Nk-aJJ06208T_2YqhdZXdWTRfAdErtVABBKx-_zd8AfYkLw6HTlWZ5Oe0hWZfsgpg7pBP1C9vXV08QUqwNoC9aMeOyNBmzujKqmM7oLiV8gMxmO6337L2zMA46LbgzGqfaEmyiqtmR5Uc3x2ksWthFWi_jg5m3mS3CdayOQyC0TIj6X5H2nKqPDGu7KY4USRgoGbxwNhiSnxve8Ddlowlz97XtkTrSaXEbf9bIr-rrr7bpH8ut1sroBAbcP_5Q",
-          "width": 1280
-        }
-      ]
-    },
-    {
-      "id": 240389,
-      "message": "\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F94BA.png\u0026#39;)\"\u003e\u003cb\u003e🔺\u003c/b\u003e\u003c/i\u003eگارد ساحلی یمن یک نفتکش متعلق به ناوگان سایه جمهوری اسلامی را توقیف کرد\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E297BE.png\u0026#39;)\"\u003e\u003cb\u003e◾️\u003c/b\u003e\u003c/i\u003eگارد ساحلی یمن یک نفتکش مشمول تحریم‌های آمریکا و اروپا که به عنوان بخشی از «ناوگان سایه» جمهوری اسلامی فعالیت می‌کرد و در تلاش برای رسیدن به بنادر تحت کنترل حوثی‌های مورد حمایت رژیم ایران بود را توقیف کرد.\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E2AC87.png\u0026#39;)\"\u003e\u003cb\u003e⬇️\u003c/b\u003e\u003c/i\u003e بیشتر بخوانید:\u003cbr/\u003e\u003cbr/\u003e\u003ca href=\"https://ir.voanews.com/a/yemen-coast-guard-seizes-iran-shadow-fleet-tanker/8234466.html/?nocach=1\" target=\"_blank\" rel=\"noopener\"\u003ehttps://ir.voanews.com/a/yemen-coast-guard-seizes-iran-shadow-fleet-tanker/8234466.html/?nocach=1\u003c/a\u003e",
-      "date": "2026-12-13T14:57:18Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 1770,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Farsi VOA"
-    },
-    {
-      "id": 240390,
-      "message": "دها هزار نفر از مخالفان دولت جدید اسرائیل با فراخون بنیامین ناتنیاهو، نخست وزیر پیشین، در تل‌آویو تظاهرات کردند - گزارش رانی عمرانی از اسرائیل",
-      "date": "2026-12-13T15:14:47Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 1360,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Farsi VOA",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://cdn1.telesco.pe/file/kF5WWNEPKQUzCEZiPgVoS0ibXLaiOB1BClQyKblKuzZovwkvyL-iFUDEIiVBpYmNGFWExdoZlSXH9u8ybLNgAB5KkSLAxkRiigptnlAZsbuo2SVWLq1wVSDPT7wfbHj017PUdXUTdadXIpnYK3bH32mkvJGp-U56mb6CXbjg2q8N7piqc8YtDO6Tgme7FVkOWbEBuk5SGgFNyvqtHQ-ajHYKUwXzhs4VsNyJkzgVe-nZ7LziJpG01MpuqCSXAf3Qn9ng7HwQYKeJ77o1oI6SE04AXpi5Z_1qC4x-ku_vzsyP-f2YdX68EDglGiOFexJBrzEQdsGoJ_w2ftpWMF6RFg",
-          "width": 1280
-        }
-      ]
-    },
-    {
-      "id": 240391,
-      "message": "دور دوم گفت‌وگوهای بغداد و اربیل بدون توافق پایان یافت؛ پافشاری الزیدی بر اعزام ارتش به مرزها و مخالفت رهبران کرد",
-      "date": "2026-12-13T15:17:41Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 1350,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Farsi VOA",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://cdn1.telesco.pe/file/iuSPbYbPc7oF31I2LOcL8swK8mmyg4dkhaDoRl-_0aoEm-K0sx_hMcGWfm7h_0yXGTldhhEYXFhz6GiTxL3ZKD4qTz7i1QmftxBfJz77LONWCgxhqeyUe0ELWFRsmW9vno5o9wwK4DMJbTdgeWjaXPYmQ9cx0PemQ8w68xCFJjYTsiOAtsWg-wnIuaSvA3meyG5moJ05n58BWAtvrX1X3DS45Y1lOqafNtljOzlENjmM5LQRGEQDao9qS-nyLKIGKYoWw8MyZvXS9_G5VUbiaEzGDwGz3T5SHfgKsWP986Rts87Mq2Ddwii0T8DguYHRhqESzSkYM3sj9G7kxEakAw",
-          "width": 1280
-        }
-      ]
-    },
-    {
-      "id": 240392,
-      "message": "نگاهی به تاریخچه ضرورت تشکیل اجلاس سران گروه بیست",
-      "date": "2026-12-13T15:22:03Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 1230,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Farsi VOA",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://cdn1.telesco.pe/file/bydGL91O-uBHF7cTJpMm2Ieqs2EJuG1wcmHPhzX9tdEzVRXkmxbbLhRzX-MZcMACBgloBXa8iLzlOlNuHaf-0deFYSigdGaiK_dEI5mo51sR9MK5gLG9uQ5O70K3MmpGkaCK9XnwVsrkxPjs8noqPncACtOnsrnznKlbPiKOQsX5k32aDzXlff8Y7rxB3nxxhT-6Cayj_LPrk8J2TiYboc2oqci7WMlAQJVTdufak2M9gU8eo8uOeBIGyq4nX2TA2ylv_7iE4NZQ0mWgpV3cyJV_bLpn-0kxtxe3UovP1KwNu_yb7GWW0f6VjnUhbJYJRR9tAb8MxRGR0bHux_PCTQ",
-          "width": 1280
-        }
-      ]
-    },
-    {
-      "id": 240393,
-      "message": "در آستانه نخستین سالگرد اعتراضات خونین دی‌ ۱۴۰۴، سخنگوی سپاه پاسداران روایت تازه‌ای از این اعتراضات ارائه کرده و مشاور عالی فرمانده سپاه از تشکیل ۶۵۰ گردان برای مقابله با اعتراضات احتمالی خبر داده است؛ اظهاراتی که بار دیگر عملکرد دستگاه امنیتی جمهوری اسلامی را زیر سؤال می‌برد.",
-      "date": "2026-12-13T15:23:26Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 1260,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Farsi VOA",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://cdn1.telesco.pe/file/CN7A3hcSHh8jvtTZMwb1PZeYuXA8YL7aRSrvL_t2BVRwMk_YR5VWjd6QPfRcGfwEH0_d14LW0M8HjkrUjSd0oppb_ao0TU-QElRBAUZ8ZUJxDOaJ-HFVwg-RjSZn0WnOzNWbVcOZ17H_H4AlvkANkmXSWOtSAIJ5OLOFIjg77NKina1WGxBv9vxQwQNlwF6UKPolZ9ppeeE3DrNqafc6jlof_tdY014wURMfvdHwtfBx2z9kmCc6U1cnWQPkA3a-C1AGuBft3r1p5AueeuVpaPGU1f02Cn5iC8Si-tCffhYeWbP-rwUdsZ6SS56MP7fpdJQU6jd0EEAhwajpqv5Pdw",
-          "width": 1280
-        }
-      ]
-    },
-    {
-      "id": 240394,
-      "message": "\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F94BA.png\u0026#39;)\"\u003e\u003cb\u003e🔺\u003c/b\u003e\u003c/i\u003eپرزیدنت ترامپ در نشست گروه ۲۰ توافقنامه تجاری با ویتنام را امضا می‌کند\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E297BE.png\u0026#39;)\"\u003e\u003cb\u003e◾️\u003c/b\u003e\u003c/i\u003eکاخ سفید اعلام کرد دونالد ترامپ، رئیس‌ جمهوری آمریکا، در جریان نشست سران گروه ۲۰ در ایالت فلوریدا توافقنامه تجاری ایالات متحده و ویتنام را امضا خواهد کرد. مذاکرات آمریکا و هند برای دستیابی به توافقنامه‌ای مشابه نیز پیشرفت قابل توجهی داشته است.\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E2AC87.png\u0026#39;)\"\u003e\u003cb\u003e⬇️\u003c/b\u003e\u003c/i\u003e بیشتر بخوانید:\u003cbr/\u003e\u003cbr/\u003e\u003ca href=\"https://ir.voanews.com/a/president-trump-gtwenty-vietnam-trade-deal-india-china/8234476.html/?nocach=1\" target=\"_blank\" rel=\"noopener\"\u003ehttps://ir.voanews.com/a/president-trump-gtwenty-vietnam-trade-deal-india-china/8234476.html/?nocach=1\u003c/a\u003e",
-      "date": "2026-12-13T15:25:57Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 1350,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Farsi VOA"
-    },
-    {
-      "id": 240395,
-      "message": "\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F94BA.png\u0026#39;)\"\u003e\u003cb\u003e🔺\u003c/b\u003e\u003c/i\u003eرهبران چهار کشور عربی آغاز به کار دولت جدید اسرائیل را تبریک گفتند\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E297BE.png\u0026#39;)\"\u003e\u003cb\u003e◾️\u003c/b\u003e\u003c/i\u003eرهبران مراکش، امارات متحده عربی، بحرین، و مصر با ارسال پیام‌های تبریک به مناسبت آغاز به کار دولت گادی آیزنکوت، نخست‌ وزیر جدید اسرائیل، نسبت به گسترش همکاری‌ها با این کشور در جهت برقراری صلح و ثبات در خاورمیانه ابراز امیدواری کردند.\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E2AC87.png\u0026#39;)\"\u003e\u003cb\u003e⬇️\u003c/b\u003e\u003c/i\u003e بیشتر بخوانید:\u003cbr/\u003e\u003cbr/\u003e\u003ca href=\"https://ir.voanews.com/a/arab-leaders-congratulate-eisenkot-new-israeli-government/8234464.html/?nocach=1\" target=\"_blank\" rel=\"noopener\"\u003ehttps://ir.voanews.com/a/arab-leaders-congratulate-eisenkot-new-israeli-government/8234464.html/?nocach=1\u003c/a\u003e",
-      "date": "2026-12-13T15:43:11Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 1030,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Farsi VOA"
-    },
-    {
-      "id": 240396,
-      "message": "یکشنبه ۲۲ آذر ۱۴۰۵، گروهی از بازنشستگان تأمین اجتماعی در اهواز مقابل ساختمان اداره کل سازمان تأمین اجتماعی استان خوزستان تجمع کردند، و در اعتراض به کاهش شدید قدرت خرید و بی‌توجهی مسئولان به وضعیت معیشتی خود، شعارهایی از جمله «کو مهار تورم، دروغ نگید به مردم» سر دادند.",
-      "date": "2026-12-13T15:43:54Z",
+      "id": 240577,
+      "message": "شاهین‌ نژاد: کدام کشورها از کاهش صادرات نفت ایران و جای خالی آن در بازار جهانی سود برده‌اند؟\u003cbr/\u003e\u003ca href=\"https://t.me/FarsiVOA\" target=\"_blank\"\u003e@FarsiVOA\u003c/a\u003e",
+      "date": "2026-12-14T22:15:46Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
       "views": 1190,
@@ -240,18 +90,18 @@
       "media": [
         {
           "type": "video",
-          "url": "https://cdn4.telesco.pe/file/EVWswC7D1SktzI8pIPQQ673iZZUNVtSyIJiJV56kAUZlT-PcxwXCIWEpEX0MOc6MLP2ltdYqtm20tN4CiZM-Y65i-pQlJWvGyaLgp1Oq18WLss3RSgusMxxJmOQf_4lOQDzgF2YZqaYGo90qxo9vbit51UnqyjTeSIKdEzVopQVDSLA9W9tGBCs9RcCKtg66kQ_pMyife9dVT0qITz9WTic4tVbnX1a9czxXzKhVEHxamqBPh-xWlyFvqWKLBSG7F1gn6LimkCtGNPrXGWXiYkOXu6CKuQB1UBgVWONzVoyMjr2yGqj3Qu40DhD0HqmAmEuWo75w2rOFGavVO3YYFw",
-          "width": 1920
+          "url": "https://cdn1.telesco.pe/file/R2BEqg_34H3vHeI7kmVcM4OK6Kcs4b__AsVq2jOc-7ga7EX95fSitHNcxX2kYMB3afIKVoTsiGbHzjkGtRVMt0ZYwfbC1jISNxHXGYBJxoqWHvi1UWhOcXwsLGTc9FzOtK9L60B3iyb38JPPtwIa34f3a2CZPJ9RRchRMoZjDJeq9ppebaw536vXR7cDdz8-yQB6XL3Bmxd2QaEa6denQBYVr8cEmKewFjyK35i8WaTcgFM4vwfKA6d4hP5pxLn6Eb3rHW-o05tllCf14ZA_b_OqZ4xQu6mSX73s6ArZcVxkFvK3vnWTD1a0PtwTbUeb_rbe62j50ncPL_ScdcQr-g",
+          "width": 640
         }
       ]
     },
     {
-      "id": 240397,
-      "message": "دالغا خاتین اوغلو، خبرنگار حوزه انرژی، معتقد است مصرف گاز بخش خانگی، تجاری، و اداری بسیار کمتر از صادرات گاز ایران است",
-      "date": "2026-12-13T15:43:54Z",
+      "id": 240578,
+      "message": "پوشش ویژه نشست گروه ۲۰ | شوخی پرزیدنت ترامپ با نارندرا مودی: می‌خواهم با او در هند رقابت کنم\u003cbr/\u003e\u003ca href=\"https://t.me/FarsiVOA\" target=\"_blank\"\u003e@FarsiVOA\u003c/a\u003e",
+      "date": "2026-12-14T22:30:11Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 1250,
+      "views": 1020,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -259,87 +109,30 @@
       "media": [
         {
           "type": "video",
-          "url": "https://cdn1.telesco.pe/file/LEhwvrh0ObECoIjUcAs-4DD72s2qzbBU02fhdVS7Lj7Qqjpi75-JXMXVQShw7YpXN-d8KvHA-0KaF3Byp-5zgG6bGAF1n0Vf9nuv8FgiKd_E6UXfqkb827zJrD_O3ADvqVPvRK0DwYxcLVb0C4SczwsXNVZbqxEw7C-k2mHS6_Z2S3T_j7vd_ADWhVLz_wsanD2lNyVDLmONeAZkpFFqQqKWipbfBFDAFmH6H9Nfs493OJm2HGAiTQbzOyAYrmTMZXpeUhJ9h56sAwbDeb0jQXAZD30Z-EhMAhH2IPMULdx7MSflfSQcvyiERpbcmBF0P90bhP9Ye4bDdGollvkceA",
-          "width": 1280
+          "url": "https://cdn1.telesco.pe/file/VO21WnMdiu_E3E2ivreCEpoO8no5iRy3uvXo9zaG9OHz5iB2ilbyESl_O_5TlS5g0VeRjlE7PWAscH1_KrgRpoQgumpVmIALMkvn03U87JmFG9lOdqETi_y2-Eg4TjxEuDtu6SGrSRde-Grzg72xR-jnIiv216TVV8UU-N8U1m4n8ILNC7znVvKIi5TY5STqhot8Z1kZ67eaVjO91RQO2Ruu-Yg2QZ6a_WncUtOj08m0q7dflz-igGq7FzBY5JUzno47xnW-6mnv1Sx2kj7IQqo0P9b4Jn3t_NKni-bEnt3VNXN65WpgrHuCbg_xSWKGd3b1PB_HCZbgS9HLe_bq1g",
+          "width": 640
         }
       ]
     },
     {
-      "id": 240398,
-      "message": "گادی آیزنکوت، نخست وزیر اسرائیل، سفیر جدید این کشور در آمریکا را منصوب کرد - گزارش رانی عمرانی از اسرائیل",
-      "date": "2026-12-13T15:47:38Z",
+      "id": 240579,
+      "message": "\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F94BA.png\u0026#39;)\"\u003e\u003cb\u003e🔺\u003c/b\u003e\u003c/i\u003eحملات سایبری با کمک ابرهوش؛ رویترز: ناسا و ده‌ها نهاد دیگر در آمریکا هدف قرار گرفتند\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E297BE.png\u0026#39;)\"\u003e\u003cb\u003e◾️\u003c/b\u003e\u003c/i\u003eخبرگزاری رویترز گزارش داده است که نزدیک به ۸۰ نهاد در آمریکا در سطوح فدرال، ایالتی و محلی، از جمله ناسا، وزارت انرژی، و اداره ثبت اختراعات این کشور، در موجی از حملات سایبری با کمک ابزارهای پیشرفته ابرهوش هدف قرار گرفته‌اند.\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E2AC87.png\u0026#39;)\"\u003e\u003cb\u003e⬇️\u003c/b\u003e\u003c/i\u003e بیشتر بخوانید:\u003cbr/\u003e\u003ca href=\"https://ir.voanews.com/a/8234982.html\" target=\"_blank\" rel=\"noopener\"\u003ehttps://ir.voanews.com/a/8234982.html\u003c/a\u003e\u003cbr/\u003e\u003ca href=\"https://t.me/FarsiVOA\" target=\"_blank\"\u003e@FarsiVOA\u003c/a\u003e",
+      "date": "2026-12-14T22:41:50Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 1190,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Farsi VOA",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://cdn1.telesco.pe/file/p9Lr4-DUW4WhoyaiqE2l6Ba-6VxM6gX7LpUDw3SqSLfHgJFVrXfzy3L23TTtMykRz383Iq3JDbSSPVKV5BiQkfQma7FhH7OQXh4c_GWnicSUMcMBLr4vefc8Lg-zE_vcoZLkskgdwRkjgJfOCO2DmMDH4HOqrP1XSJQfB4RHx9nSulVtwBObLYMk6T-enegsAV85syNBoj9vDr135KMzyvG03waMw0zTSz8_mLESzTZdnuINDJKS2yZGyn_5nGRDkU9p8pWHyajXo4SfL11HwsX4GtTZfUt9mPbAWvA0vXHRxTee2WNoQAZ-voBfsXfFllZ7J57kKQkn3V_xfuoFZg",
-          "width": 1280
-        }
-      ]
-    },
-    {
-      "id": 240399,
-      "message": "حساب وابسته به وزارت جنگ آمریکا در شبکه اجتماعی ایکس روز شنبه ۲۱ آذر تصاویری از حضور پیت هگست، وزیر جنگ آمریکا، در مسابقه فوتبال آمریکایی میان تیم‌های نیروی زمینی و نیروی دریایی و شادی او پس از امتیازگیری تیم نیروی دریایی را به اشتراک گذاشت.\u003cbr/\u003e\u003cbr/\u003e\u003ca href=\"https://t.me/FarsiVOA\" target=\"_blank\"\u003e@FarsiVOA\u003c/a\u003e",
-      "date": "2026-12-13T16:02:55Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 740,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Farsi VOA",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://cdn1.telesco.pe/file/H8AFLXkNB3J-x7nDxMvOPuaQ0_S_341S2WmU3dmRXdACz3dz9OPxIsxiLAh_Xs7DuaB0xF19scl7RCj_TCYM4eHWLZk2yGDJLMwP7hywcVn7YyjAVSBFszlAGhhL6dEXx7o0UNUjbmvQul4StbJXATraVBnFt5zu5g7h9Cgvo7ZP9yTKmBp22cQGPTk1UFALXjJO0JjamfaL4zeeqDnSW7kqqQXHyUhrsWF9R-g6xu9IDE9TBEbWkhfnMCC_uc02MCeaKTv6ZsNciKDT1ioEpxlVdg5X2cXqGsCUPYpruJ2Gcpu7wp1JxxPbK3lcT0TTcfncw8jNp6Oz-TFd_vAwtg",
-          "width": 1920
-        }
-      ]
-    },
-    {
-      "id": 240400,
-      "message": "جیران مقدم، فعال حقوق بشر، معتقد است قوانین اسلامی موجب گسترش خشونت علیه زنان در ایران شده است.",
-      "date": "2026-12-13T16:03:04Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 767,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Farsi VOA",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://cdn1.telesco.pe/file/DI-AJD9GlB8B5l2M95bXDbPLCB_WtZ4p_MThx6yzuqHhoJ8U2pesci76hO5GQ-6rd63ZHbehCNwYTPVduyCujgR7x0kKT5XLBu8aqIvyhUtj_x9IWcczcdlfz0Oz5haGk7DOAB3vpEe88I2qyhs1tt96Q1vMkKWPxDj-MHtPsBKcx4d0ZD1AePdo-xyqOaf5uBzwxrDMnzl9XLP2mpMYNgDNF2qLw13QcqMFXdBlQGn-I2hnHXudFiLfk03lvnEn4bjvyQthP8HkWAqIhbyYgTYEKtYtVYI_GPIVw9LmHUSj3ElFULm5Jq2q1nxtcQtmV1oKyiawaGDxyI6iGHVffw",
-          "width": 1280
-        }
-      ]
-    },
-    {
-      "id": 240401,
-      "message": "\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F94BA.png\u0026#39;)\"\u003e\u003cb\u003e🔺\u003c/b\u003e\u003c/i\u003eپاپ لئو هفت کاردینال جدید از جمله اسقف اعظم نیویورک را منصوب می‌کند\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E297BE.png\u0026#39;)\"\u003e\u003cb\u003e◾️\u003c/b\u003e\u003c/i\u003eپاپ لئوی چهاردهم، رهبر کاتولیک‌های جهان، اعلام کرد برای نخستین بار از زمان آغاز دوران رهبری خود بر این کلیسا هفت کاردینال جدید از جمله رونالد هیکس، اسقف اعظم نیویورک، را به عضویت مجمع کاردینال‌ها منصوب خواهد کرد.\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E2AC87.png\u0026#39;)\"\u003e\u003cb\u003e⬇️\u003c/b\u003e\u003c/i\u003e بیشتر بخوانید:\u003cbr/\u003e\u003cbr/\u003e\u003ca href=\"https://ir.voanews.com/a/pope-leo-seven-new-cardinals-new-york-archbishop/8234485.html/?nocach=1\" target=\"_blank\" rel=\"noopener\"\u003ehttps://ir.voanews.com/a/pope-leo-seven-new-cardinals-new-york-archbishop/8234485.html/?nocach=1\u003c/a\u003e",
-      "date": "2026-12-13T16:10:06Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 544,
+      "views": 1100,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
       "sender_name": "Farsi VOA"
     },
     {
-      "id": 240402,
-      "message": "رایزنی‌های تام باراک در بغداد؛ تأکید بر «استقلال اقتصادی» عراق، جذب سرمایه‌های آمریکایی، و استقبال از ورود برق ترکیه",
-      "date": "2026-12-13T16:21:45Z",
+      "id": 240580,
+      "message": "اثر توافق هسته‌ای عربستان و عادی‌سازی روابط با اسرائیل بر موازنه قدرت در منطقه؛ گفتگو با بابک رضایی\u003cbr/\u003e\u003ca href=\"https://t.me/FarsiVOA\" target=\"_blank\"\u003e@FarsiVOA\u003c/a\u003e",
+      "date": "2026-12-14T22:45:42Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 166,
+      "views": 1010,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -347,8 +140,207 @@
       "media": [
         {
           "type": "video",
-          "url": "https://cdn1.telesco.pe/file/WDw4kzXpDoWO4NL2N1SomOwlrDCfQz12x7E3e6EYEvsm0j1IwfG8x9Slm5T4niYKGOP6bB_SLN4ATaPtcoXn4SdcEaOICEDA6hqA0MPsqxmy3KCKmhwSkbSOWpnfP1-OGfGOdZqW4LuZESDL2o9sqZxFPL2FpmFuki8nw7LbaUmwg7DWv4m1O8ufldOyjEdtNZyXGCRO8L7Qdf8rywKe7hBJfTFsO1LINymsPsMwKBf4l-JPqfjZJWiwbH7-fMZhF2MMs_o3nAvO12Oj5mHBA34OEEkREFg7_dqPZSnaqnqcMgCgJrdSAzTXdH9G7wVUeTIKyO_UfpGFqwsIqaJSGw",
-          "width": 1280
+          "url": "https://cdn1.telesco.pe/file/dI-XxiM04gNS7GHKzYQOrLrfn3Cc2_-IyP2bOEdeVFyAhzlSdERIsxbqjRnfebliSYNd_KkBm_0OMM852wq6v7ocI-iwy1PRaLaRnf-zOMDDazm90EXNBztR5a_vn6X2OjGjGWVwDILwm9p0Rj11df1MGtOHRLWhTJkxmEifYKy78loqbk6omHOp_qQpr8EIJgJ6c4EL_qKlk-CyJByaS_Ohnw54SXtQ-hV_lMeqpPONq7ygx78Jhgue6WMwAD3SPjpAehwngEijBZ57xFdgM1vBAcr4eDdRrgnb4ADCW5mbJQlp2C3yLeHGGO3MqeQSYT3I8YppKN5eq51WvoNgsw",
+          "width": 640
+        }
+      ]
+    },
+    {
+      "id": 240581,
+      "message": "\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F94BA.png\u0026#39;)\"\u003e\u003cb\u003e🔺\u003c/b\u003e\u003c/i\u003eوزارت دادگستری آمریکا: پناهنده عراقی متهم به رهبری حملات القاعده به سربازان آمریکایی باید اخراج شود\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E297BE.png\u0026#39;)\"\u003e\u003cb\u003e◾️\u003c/b\u003e\u003c/i\u003eوزارت دادگستری ایالات متحده قصد دارد یک عراقی ساکن کنتاکی را اخراج کند که به گفته دادستان‌ها، پیش از ورود به آمریکا در سال ۲۰۰۹، رهبری نیروهای القاعده در حملات به سربازان آمریکایی را بر عهده داشته است.\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E2AC87.png\u0026#39;)\"\u003e\u003cb\u003e⬇️\u003c/b\u003e\u003c/i\u003e بیشتر بخوانید:\u003cbr/\u003e\u003ca href=\"https://ir.voanews.com/a/u-s-justice-department-seeks-to-deport-iraqi-resident-of-kentucky-accused-of-leading-al-qaeda/8234983.html\" target=\"_blank\" rel=\"noopener\"\u003ehttps://ir.voanews.com/a/u-s-justice-department-seeks-to-deport-iraqi-resident-of-kentucky-accused-of-leading-al-qaeda/8234983.html\u003c/a\u003e\u003cbr/\u003e\u003ca href=\"https://t.me/FarsiVOA\" target=\"_blank\"\u003e@FarsiVOA\u003c/a\u003e",
+      "date": "2026-12-14T23:09:04Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 880,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Farsi VOA"
+    },
+    {
+      "id": 240582,
+      "message": "حسن هاشمیان: غیبت محمد بن سلمان در اجلاس گروه بیست؛ تصمیمی امنیتی یا پیامی سیاسی؟\u003cbr/\u003e\u003ca href=\"https://t.me/FarsiVOA\" target=\"_blank\"\u003e@FarsiVOA\u003c/a\u003e",
+      "date": "2026-12-14T23:15:39Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 815,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Farsi VOA",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://cdn1.telesco.pe/file/OdY4MVJz78eQ9T_HIqdCHHffLS9rMq7tKXSGDyCoMvAxmsEzfJjO9yUZP-AsTVUTGh2zmi6_XAkjcEHqLTxD8vYuEtyGf0pKvH4ClLm68ldbPtS4oyBn2uGwkBn7cl648tG8b099V1yQrPtz92IrgfSe9BpXL5oBdKnTzOfxH6pjv_fGl69ctqu5YkKmqH6KFhfIHWAzqulreOkY7OzI80eKEdAnGSMWy5btQuAcTBt8mxpoznBsUcNoDB2BouXqJLT9zhgr7OnzmSfXniNAWcVLWCyV0iltRpQOtcUDErh3_TtHXYbqM3RNp0kobu4K2xbT50D4Ghcm2XN2mbpM8g",
+          "width": 640
+        }
+      ]
+    },
+    {
+      "id": 240583,
+      "message": "به گفته بن‌تزیون مکالس، تحلیلگر ژئوپلیتیک، جمهوری اسلامی پس از وارد شدن خسارات قابل‌توجه به یکی از تأسیسات متعلق به نیروهای جمهوری اسلامی در تهران در جریان عملیات «خشم حماسی»، ناچار به برچیدن کامل این مجموعه شده است. او تصاویری ماهواره‌ای قبل از حمله و پس از حمله را در حساب کاربری خود منتشر کرد. به گفته بن‌تزیون مکالس، این تاسیسات مقر نیروهای ویژه سپاه در تهران بود. به گفته بابک تقوایی، کارشناس امور نظامی،‌ این مرکز نابود شده، متعلق به نیروهای ویژه نیروی انتظامی جمهوری اسلامی بود. این نیروها در سرکوب مرگبار اعتراضات مردمی در ایران نقش داشتند.\u003cbr/\u003e\u003ca href=\"https://t.me/FarsiVOA\" target=\"_blank\"\u003e@FarsiVOA\u003c/a\u003e",
+      "date": "2026-12-14T23:21:59Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 841,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Farsi VOA",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://cdn1.telesco.pe/file/poDMnqDai1a2q9NLpurhDIWP-xqYMgA0mLoFVWx-yFDVC5r7e6EcLTYrUpdw-2sbFlADTJ8f-alV0xU_jpWkrof4YJAFaYexDH2ghzh9sXu-H_qzuT4-UeGomvygYI9_kUlxxvZd4vf_7NjxCl_w3v0fF-WWgZ8m4A4sF7J1AEWOepehAXpoDrkuH5zwhxlMgtF_U3mM-TMDLpQqkRzSWsCeEgRVuTmkEoMl0TP-kfhgJ0ZQmbJXMCpt49dd1zks2lp5vUK7N7ZRC9Zk5OP4fXiKgQ5y6cJ0ICCi84IFNPVbWjXAc0kBReQOoDlyhggR95aBXNB7kbJszZZAcW7DBA.jpg"
+        }
+      ]
+    },
+    {
+      "id": 240584,
+      "message": "مهدی قدسی در برنامه تفسیر خبر: در حاشیه اجلاس گروه ۲۰ دیدارهایی صورت می‌پذیرد که اهداف آقای ترامپ را فراهم خواهد کرد\u003cbr/\u003e\u003ca href=\"https://t.me/FarsiVOA\" target=\"_blank\"\u003e@FarsiVOA\u003c/a\u003e",
+      "date": "2026-12-14T23:45:40Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 661,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Farsi VOA",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://cdn1.telesco.pe/file/Lm6xO0XckI7DffK8Nzm7ZaPFl_xOyaswPo6byg1HYIvbRSFTkNMYx1BbyEJgoSUl2qMKsvo4of_sqwpxHb5qa3xDVKGRzcaTNPzxWvlkRDSxHbsQ61Q2tKlMJOAswvNUH7em4T2WwNCtUo98pEmH7egybk38TIfGurotTKQwCQ-e2r35R8915NyazC2QL0LuinuIopQP4fqvGHzv-ObnNCX0cKeuj4ZBTsxNo7We36F8tZgfVXZ9zXSaMi37hbOeFXYM8TUJI0e4oxBKgDTI31PcbQjhxTDYQziN8rppTf2hkfT31JV8ZMwWP_uWh6m8-1eCCGQJaQFSXBNXIeV1DQ",
+          "width": 640
+        }
+      ]
+    },
+    {
+      "id": 240585,
+      "message": "\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F94BA.png\u0026#39;)\"\u003e\u003cb\u003e🔺\u003c/b\u003e\u003c/i\u003eحمله به یک نفتکش دیگر در تنگه هرمز؛ خدمه در سلامت هستند\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E297BE.png\u0026#39;)\"\u003e\u003cb\u003e◾️\u003c/b\u003e\u003c/i\u003eسازمان عملیات تجارت دریایی بریتانیا عصر دوشنبه به وقت واشنگتن اعلام کرد یک نفتکش هنگام عبور از تنگه هرمز هدف اصابت پرتابه‌ای نامعلوم قرار گرفته است.\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E2AC87.png\u0026#39;)\"\u003e\u003cb\u003e⬇️\u003c/b\u003e\u003c/i\u003e بیشتر بخوانید:\u003cbr/\u003e\u003ca href=\"https://ir.voanews.com/a/8235004.html\" target=\"_blank\" rel=\"noopener\"\u003ehttps://ir.voanews.com/a/8235004.html\u003c/a\u003e\u003cbr/\u003e\u003ca href=\"https://t.me/FarsiVOA\" target=\"_blank\"\u003e@FarsiVOA\u003c/a\u003e",
+      "date": "2026-12-14T23:59:03Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 645,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Farsi VOA"
+    },
+    {
+      "id": 240586,
+      "message": "خاورميانه و آستانه‌هاى بحران؛ نفت، تهديد، و آرايش جديد نظامى\u003cbr/\u003e\u003ca href=\"https://t.me/FarsiVOA\" target=\"_blank\"\u003e@FarsiVOA\u003c/a\u003e",
+      "date": "2026-12-15T00:15:45Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 543,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Farsi VOA",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://cdn1.telesco.pe/file/BDkJyiXZXhhJCS0LPQWuRu7c361ZzdCZWRbmh320CEjJfdfbywT3SUdUgWZYtuDfDnbzcap2s82LYa8DVDzSF6qcIW667WbO5dFB8MFq25jWhbmLWTJzZaHnXscQn_auMB_nEs28geZ3MCnajdeQq4w1880fBhEGV7xhxNAb7gcMRKmOidR-idQ3Ch07i_P9io23JalHn6t6vmdYwykPl56ZDfjZbScrvj5gkzzDom6JgAQaA_OaQpqeqKJQykZ_pRxvwVxhjEhmXIgG18aNuzyRcDfF7k53wu_ye1Q4N-9FUEXVQDjYs3uD2EBaUwSNLXPKDE9gWPhdOjV6FKzq6A",
+          "width": 640
+        }
+      ]
+    },
+    {
+      "id": 240587,
+      "message": "حسن داعی در برنامه تفسیر خبر: نگرش آقای ترامپ بر نشست گروه ۲۰ حاکم است\u003cbr/\u003e\u003ca href=\"https://t.me/FarsiVOA\" target=\"_blank\"\u003e@FarsiVOA\u003c/a\u003e",
+      "date": "2026-12-15T00:45:40Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 357,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Farsi VOA",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://cdn1.telesco.pe/file/h6Jqtnu30zXyYjjAVL0mBO2Wz_1jvgSu2zrNN4Xbal0CofyPVUmcgUvYvgQw05745RWuM0VS_ZDXI3149ZQ2GT4R7Nms9N46K6sE2DDObxzS9RT7FNpWxUoAzKmB_mVqwopzn2wwUk3MHuW1q5VoDERYfrAwBMFWZj6IGip4d1JR_U-geH2UkRCGaB5OT4AeJPP8xF1JS0mc7O9iXEifwWG_kHbKZcHCDKNN6Kp9JWDIupF1Os0Z8E-AO7AABS14xnJs1-U8KPEQ7pZlFT6yj93STfvUpJy-HPYbh63Z_25375blxhxlSUjQ1amIbrXiBNm7N7crA_rhz-HcsvFviA",
+          "width": 640
+        }
+      ]
+    },
+    {
+      "id": 240588,
+      "message": "به گفته بن‌تزیون مکالس، تحلیلگر ژئوپلیتیک، جمهوری اسلامی پس از وارد شدن خسارات قابل‌توجه به یکی از تأسیسات متعلق به نیروهای جمهوری اسلامی در تهران در جریان عملیات «خشم حماسی»، ناچار به برچیدن کامل این مجموعه شده است. او تصاویری ماهواره‌ای قبل از حمله و پس از حمله را در حساب کاربری خود منتشر کرد. به گفته بن‌تزیون مکالس، این تاسیسات مقر نیروهای ویژه سپاه در تهران بود. به گفته بابک تقوایی، کارشناس امور نظامی،‌ این مرکز نابود شده، متعلق به نیروهای ویژه نیروی انتظامی جمهوری اسلامی بود. این نیروها در سرکوب مرگبار اعتراضات مردمی در ایران نقش داشتند.\u003cbr/\u003e\u003ca href=\"https://t.me/FarsiVOA\" target=\"_blank\"\u003e@FarsiVOA\u003c/a\u003e",
+      "date": "2026-12-15T00:51:32Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 335,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Farsi VOA",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://cdn1.telesco.pe/file/sMWxLhDI257DHsJ61FhXx4ZoLLFM892YjnxkDlarOmQc5Rq_hMWBPKBaOImEVKaPeCyYnA8vgzfkghBhwMm0-jZA1DCKN9GlgfdmGVifXXk4ny-zxsEqTXN9kcI_xWRF8uHPhcTD9O0Qy-LoJyVVTQnbi_bmBt3Yj8cMVVz3LtEehJH_qneuBxynDsw7Rwo3JkVWnHtc7F7UvQZd-apgIyMlLUIkogDdKOmCapCH84qx1_WVpJKdeZT91OJKbearWK3mP30S6dI8kSm7riFN4meyMN6nuJz6FzzzlVBzL0vWyuddrPY4Djw7ohiYNVVVQPrgdNpCbBvi5p2Vd8VOCg",
+          "width": 640
+        }
+      ]
+    },
+    {
+      "id": 240589,
+      "message": "\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F94BA.png\u0026#39;)\"\u003e\u003cb\u003e🔺\u003c/b\u003e\u003c/i\u003eبسنت: وابستگی جمهوری اسلامی به دسترسی به بازارهای جهانی، بیش از وابستگی بازارهای جهانی به نفت ایران است\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E297BE.png\u0026#39;)\"\u003e\u003cb\u003e◾️\u003c/b\u003e\u003c/i\u003eاسکات بسنت، وزیر خزانه‌داری ایالات متحده، با انتشار پیامی اعلام کرد که بازگشت تولید نفت در کشورهای حاشیه خلیج فارس، محدودیت توانایی جمهوری اسلامی برای تحت فشار قرار دادن بازارهای جهانی انرژی را آشکار کرد.\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E2AC87.png\u0026#39;)\"\u003e\u003cb\u003e⬇️\u003c/b\u003e\u003c/i\u003e بیشتر بخوانید:\u003cbr/\u003e\u003ca href=\"https://ir.voanews.com/a/8235162.html\" target=\"_blank\" rel=\"noopener\"\u003ehttps://ir.voanews.com/a/8235162.html\u003c/a\u003e\u003cbr/\u003e\u003ca href=\"https://t.me/FarsiVOA\" target=\"_blank\"\u003e@FarsiVOA\u003c/a\u003e",
+      "date": "2026-12-15T00:55:28Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 338,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Farsi VOA"
+    },
+    {
+      "id": 240590,
+      "message": "پرزیدنت ترامپ در اجلاس گروه ۲۰: جهان با عدم دستیابی جمهوری اسلامی به سلاح اتمی هم نظر است\u003cbr/\u003e\u003ca href=\"https://t.me/FarsiVOA\" target=\"_blank\"\u003e@FarsiVOA\u003c/a\u003e",
+      "date": "2026-12-15T01:01:03Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 312,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Farsi VOA",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://cdn1.telesco.pe/file/VIz1w1BjKA5HqwvnakUttxYgS91duVzu4G8Vfv4s8fB8-xf2W-_kedBZoED7j2fl0o0LBVw43SwjfDIJ_X4p7GBMsu6axRaXZMFONySoCTAOymA8xqQCK57bu3E4MUFm9ctFSpwEFLSIT36ENEqBpKDJyjDGwZ_LWpEOZhCaeOxBueIps7bOFIr3ES2LqMP-bnqNJxSzeUm6Y84yJbM63F55w7wawFHpKEwAeX0VFY_hY1IQdGUFcjvvVzG-T6saF1yQ5ST_WYJygZgwDXoeTFmvlCDMv7SKMxkSQ5vn34DMZtNyL594glXpozNMDPja7Cvo2RGu-ZYnkijTyUSLUA",
+          "width": 640
+        }
+      ]
+    },
+    {
+      "id": 240591,
+      "message": "\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F94BA.png\u0026#39;)\"\u003e\u003cb\u003e🔺\u003c/b\u003e\u003c/i\u003eمحمد بن سلمان خواستار تضمین آزادی کشتیرانی تجاری در تنگه هرمز شد\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E297BE.png\u0026#39;)\"\u003e\u003cb\u003e◾️\u003c/b\u003e\u003c/i\u003eمحمد بن سلمان، ولیعهد عربستان سعودی، روز دوشنبه از رهبران جهان خواست تا آزادی کشتیرانی برای شناورهای تجاری در تنگه هرمز را تضمین کنند.\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E2AC87.png\u0026#39;)\"\u003e\u003cb\u003e⬇️\u003c/b\u003e\u003c/i\u003e بیشتر بخوانید:\u003cbr/\u003e\u003ca href=\"https://ir.voanews.com/a/8235166.html\" target=\"_blank\" rel=\"noopener\"\u003ehttps://ir.voanews.com/a/8235166.html\u003c/a\u003e\u003cbr/\u003e\u003ca href=\"https://t.me/FarsiVOA\" target=\"_blank\"\u003e@FarsiVOA\u003c/a\u003e",
+      "date": "2026-12-15T01:09:55Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 255,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Farsi VOA"
+    },
+    {
+      "id": 240592,
+      "message": "اهمیت خروج «کتائب حزب‌الله» از جرف‌الصخر برای دولت عراق چیست؟\u003cbr/\u003e\u003ca href=\"https://t.me/FarsiVOA\" target=\"_blank\"\u003e@FarsiVOA\u003c/a\u003e",
+      "date": "2026-12-15T01:15:41Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 191,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Farsi VOA",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://cdn1.telesco.pe/file/PgI_ehCdlybbfyjRSseeOgn0bdlyWVM5CUGo1gmkSJ96EgQvNBRQoPyCNQ6Zcd7Yo1Iy2k7YPGNrmE_S9P373ycBYj4xZi7LBkU61F_v38Llc7HrWn280h2e2nIH9BLhLGeQIXKP-JgLM04h-p9uih9hUA801-wthSULqDwQXd5sYpmcwdey3p-RvL3h1GepBXDCzC0yVMoCKLfOwWGoeFDWMC4_iXk6jHHkLFaXUXKFntc5kEaCAANylBlnasfmQeE38jWAopE9GHAAfGOSSoE9Myn3H4rwHhvwXpnUeRx_r60bLovlBzlDPcA_5PsDayDgPa8-6uCgl4b7Pzsrcw",
+          "width": 640
         }
       ]
     }
