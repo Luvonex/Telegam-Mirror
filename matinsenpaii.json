@@ -8,24 +8,12 @@
   },
   "posts": [
     {
-      "id": 6090,
-      "message": "این چی بود خوندم",
-      "date": "2026-12-13T08:23:01Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 33500,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Matin SenPai"
-    },
-    {
       "id": 6091,
       "message": "با یه پرامپت ۵ خطی به GPT-6.3 astra گفتم یه سایت برام بسازه در مورد هواپز و اجزاش و نحوه کارش\u003cbr/\u003eبعد که پشمام ریخت بهش گفتم ویدئوی دمو هم برام بساز\u003cbr/\u003eدوتا نسخه عمودی و افقی داد بهم\u003cbr/\u003eحقیقتا زبانم قاصره\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E29C8D.png\u0026#39;)\"\u003e\u003cb\u003e✍️\u003c/b\u003e\u003c/i\u003e\u003ca href=\"https://x.com/amirhossein693/status/2131840301811548196\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eamirhossein693\u003c/a\u003e",
       "date": "2026-12-13T14:36:31Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 35600,
+      "views": 35800,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -44,7 +32,7 @@
       "date": "2026-12-13T18:55:32Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 33700,
+      "views": 33900,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -52,7 +40,7 @@
       "media": [
         {
           "type": "video",
-          "url": "https://cdn4.telesco.pe/file/IFls3-Z6Xv3fw2YwDRU2sD1-PkhXWfBaksbtleatMTaHSuGXbCj3R7AfRwRCrlqYHhmeKJT8US3QP659SDeTwyHGC1mkNsq7D7gtohvSirX1gi0vIyVOnhe-RhrvJFQLvkO6F3N4cHw7CdgWzf2n_9k1O_FLPnPgi7reXik_jfrsivLuF0NSROXR3GR5vNxCH_0On3tcC0qJaK1fOF9Qm-i4na9i1PN9WvTOrbGff-x4u9JBLFrwr_xCOfhZahhw0iKboRMIO7rkZiJy01MWL1eZGQ-BOsCC3qwqwDSI6LmFbeDVL14mqcuMYuqrfM2NMbr6BV9c-OGTADvtrAPLTw",
+          "url": "https://cdn4.telesco.pe/file/qh9sukIrbXGRZVu9fURR2zZuef4oUDzx7h7u10pF7nHNBAa5MAPJeskostj1jyDCFoUTKtLW9GsbCeICwzcPXipX8itWjwRdFbRkK8eyID9TAmyD6pHQzja6b4qyXy7pSe3cFPyHH-TazT0z2JTQtkfOiHanLnIJi8gG2hxLHDoKxK-h08_UPAq3Awr2Sm8b3xEhSZ_6EW_u3MRXIDhG8D6YF_siQUVVb_HX0NwkXrz7vezeqNPL03-iOtrdGCTZASlikr_gnKegOjx0uG91HdGEx0NnPJ1-ALJGkoo8x0Lebwgj8pzM0AF6UZHmhnwAbqQl9nbIVlwg6TCDugfTjg",
           "width": 1280
         }
       ]
@@ -63,7 +51,7 @@
       "date": "2026-12-13T19:10:03Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 31400,
+      "views": 31700,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -81,7 +69,7 @@
       "date": "2026-12-13T19:12:03Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 35900,
+      "views": 36300,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -100,7 +88,7 @@
       "date": "2026-12-13T19:12:32Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 35300,
+      "views": 35700,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -112,7 +100,7 @@
       "date": "2026-12-13T20:18:01Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 33600,
+      "views": 33900,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -131,7 +119,7 @@
       "date": "2026-12-14T07:56:44Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 29900,
+      "views": 31600,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -149,7 +137,7 @@
       "date": "2026-12-14T08:10:30Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 29300,
+      "views": 31100,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -161,7 +149,7 @@
       "date": "2026-12-14T14:22:19Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 27100,
+      "views": 27600,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -173,7 +161,7 @@
       "date": "2026-12-14T14:25:32Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 29800,
+      "views": 30300,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -195,7 +183,7 @@
       "date": "2026-12-15T14:56:13Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 27200,
+      "views": 28500,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -203,7 +191,7 @@
       "media": [
         {
           "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/T4bFI8p2yNYBBjNXNCjhOnp_HkhhRgorN4qgSFzfPHlIAzioOqq8iHwoAIOSeZ5mx9dork9j0U8Fk05CTn0iBQrYC5h-mBuov01DNCQPsX6Xy19g91JmgjL_exEC1PbSAOKMZsi9i5zJ17Z25UK-LmKrvAn04nOecbhDPUBV9elvnQnqWOJjAi5kn6TkZxAMM3TBpCchKW0fIp68Q39Np5o5j56ffuDHXjtqyTpaStinkVerjxdHKB6f4Bm7Eno1qRWQgncpNPgdOoHSnR72-EwKDY7Z0whm2Ghj8GiOkKosZxvFv06nig3aUr5GKvPM2j1D3RDjzDha6qeExaDL3A.jpg"
+          "url": "https://cdn1.telesco.pe/file/cDh8ia7JOQTfyISaFq5VOxsFLkBKOB7MrwuVlRHni9U19Yqom9MUiPKOYXrhWgtjbpzi-l7oeIWlIW9t2lgbZjyBor-6h1912klX8MHZgDIHp1YknQYkPZhbI3eJQzpFhvE937pyxOapLtucN1dXOALHQ0MhizPIDBIqWAqjKdYkUD7o6RP-bHUTb_JKW-u-uir_-PpcqkSEhaXpyjZv7anyRtHjLiWvZzbIQlPg0rjLVE1LtKzIFsbjiMntwdO3JDQg_rtHhaFOrIuUuI4NGX8dKbp38uA1tQPfVYb_F-YIES0tKFDOS1Cl8YcFM7SrTF2uM7nlrtMpTwvNf1iCsQ.jpg"
         }
       ]
     },
@@ -213,7 +201,7 @@
       "date": "2026-12-15T15:00:36Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 26200,
+      "views": 27400,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -225,7 +213,7 @@
       "date": "2026-12-15T15:14:40Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 26400,
+      "views": 27100,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -237,7 +225,7 @@
       "date": "2026-12-15T17:59:07Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 26600,
+      "views": 27400,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -249,7 +237,7 @@
       "date": "2026-12-15T18:04:29Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 27100,
+      "views": 28100,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -261,7 +249,7 @@
       "date": "2026-12-17T01:25:50Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 23300,
+      "views": 24300,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -279,7 +267,7 @@
       "date": "2026-12-17T05:32:01Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 21800,
+      "views": 23000,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -297,7 +285,7 @@
       "date": "2026-12-17T06:36:01Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 21500,
+      "views": 23000,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -306,6 +294,24 @@
         {
           "type": "photo",
           "url": "https://cdn1.telesco.pe/file/a9WrnZ0I5-V_lHUwe49IHpWD0-4XvRku-r0df3L3X-cs5mBGZSZWBunkp0t_aOsqAXllwhKtLp3_f53XHoyNHFVxf3miUxpRZn_cQTHNqV9iYXmISU2UsaEh37zT5oQYoO-7xOZX0xinIwFFMKkCqX6MLHqhHUwA7lYJkqiwo8IXUqnHO56BRYqo5Cm8MinEsxrdqgYwVG6xmpgkGVk0gFXa36FEAd_gGQTMNpfeJWN3TUV70GwZburd646Y_kAL3uT7LqJQIpSqbB9jVQKSd_6JNjH6Tr55NeQek3xl8tPrxYpCZaqFR-MSt5wplV_ZTIb287mqCxpwLfxYLoA--Q.jpg"
+        }
+      ]
+    },
+    {
+      "id": 6110,
+      "message": "\u003cb\u003eاپ OpenCode از Electron خداحافظی کرده و رفته روی Rust، می‌گه تا ۱۰۰ برابر سریع‌تر شده\u003c/b\u003e\u003cbr/\u003e\u003cbr/\u003eنسخه‌ی v2.6.0 اوپن‌کد دیگه Electron نداره(خدا رو شکر)؛ دسکتاپ و وبش روی Rune و Rust بومی شدن و موقع اجرا دیگه Chromium لود نمی‌شه. عددهای خودشون اینه: تا ۱۰۰ برابر سریع‌تر، مصرف رم از ۴۰ مگابایت برای CPU و ۹۰ مگابایت برای GPU توی ویندوز، و اینستالر تا ۴۰٪ کوچیک‌تر.\u003cbr/\u003e\u003cbr/\u003eکنارش پلاگین GUI با جاوااسکریپت ساده و بدون بیلد اومده، ساب‌ایجنت‌ها حالا خودشون هم می‌تونن ساب‌ایجنت بسازن و سشن‌های طولانی زودتر auto-compact می‌شن که گرون و کند نشن.\u003cbr/\u003e\u003cbr/\u003eفقط حواستون باشه پلاگین‌های GUI قدیمی باید آپدیت بشن، وگرنه روی ران‌تایم جدید کار نمی‌کنن.\u003cbr/\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5830429258350076075\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9982.png\u0026#39;)\"\u003e\u003cb\u003e🙂\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"https://opencode.ai/changelog/v2.6.0\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eمنبع\u003c/a\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5830185042214659019\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9982.png\u0026#39;)\"\u003e\u003cb\u003e🙂\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"http://t.me/MatinSenPaii\" target=\"_blank\" rel=\"noopener\"\u003et.me/MatinSenPaii\u003c/a\u003e",
+      "date": "2026-12-19T17:00:30Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 5220,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Matin SenPai",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://cdn1.telesco.pe/file/I6SOmuQ-YSUWmxa2yhBkS8MMH8naExjaPDhQ05vCAVwDgzRfl03MlngqxSh63e8fnW8hBWjHMK6uHwcCW_HYdylh-4IXyFPPnFSr5XfM4736KIypt1lxZrJsWLRIin4DRiE2JMT1A3iKDCFyJRC-zyAi-bon7f7IioTMrAfAhpeaEYFz-kniO300bX18xacOCqnxCjrSsaLrfsGO52CvuTUbAQsM-ETCg7ajtYGRW03qUsg57lRCL2VhcCvIDVfrTqPfk79Yz8GOdtyfXTgCzqvfrITvsELcCl1aMo-_pe37G27LsxDBPfv2BcnRss-uieAup8jz3auFgKttKRu9Yw.jpg"
         }
       ]
     }
