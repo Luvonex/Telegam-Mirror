@@ -3,143 +3,17 @@
     "id": 0,
     "title": "Farsi VOA",
     "username": "farsivoa",
-    "photo_url": "https://cdn1.telesco.pe/file/c3f7zd62UCB6OfwNv4-8WRrg-HrS9Lh6BC9UwodW2xSIstdGJpzJneP3H1jjlZGuAzRA63RatvHP6n8UDKhMB3KxGBHwP23O-UqisYH7okAwEZXMlGmSAnhfM3xwiGeHltBuro6uK521guVBF5zTqCs4vQJr2zl3H4MOMIQz83-DlKw9Zn05yZDWQ4VtE1jzrCFTB_eM-JhZqqeKXKrKDjlhXjN5EVmYenRS5mn9iDoOh_y6FOExHdxVJ8gzYRy7c7eiFIXOPLUjDoOMoZae2_Vs6DahHwqMCcAYdTM-mi4fHkWKIeqSFWAslgQqK1mCfzbi4XgJ6sBYsyeO3c9nTg.jpg",
+    "photo_url": "https://cdn1.telesco.pe/file/Z1Jx_Gm2Rv26_Js2BUfWUF2_SOgfKuf2KGJysxGFGo5eVbo57yZOsl7G7G_5ICqXe2xgv-tdhsZZKRkOTiOvQ3SIbKj4ktvuQf9SOpp3HSBOw3jCZC2rE7oCXLNQWjrVf5jVxwxlHqFonQiP0twITq2MU99LlUOBQ4-qpaStHK_7cTGGpEREAmU7DQoE1hp30ijPL2Ut2JZIplyo9lG8t7nyfmsVy6Ql7JRnnmv4XOG-cQlqYjYuZ5RbxBpwkPaod-DZZHgF0SYGIK1H0R_Y2UnM2t9-dlU6vYqLySBdWvK4vbjiYlnEVM0Y1jvPtMBxy3dVuhCDGhkPPrQV7JiP1A.jpg",
     "description": "تنها کانال رسمی بخش فارسی صدای آمريكا\nعكس، خبر و فيلم هاى خود را براى ما بفرستيد:\n@sendVOA"
   },
   "posts": [
-    {
-      "id": 241103,
-      "message": "ویدیوی منتشر شده در شبکه‌های اجتماعی گلایه یک شهروند را از گرانی نشان می‌دهد که با انشتار ویدیویی از یخچال خود می‌گوید: «با بیست سال سابقه کار و مدرک دکترا این زندگی‌ای است که برای ما ساختید.»\u003cbr/\u003e\u003cbr/\u003eطی ماه‌های گذشته گزارش‌های زیادی از فشار شتاب رشد قیمت‌ها بر معیشت خانوارها منتشر شده است. بر اساس داده‌های مرکز آمار ایران هزینه زندگی معمولی دو نفر در تهران بدون اجاره‌بها در آذرماه به ۴۶ میلیون تومان رسید، معادل ۲.۸ برابر حداقل مزد پایه.",
-      "date": "2026-12-19T15:43:15Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 2110,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Farsi VOA",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://cdn4.telesco.pe/file/pOf_yKg6MAboHs5cAQOfaDg_qUvwOgC8_O4Ulx5u7EuP8PaIXCy3j_XjmTbhVHNgsd1bWeN5YzURbl1HUybvUYqxWFONX3zXC_OitFvwo9yUTVxZIrFe2huJWmVmk1XZn0lNlLxzneGZno7MAyv_N1svAqfx03rCRQXHR3R5JuXQhDtWobSoiG6NMSIajkfeRyoPWC_4Z6u4hPoX_OgyUfHzB634-xuQjWT2hdjFyECr7mObvdV2yyPYNrqRFtoVfn5BvNJTdB2w65pj73eJyEuB1TTE6P3a9TUH1k4TdJAMOD-a3kzDA2kHo94SlXFfikEqsitW7NhZPY1l_nhxMQ",
-          "width": 1920
-        }
-      ]
-    },
-    {
-      "id": 241104,
-      "message": "میثاق جوادپور، مدرس و پژوهشگر مطالعات خاورمیانه، می‌گوید مواضع تازه کشورهای اروپایی درباره حملات به کشتی‌های تجاری می‌تواند به تغییر سیاست آنها منجر شود.",
-      "date": "2026-12-19T15:51:43Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 1950,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Farsi VOA",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://cdn1.telesco.pe/file/XVSdto9UUKlkNW2oqPrAQcM3hbB_3T5LeTF6pLcdaj4IcmHSRDKgF43DJLinnJoLTYLDHyFS43X_pWnLecUoKDsvLdwYUQ-LsrlLLo-kmJTtUNQRr6UmxGnGEgRWwLeY7USJ1THOSloL1G6wUEFHEkvqkGTjnup9rxRSnqHTsyTgcaAmdUtR9Wd1U9vC1F_dQBl92ZnFAyXQw5y40EKmWEV12yEbNfUXspo_urFkE3DJH19f_IG2KM7xu2vxUMboT_EWPiPMPOeo3mcK0kwfpTUUSh8PzAJlvyrY9WTrXxVFmpZ9KDHoxg6GYlD3IOOLT3YtZ64Ov5ssmb38g0lsdw",
-          "width": 1280
-        }
-      ]
-    },
-    {
-      "id": 241105,
-      "message": "حکم اعدام چهار معترض دی‌ در نجف‌آباد اصفهان در دیوان عالی جمهوری اسلامی تأیید و به اجرای احکام فرستاده شده است.",
-      "date": "2026-12-19T16:00:07Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 1790,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Farsi VOA",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://cdn1.telesco.pe/file/F9MG19vAywHkWzYy4Gx1Bz8qMYo5wVN8BeXNH38oA6Ak__tJlqVlO3qt6lc0lnNglqVqczduTKiOs0Aq1zruTSq4ZejLo6EwJalJN_eYN6M3B407lN0W8qShXDnANNorTh56cOR9PwjmtBkK4o798i5xT-mwbIyu2cwErdtv3zLnWEKPnd-iGMx1Y0mXrvUJPCLj0s-_Ti_ibQmlPRK8Vol7ABvG3HeX1Nyrvuz9TZT4CKAyy_PN9msuVBijy7iIbG3IUJpyssCHCVMzED94WCowZ_L71Vo3PXiDopnaE8nUIViMtivlzHMWj2DvR1Po42gRqa4Lr1WmBI8nOeBpEA",
-          "width": 1280
-        }
-      ]
-    },
-    {
-      "id": 241106,
-      "message": "\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F94BA.png\u0026#39;)\"\u003e\u003cb\u003e🔺\u003c/b\u003e\u003c/i\u003eافزایش فشار بر خانواده‌های فعالان سیاسی؛ جلوگیری از وکالت همسر جواد علیکردی و تداوم بازداشت برادر سپیده قلیان\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E297BE.png\u0026#39;)\"\u003e\u003cb\u003e◾️\u003c/b\u003e\u003c/i\u003eجمهوری اسلامی همزمان با افزایش فشار بر خانواده‌های دادخواه کشته‌شدگان اعتراضات سال ۱۴۰۴، در آستانه سالگرد این اعتراضات، محدودیت‌ها و فشارها بر خانواده‌های فعالان سیاسی و مدنی را نیز تشدید کرده است.\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E2AC87.png\u0026#39;)\"\u003e\u003cb\u003e⬇️\u003c/b\u003e\u003c/i\u003e بیشتر بخوانید:\u003cbr/\u003e\u003cbr/\u003e\u003ca href=\"https://ir.voanews.com/a/iran-intensifies-pressure-on-families/8237883.html/?nocach=1\" target=\"_blank\" rel=\"noopener\"\u003ehttps://ir.voanews.com/a/iran-intensifies-pressure-on-families/8237883.html/?nocach=1\u003c/a\u003e",
-      "date": "2026-12-19T16:07:52Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 1800,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Farsi VOA"
-    },
-    {
-      "id": 241107,
-      "message": "مادر پیام رخ‌بخش، در آستانه شب یلدا ویدیویی از خود در حال آماده کردن بسته‌های یلدایی به یاد فرزندش منتشر کرده و نوشته است: «پیام جان، کاش هنوز کنارمان بودی، می‌خندیدی و مثل همیشه شادی می‌کردی. نمی‌دانی نبودنت چه زخمی بر دل مادر و خانواده‌ات گذاشته. یلدا فقط یک شب بلند است، اما داغ نبودنت برای ما به بلندای تمام شب‌های زندگی‌مان شده است.»\u003cbr/\u003e\u003cbr/\u003eپیام رخ‌بخش، ۳۱ ساله، ۱۹ دی با گلوله ماموران حکومتی در شیراز کشته شد.\u003cbr/\u003e\u003cbr/\u003eنسخه اصلی این ویدیو با موسیقی متن منتشر شده است.",
-      "date": "2026-12-19T16:16:03Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 1630,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Farsi VOA",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://cdn4.telesco.pe/file/Oh0oH30CYzhk1cRRaYBbANRRka6USFHe4feci6pZFpfRq5Sv6RG0_HkLXqD4aEP9u2qs9S61q5ibLc8aS4W3DDSTZmrLe1rxKS9PNww9kHFlRq_qRXsCvBVmCkLHOwfvSZ7LBMrJNV2oo5mgIR_3OsOyZsLV23anZprpp2btcwKwzlYJRJ6g9iBzJLSHeWVMyioqWu6kwxMu3BSpts6IajpZ_jwHI-7l__64AfKCeycopP-bRvjq3FoPHLr7r_dQ9p864qupG8vq8vYvHz6mzFD4M7BGYQHS5hLQTs8l4dJJcew9AttjfZ9DEfFHm-Q8WF67erXz0_VVfots2ZPspg",
-          "width": 1920
-        }
-      ]
-    },
-    {
-      "id": 241108,
-      "message": "تصاویری که روز جمعه ۲۷ آذر در حساب کاربری مرتبط با جنگنده‌های اف‌۳۵ در شبکه اجتماعی ایکس انتشار یافت، لحظه برخاستن یکی از این جنگنده‌ها را نشان می‌دهد.\u003cbr/\u003e\u003cbr/\u003e\u003ca href=\"https://t.me/FarsiVOA\" target=\"_blank\"\u003e@FarsiVOA\u003c/a\u003e",
-      "date": "2026-12-19T16:16:06Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 1790,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Farsi VOA",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://cdn1.telesco.pe/file/Nesfww1teKGU1s7uOvFgbPcBjHYNj7EOikInDHjGtrgSUgMHIy5xuHmWT7slIAcDVJoDS1UxZHwr_y7eCTJ2WznU1v6ie_l4XIGrFADdiXO7KaAl72_i1EYYb7Dmo7rlbVG0ut312PgeUbMnthJGYiKRLiTyZdGNWNLXP-kM_dwKta3XuMEX912rEx7dpawPdXu_RPF43sBGqaWqfWHI1piX68LJLIuedU7TJS1qKg5uKru4YTCFxNnv_97PrkXDyNxmd2frugnByg3DXaIjnJpss00Q2w6WfRgOOpPE4plB7qm41KYKXc0XkaaDXy6VcigjKlyqd6cClzqHRH-S6w",
-          "width": 1080
-        }
-      ]
-    },
-    {
-      "id": 241109,
-      "message": "همسر محمدجواد فرجی، از کشته‌شدگان سرکوب خونین اعتراضات دی ۱۴۰۴، پنجشنبه ۲۶ آذر با انتشار ویدیویی از لحظات مشترک زندگی‌شان در اینستاگرام، درباره دلتنگی خود برای همسرش چنین نوشت: «ما فقط می‌خواستیم زندگی کنیم، همین»\u003cbr/\u003e\u003cbr/\u003eاو افزود: «اگر تمام دنیا هم فراموش کنه، من تا همیشه منتظر تو می‌مونم.»\u003cbr/\u003e\u003cbr/\u003e\u003ca href=\"https://t.me/FarsiVOA\" target=\"_blank\"\u003e@FarsiVOA\u003c/a\u003e",
-      "date": "2026-12-19T16:20:10Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 1790,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Farsi VOA",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://cdn1.telesco.pe/file/evigy7tbmIe-9U8-p5Ars79bnSYV2EjA66p5syxpGyhi0IOSpGheHO_qfNlEarVAiUuYWED7MEn8xzg4tbDLTY_quvVL_gsZSAxOYz6Wqp3qFkj9IbIudpjzYBEvAl1UZ-RpCxZ5CBhffObsjnMPhmTwfhxsIf-FQTlnicPWuK2y481nia52QQ63rItQLoj5jYOZtv2d3hls6z_mE5KGeYBVkxDCq8UHHiOvE68QMEyerg3BTktNTH0DkR0CA3ed0SC34HdVAHqO2S3KI-85Xuxg2GunRau8U_K3fqKe6e9uuJkW5ZFEwIRMTWMbByvDL5evT907XCzm4H0hDGX-IA",
-          "width": 1080
-        }
-      ]
-    },
     {
       "id": 241110,
       "message": "\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F94BA.png\u0026#39;)\"\u003e\u003cb\u003e🔺\u003c/b\u003e\u003c/i\u003eکشته شدن دو عضو حزب‌الله توسط ارتش اسرائیل؛ سیاستمدار لبنانی: اقدامات هواداران این حزب در بیروت «تروریستی» است\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E297BE.png\u0026#39;)\"\u003e\u003cb\u003e◾️\u003c/b\u003e\u003c/i\u003eارتش اسرائیل اعلام کرد دو عنصر حزب‌الله را در نزدیکی منطقه امنیتی در جنوب لبنان از بین برده است. این در حالی است که یک وزیر سابق لبنان اقدامات حزب‌الله در خیابان‌های بیروت را تروریستی خوانده است.\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E2AC87.png\u0026#39;)\"\u003e\u003cb\u003e⬇️\u003c/b\u003e\u003c/i\u003e بیشتر بخوانید:\u003cbr/\u003e\u003cbr/\u003e\u003ca href=\"https://ir.voanews.com/a/lebanon-hezbollah-iran-beirut-airport-/8237873.html/?nocach=1\" target=\"_blank\" rel=\"noopener\"\u003ehttps://ir.voanews.com/a/lebanon-hezbollah-iran-beirut-airport-/8237873.html/?nocach=1\u003c/a\u003e",
       "date": "2026-12-19T16:31:13Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 1780,
+      "views": 2660,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -151,7 +25,7 @@
       "date": "2026-12-19T16:36:06Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 1710,
+      "views": 2590,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -170,7 +44,7 @@
       "date": "2026-12-19T16:41:36Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 1680,
+      "views": 2590,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -189,7 +63,7 @@
       "date": "2026-12-19T16:49:04Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 1590,
+      "views": 2540,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -208,7 +82,7 @@
       "date": "2026-12-19T16:52:17Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 1620,
+      "views": 2660,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -227,7 +101,7 @@
       "date": "2026-12-19T16:56:41Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 1620,
+      "views": 2630,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -246,7 +120,7 @@
       "date": "2026-12-19T17:01:26Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 1690,
+      "views": 2850,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -270,7 +144,7 @@
       "date": "2026-12-19T17:04:28Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 1630,
+      "views": 2920,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -289,7 +163,7 @@
       "date": "2026-12-19T17:12:12Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 1470,
+      "views": 2890,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -308,7 +182,7 @@
       "date": "2026-12-19T17:40:38Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 712,
+      "views": 2570,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -322,31 +196,12 @@
       ]
     },
     {
-      "id": 241121,
-      "message": "جهانبخش پازوکی که با «ده بهار» از انتظار، با «گریه نکن» از جدایی و با «ارثیه‌های عاطفی» از رنج غربت گفته بود، در سال ۱۳۸۸ در گفت‌وگو با صدای آمریکا، از بزرگ‌ترین آرزوی زندگی خود گفت: بازگشت و طواف خاک ایران.\u003cbr/\u003e\u003cbr/\u003e\u003ca href=\"https://t.me/FarsiVOA\" target=\"_blank\"\u003e@FarsiVOA\u003c/a\u003e",
-      "date": "2026-12-19T17:41:35Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 711,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Farsi VOA",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://cdn1.telesco.pe/file/umrwEKgRV4Z7PfZcadYScfeey8oelvFV2RwXOTqvPN1qRLwZRoB8thuHRDEg7AYFON7nBzkJbChl4bEMNveNf4h7zxb8lT4MyAmgJ4R8uf8T8mi1eLDleGHhDHOCKIhugPjdNtvgYE4z6cb1UdDCzasAd-iA_W-6SUr3O9fYOioexmX6W6kf8WgzxfvwLaX1PrTtCon7kfCZXwG7ujbtHuak9Hd7JICdTp6MeIB1l3A0-xbEIF8DpG2kTNosCWXD4x2f_rTDlAGdxbX3RFo8sd70WeBpgaRcPjM3c3LbKga60jrVeyEWNglwYh-rjJwXYWkrkvmw3v4xacW_dGxJOw",
-          "width": 1080
-        }
-      ]
-    },
-    {
       "id": 241122,
       "message": "در ادامه تهدید خانواده‌های دادخواه توسط جمهوری اسلامی در آستانه سالگرد کشتار دی ۱۴۰۴، خواهر حامد دلدار در رشت برای جلوگیری از برگزاری مراسم یادبود این جان‌باخته اعتراضات احضار شد.",
       "date": "2026-12-19T17:49:55Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 387,
+      "views": 2470,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -356,6 +211,143 @@
           "type": "video",
           "url": "https://cdn1.telesco.pe/file/T_NimVA6dtFQBseEOa_yOc-0LzNttnswgqyBwcWg54gWzXahvmkkPhIvEQ9Q_c9iwVl7F1t3FIEWb-jNKjVg9qCN2ipjdouIzkt9nc2tNnL6DVLEukFig7nnpQePmNbYNLFDb52vuWjKPhcWl6FCbe7yRM5m0I67FfNa-B4OYmzxObGYbK-5X2PIBGy17J9AmTQHZGlpktxjnrRTdcVtwMn_03cEvWMx1ufSvzeVAvJfk9MQ_TlMkR9OYe8-us4vpoNoELEiOk6lwDiLBqpgM1TuCxi1axNf0jiFWJQ4CbhQixMZsHcGVUkETR0ZbwrRxOsswHon2JC44ytSYms7Ew",
           "width": 1280
+        }
+      ]
+    },
+    {
+      "id": 241123,
+      "message": "جهانبخش پازوکی که با «ده بهار» از انتظار، با «گریه نکن» از جدایی و با «ارثیه‌های عاطفی» از رنج غربت گفته بود، در سال ۱۳۸۸ در گفت‌وگو با صدای آمریکا، از بزرگ‌ترین آرزوی زندگی خود گفت: بازگشت و طواف خاک ایران.\u003cbr/\u003e\u003cbr/\u003e\u003ca href=\"https://t.me/FarsiVOA\" target=\"_blank\"\u003e@FarsiVOA\u003c/a\u003e",
+      "date": "2026-12-19T18:11:16Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 2220,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Farsi VOA",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://cdn1.telesco.pe/file/DwnyqluVItJx_ENtycq_UIfsHWy2U30T7GlZ3h1KVkPbfdHzGRTsaEYPMk--owQ_EU_K7uGv5ehNrtn6FFRg-rDwG5aLOS0bbjRx5tRke-ceU596coH0IxBVlmB75r88ffq4EEsasy-12gp68u5-Nf7m4D3uhAM8D6_M_kSPda3ez0TY1WK29dTb-sh8J1X80HsH40Kn6GcIWSGPxk6skIuRzOUDuVO10XtKmS19P5QyKYeWYzgPq12qGOAsB61c25T2QsU7c9mWjyWNIxAnpIDom_IMLNncBmNViqNXUXIpeIBj04WP-64LW8pxfhQ8bOXQqxUQcIrZE-SMPTXHqQ",
+          "width": 1920
+        }
+      ]
+    },
+    {
+      "id": 241124,
+      "message": "\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F94BA.png\u0026#39;)\"\u003e\u003cb\u003e🔺\u003c/b\u003e\u003c/i\u003eکشتی‌گیر ایرانی در هند اردوی تیم ملی را ترک کرد؛ روایت سرپرست پیشین تیم زنان از تبعیض جنسیتی در ورزش ایران\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E297BE.png\u0026#39;)\"\u003e\u003cb\u003e◾️\u003c/b\u003e\u003c/i\u003eدر پی انتشار گزارش‌هایی با این مضمون که مرضیه خندان، کشتی‌گیر ۲۱ ساله ایرانی و دارنده مدال برنز مسابقات قهرمانی جهان کشتی آلیش، اردوی تیم ملی را در هند ترک کرده است، شیرین شیرزاد، سرپرست پیشین تیم ملی کشتی آلیش زنان ایران، در گفت‌وگو با صدای آمریکا از تبعیض علیه ورزشکاران زن و فشارهای اعمال‌شده بر آنان هنگام اعزام به مسابقات بین‌المللی سخن گفت.\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E2AC87.png\u0026#39;)\"\u003e\u003cb\u003e⬇️\u003c/b\u003e\u003c/i\u003e بیشتر بخوانید:\u003cbr/\u003e\u003cbr/\u003e\u003ca href=\"https://ir.voanews.com/a/iranian-woman-wrestler-leaves-team/8237902.html/?nocach=1\" target=\"_blank\" rel=\"noopener\"\u003ehttps://ir.voanews.com/a/iranian-woman-wrestler-leaves-team/8237902.html/?nocach=1\u003c/a\u003e",
+      "date": "2026-12-19T18:24:56Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 2330,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Farsi VOA"
+    },
+    {
+      "id": 241125,
+      "message": "برای روانشاد جهانبخش پازوکی، انتخاب از میان خوانندگانی که به ترانه‌هایش جان بخشیده بودند، مانند انتخاب زیباترین گل از باغی پر از گل‌های زیبا بود.\u003cbr/\u003e\u003cbr/\u003eاو در گفت‌وگوی آرشیوی سال ۱۳۸۸ با صدای آمریکا، سرانجام با اصرار مجری از حمیرا، مهستی، مرضیه، و هایده به‌عنوان خوانندگان به‌یادماندنی نام برد.\u003cbr/\u003e\u003cbr/\u003eاز اکبر گلپایگانی با تعبیر «حنجره طلایی» یاد کرد و مازیار را که در آن زمان دیگر در قید حیات نبود، صاحب صدایی استثنایی دانست.\u003cbr/\u003e\u003cbr/\u003eامروز، مرور این گفت‌وگو یادآور روزگاری درخشان در موسیقی ایران و پیوند میان ترانه‌سرایی بزرگ و صداهای ماندگار چند نسل است.\u003cbr/\u003e\u003cbr/\u003e\u003ca href=\"https://t.me/FarsiVOA\" target=\"_blank\"\u003e@FarsiVOA\u003c/a\u003e",
+      "date": "2026-12-19T18:30:16Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 2530,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Farsi VOA",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://cdn1.telesco.pe/file/CKi1dZgn3VW8LujHJnwc8Ge6Ot8lvSi2AQNpqbcqIzOaRdFWm3uB_SprwPcrS4zobyxy-i5Kawp2awL-sIiFUqLeFh_pBrbHYsr8PM5ks_QB0OLNAg4b7wLxZV_pvnbynFTcJna7YL-TSf90kDt1gmB6aSbgKivSIN6zw_FxLqrapDLgVys2YjE3XKEiXKGDgJFAaobr6AFb-Z-qft7tEBwentsnb8AzkCWyMDUC9dupOSBCRVKvDiMLOxexKlwGnrMKC9NCgrsh37Vi29RuDZ-9IKwC0CFkWdP0rmD4QgwLGR9pj5UOHgD0JswoXStZlzgYESp9dqQ-Tr16j8Oygg",
+          "width": 1920
+        }
+      ]
+    },
+    {
+      "id": 241126,
+      "message": "مادر سپهر ابراهیمی، از کشته‌شدگان دی ماه ۱۴۰۴، در آستانه شب یلدا و سالگرد کشتار دی ماه ویدیویی منتشر کرد و گفت: «شب یلدا دور هم جمع شوید و قدر همدیگر را بدانید.»\u003cbr/\u003e\u003cbr/\u003eسپهر ابراهیمی، ۱۹ ساله، ۱۸ دی‌ ۱۴۰۴، با شلیک ماموران حکومتی به ناحیه گردن در تهران کشته شد.",
+      "date": "2026-12-19T18:36:27Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 2550,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Farsi VOA",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://cdn4.telesco.pe/file/Qn54Bh0EHRQ1WBQHHAbprWpYRU0Y377mPUA66VKrExSw-2cjHpraZPz5IAE-OBGLkK4RwSuZd1o-JUBWXBNCC5yxjbwse0msf-uPVyyLQdIHdJEIsgrKfAvqkNxa0_CjGWQT1VC71B2wyycE3B92TdtF8N9eGj7NHpSc6TOdmbtEOxqj_aRRznMU2VhsrLzZu6o2ppWPd4UMNLsLrGqsz2sNOR7GozrJ-UEmAq9nNEnDxthBcBhDmrCkgHfofrfatoQyjgPIgmCoBCVu60A7Ko4dUmdsExYzkfUcYxhQzMygdKhmc4fPQVr92SfA2alZn9Il3Bc8F0VIzwX09Q3p2w",
+          "width": 1920
+        }
+      ]
+    },
+    {
+      "id": 241127,
+      "message": "بررسی سناریوهای افزایش حقوق کارکنان دولت جمهوری اسلامی؛ ابهام در زمینه محل تامین منابع مالی",
+      "date": "2026-12-19T18:46:03Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 2460,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Farsi VOA",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://cdn1.telesco.pe/file/pAy3P8r4RDH5FjeRN5_pUqU5w0wHoKO61DDr1lKx-Q1465KXjD9Pge777gwEgUW4DlO8Vxpfy37bodyoLVfwaYGW6wFPD-cDaF8YVZo9eKtlfRnQ5fn6yeMVwNtAeZTr1nn8ZWKnGFPrDCl8SmY5e6DYjbGDyX0NJaC37EyS_dvi6ytd_O4fxTcmf2wy7MVq1BXyLd0ugdFTgaZRWEK4cLYe8H57XorQEy-gMOep2DXhceZ2ynNlaWx-zh7octVYS6t-2ffqlMe-MXhCJax0WvAA-4mJhlCZgyaXvWuXbEeYgFpkFtBVQxKJGulfYL6_uK92jiMV3UXfT2PnazvSxA",
+          "width": 1280
+        }
+      ]
+    },
+    {
+      "id": 241128,
+      "message": "فرماندهی مرکزی آمریکا، سنتکام، روز شنبه ۲۸ آذر تصویری از لحظه برخاستن یک جنگنده اف‌۱۶ فایتینگ فالکن نیروی هوایی آمریکا از پایگاهی در خاورمیانه هنگام غروب آفتاب را منتشر کرد.\u003cbr/\u003e\u003cbr/\u003e\u003ca href=\"https://t.me/FarsiVOA\" target=\"_blank\"\u003e@FarsiVOA\u003c/a\u003e",
+      "date": "2026-12-19T18:59:57Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 2180,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Farsi VOA",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://cdn1.telesco.pe/file/t2RG5RzyEhvXWcFlBnyt-yt-qvxjm6J667J4cZyu6xmYgTpuj9YjnVoMEc4CZE2OfPYCikuiwhHq61n3zvC31KFNehYv2MaGajktOeYG7IXNPUmL5D_JsCX34YO6C9kk34APQqdAoXmvhSEcOopnSdGPFb9Mq3ccmq7tOkWNQHAOgoSNHfsGFiayLkyKbbDGA5bg8bb6y3uGm8VmDycX6GLQkJJsU9Vtfid_NhCk02yw1Bsyk3GZf9yrUpothGlahZLS-CqAT88yG6CDyKG0fHKBx-hugt8uYHj3H0O7JLFuueWv5IbRGuYnl4VZpB4Uv5huTrjU-KoPd3XwXX5ZtQ.jpg"
+        }
+      ]
+    },
+    {
+      "id": 241129,
+      "message": "\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F94BA.png\u0026#39;)\"\u003e\u003cb\u003e🔺\u003c/b\u003e\u003c/i\u003eتاکید عراق بر پایبندی کامل به مقررات شفافیت مالی جهانی: تمام توصیه‌های «اف‌ای‌تی‌اف» را اجرا می‌کنیم\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E297BE.png\u0026#39;)\"\u003e\u003cb\u003e◾️\u003c/b\u003e\u003c/i\u003eدولت عراق از تشکیل کارگروهی برای اطمینان یافتن از رعایت کامل توصیه‌های نهاد جهانی مبارزه با پولشویی و جرائم مالی خبر داد.\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E2AC87.png\u0026#39;)\"\u003e\u003cb\u003e⬇️\u003c/b\u003e\u003c/i\u003e بیشتر بخوانید:\u003cbr/\u003e\u003ca href=\"https://ir.voanews.com/a/money-laundry-iran-iraq-relation-ftaf/8237911.html\" target=\"_blank\" rel=\"noopener\"\u003ehttps://ir.voanews.com/a/money-laundry-iran-iraq-relation-ftaf/8237911.html\u003c/a\u003e\u003cbr/\u003e\u003ca href=\"https://t.me/FarsiVOA\" target=\"_blank\"\u003e@FarsiVOA\u003c/a\u003e",
+      "date": "2026-12-19T20:21:51Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 252,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Farsi VOA"
+    },
+    {
+      "id": 241130,
+      "message": "محرومیت زندانیان شیبان اهواز از وسایل گرمایشی و جلوگیری از تحویل پتوهای ارسالی خانواده‌ها\u003cbr/\u003e\u003ca href=\"https://t.me/FarsiVOA\" target=\"_blank\"\u003e@FarsiVOA\u003c/a\u003e",
+      "date": "2026-12-19T20:24:17Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 97,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Farsi VOA",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://cdn1.telesco.pe/file/h8vvZLFkcp5mThjK1nvRrNAeMbxK925JouV0PB6e86f0a0jQprd1G9KgojqZQsha8HkMS8BhgZvBssHCvZecJ71bxtqXVxjzTkyQd_553eMjipuKcf8mgtHohUeo_WAK8xxkD-9yVuvfKnF33upmdrBUCWmmBaa8IN8-yxUrsAlGOjN4E5An5UfsAa_Yr-HtI18TALs98vWyI0ONKI-BmFx8uS4lu9SYiXaq4kHKTjiRHxSUoC9n-pHFUaJX5aZLLse4IYFvBi_UpVD6AzefxAS2L66immBTrLwqXan1_PKRPbsLlox9C_XpgsrDTYutwVhRQmjhvwBdho4aXdCa_w",
+          "width": 640
         }
       ]
     }
