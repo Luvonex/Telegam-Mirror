@@ -8,31 +8,12 @@
   },
   "posts": [
     {
-      "id": 6094,
-      "message": "اینم ویدئوش\u003cbr/\u003eاینم کدش: \u003ca href=\"https://github.com/earthtojake/2.5d\" target=\"_blank\" rel=\"noopener\"\u003ehttps://github.com/earthtojake/2.5d\u003c/a\u003e",
-      "date": "2026-12-13T19:12:03Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 37400,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Matin SenPai",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://cdn1.telesco.pe/file/HFQm6gSKFEhftL7AageD_MwO4Q-vzMxEhCGOlDq2PfddyFii74BNSGJ7hxWJMK5Hn0Rf6C06QzzrB_uxNLAjiVxWEVihbRcnO5KECDj6nQlV9RBUGK-ZdaeenNmovGGDURPxLgtNLl7pAAfStPtrHhOh4Jq6PxGgwvODD2WH2nb2bjiYizfpo7DexOxUubUBeZmurunRaU2L8qZwXzaagJhjycUWR6KXATgYblUN8p5-0_06gAESuwTd28S15YwpH7Xcv3CtSGKnwzX2f8PYcAied3nQKsZ2M-0KtYhTHXMGhlMfjoZatAy-5oidhhjKnna1Fx4YTdh8BCsh4Ccj1g",
-          "width": 2560
-        }
-      ]
-    },
-    {
       "id": 6095,
       "message": "یادداشت سازنده:\u003cbr/\u003e\u003cbr/\u003eاین بازی با یه پرامپت (وان‌شات) ساخته نشد.\u003cbr/\u003e\u003cbr/\u003eحدود ۶۸ تا پرامپت، طی ۲۳ ساعت، با Astra 6.3 توی حالت persistent بود.\u003cbr/\u003e\u003cbr/\u003eباید فیدبک‌های خیلی دقیق می‌دادم تا استایل و فیزیکش درست دربیاد، کلی هم تستش کردیم و بازی‌اش کردیم، و دو بار هم از صفر شروع کردیم.",
       "date": "2026-12-13T19:12:32Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 36800,
+      "views": 37200,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -44,7 +25,7 @@
       "date": "2026-12-13T20:18:01Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 35000,
+      "views": 35500,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -63,7 +44,7 @@
       "date": "2026-12-14T07:56:44Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 36800,
+      "views": 38400,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -71,7 +52,7 @@
       "media": [
         {
           "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/iKMjUYmo6uKNKeCTA2LORBiWnCmuCMt-F9rQRvftEmUmOfhBuBeNbxUVnjqxYE29Oz91QxVIZPzH3nC4h8QJNyKXePm6a3SHQgMH6ksDykanF6c4MCWWwuLnIZ0UNODfnrpsGMjdT0-gJjr3Xe4W2isXPCW9bHy6HfH24E4atSrS4omAVM-F-kWSwOBAsGPXwp0gMUWxkAWUHY-mW5i1JcAzG2UDuOWeSlnAQ3K5sAgE2y1EO_P1m0yludAqcyQPI-hMwHg2CjFwLB6T4PcuaqPIVl2TP-3PSIL9EDhVvOKG8wiQDckFBjl9cg0t-MzTCjMb9Ct3MTpL5nB1OfTf8Q.jpg"
+          "url": "https://cdn1.telesco.pe/file/aiRwvz1oeOrnNshYqFhY250CizkTyCc4NFKDnyzefpUHGukhLQ_RdgKAShD6gxd8hwqm0UIu4fChTjJjNmW5Vn18P4xFr3dkb4gt8QRutv-znENiqEKfOiTxwvIQQfBqyfGFhkPhMpOO6A7MGii_BYscWpTi4M-bJ-mIRytAOcO0CJkktsOIS8rbFT16pj5G_rdp9Wq-SU5yIXomt_EJzMeJpXG5PlK67wPVftGcOC-FXxl-UEwIHTEyCwWaqeXPP8asOm94Pf4LVFkdF2L0qkLuMfgucQVhVmrntUoYSl0t-Tx_JHnDwzhpxR8CkmXSiLQGJtcXxPPd7xe_ffTTIQ.jpg"
         }
       ]
     },
@@ -81,7 +62,7 @@
       "date": "2026-12-14T08:10:30Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 36200,
+      "views": 37900,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -93,7 +74,7 @@
       "date": "2026-12-14T14:22:19Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 31400,
+      "views": 32700,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -105,7 +86,7 @@
       "date": "2026-12-14T14:25:32Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 32600,
+      "views": 33700,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -127,7 +108,7 @@
       "date": "2026-12-15T14:56:13Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 31900,
+      "views": 34200,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -145,7 +126,7 @@
       "date": "2026-12-15T15:00:36Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 30800,
+      "views": 31900,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -157,7 +138,7 @@
       "date": "2026-12-15T15:14:40Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 29900,
+      "views": 31000,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -169,7 +150,7 @@
       "date": "2026-12-15T17:59:07Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 30500,
+      "views": 31600,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -181,7 +162,7 @@
       "date": "2026-12-15T18:04:29Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 31100,
+      "views": 32200,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -193,7 +174,7 @@
       "date": "2026-12-17T01:25:50Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 26800,
+      "views": 28300,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -211,7 +192,7 @@
       "date": "2026-12-17T05:32:01Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 26200,
+      "views": 27500,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -219,7 +200,7 @@
       "media": [
         {
           "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/hMg_EgU2pGR38guPUpUnc_xAfgLrZgXHvn7HW5NHKM19dyxycJ6JgPMhmmXiIaZWSF09nhAaYPZpYK5qK_BkiKFBRD9E6VM1aJconA92qh_kWdcL4l5U9zJBFHG4alI74E9tMPzQrSDRG_Etc0GVUoG8mWrlInmBkONz2_SgP249XJnqNtFzm-QQTB2bFQMqRVy0qFwpoXWtaUvUNY7iFSyWk8LX_Mld0VeLO2YHJYNjtvEQEmVE0fJl28gipCdEBwZh-w9FjQYJQGqax9zyl5G6Odh6epSf3G67vf1pQJ1r7F316jKPVuGbhCXT4vazVTCWq7449d2MaSYxmGmaCQ.jpg"
+          "url": "https://cdn1.telesco.pe/file/ItfEyKaEiCoAnf4ZW2szwvPTuizkmUIIyI0LQAb0kUvl7mHDcZFOQzZ8yEnzkpCFx8A10viP5X6VsgQAR2uYWYFk4wjn_aXTPW0iXoqwmh93DPJFxglVTxrOfeuldh34NNg-kKoXRP9FPhzFKocPJpEbxXpR8CobhMoKnosIS6GBr9WUblajMFI3uV3w19MiyR6sIpdEh88IVZG2zkGfWKlCKjkP1nUs8QA5DY7_Jijkl65KW6P7g6CKSDwY6QS0SzoX3lDU5NDA9NZgbNKcthfHyHaLBkZJABzrlYv8m6OX7ILELV0CWfeOP1G4zzvZVuPEeTk7ZB4KAyT6_HimOQ.jpg"
         }
       ]
     },
@@ -229,7 +210,7 @@
       "date": "2026-12-17T06:36:01Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 27000,
+      "views": 28200,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -237,7 +218,7 @@
       "media": [
         {
           "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/a9WrnZ0I5-V_lHUwe49IHpWD0-4XvRku-r0df3L3X-cs5mBGZSZWBunkp0t_aOsqAXllwhKtLp3_f53XHoyNHFVxf3miUxpRZn_cQTHNqV9iYXmISU2UsaEh37zT5oQYoO-7xOZX0xinIwFFMKkCqX6MLHqhHUwA7lYJkqiwo8IXUqnHO56BRYqo5Cm8MinEsxrdqgYwVG6xmpgkGVk0gFXa36FEAd_gGQTMNpfeJWN3TUV70GwZburd646Y_kAL3uT7LqJQIpSqbB9jVQKSd_6JNjH6Tr55NeQek3xl8tPrxYpCZaqFR-MSt5wplV_ZTIb287mqCxpwLfxYLoA--Q.jpg"
+          "url": "https://cdn1.telesco.pe/file/YtgWtOsO4Kd7w601am0JUh8Bm9yNsnAmrt5S0IX2aIur_D9NgAyMYK_gHUezbomOGnmbeqHObAwnu5BWJUYYoRVrhLDIEv4s5xV-ev4VqedH5GK_cFPexXtJUyOl25UcljSYX_N4VtxPWXEsO4CKn4rBzqkd-fU0cOBD5uFBimzYotShQQ65f1k7-_SNF6i1heICRUzyJPSg3GhgcrXTb-for07d_vLSRgxzyUSIQzZYoaU6HlVyEmMpRbE9zEvVnOp0aduAhuVEnoRL_XS_7mXfNPelBWVhggnZoXYAZLJRvqYn0rMWsmSqvS9XIRVqUjL9NU7ixbXBUzWkCKNmVA.jpg"
         }
       ]
     },
@@ -247,7 +228,7 @@
       "date": "2026-12-19T17:00:30Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 18100,
+      "views": 21200,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -265,7 +246,7 @@
       "date": "2026-12-19T19:42:06Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 14200,
+      "views": 19200,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -283,7 +264,7 @@
       "date": "2026-12-19T20:57:01Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 10900,
+      "views": 17700,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -302,11 +283,29 @@
       "date": "2026-12-19T21:30:48Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 8109,
+      "views": 16300,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
       "sender_name": "Matin SenPai"
+    },
+    {
+      "id": 6114,
+      "message": "\u003cb\u003eمدل‌های Claude و GPT یه سند دادگاهی گمشده از شکسپیر رو توی اسناد سال ۱۵۹۳ پیدا کردن\u003c/b\u003e\u003cbr/\u003e\u003cbr/\u003eیه پژوهشگر با Claude Fable 5.2 و GPT-Astra توی دیتابیس Glyph Machina یه سند دادگاهی ناشناخته از سال ۱۵۹۳ پیدا کرده که اسم شکسپیر توشه؛ قدیمی‌ترین ارتباط شناخته‌شده‌ی شکسپیر و بازیگر ریچارد بربج رو یک سال و نیم عقب‌تر می‌بره. هر دو سر ۴۰ پوند بدهی ازشون شکایت شده بوده.\u003cbr/\u003e\u003cbr/\u003eطرز کارش این شکلیه که AI با ابزارهایی مثل کلاد کد برای خودش کد نوشته، صدها شکل مختلف اسم رو چک کرده و توی یک ساعت ۵۴٬۱۳۲ خط دست‌نویس به‌هم‌ریخته رو رسونده به ۳۹ مورد مشکوک، بعد متن لاتین رو هم ترجمه کرده.\u003cbr/\u003e\u003cbr/\u003eپژوهشگرهای برکلی و کتابخونه‌ی Folger و آرشیو ملی بریتانیا هم پیداشدنش رو تایید کردن.\u003cbr/\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5828136609102438835\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9982.png\u0026#39;)\"\u003e\u003cb\u003e🙂\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"https://the-decoder.com/ai-models-uncover-earliest-known-shakespeare-court-document-from-1593-in-digitized-legal-records/\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eمنبع\u003c/a\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5830185042214659019\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9982.png\u0026#39;)\"\u003e\u003cb\u003e🙂\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"http://t.me/MatinSenPaii\" target=\"_blank\" rel=\"noopener\"\u003et.me/MatinSenPaii\u003c/a\u003e",
+      "date": "2026-12-20T02:40:09Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 11500,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Matin SenPai",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://cdn1.telesco.pe/file/lwj0_JwPLaKS7QuITRDjW_dwH3U7bKUqoGkTpnPhADH9ejaUixAN3gsQpnqJ8ULL2HhLYfZb8VgJGSoxIG06Zz03RL8A81DKBNJiejbV9bqtQxbtMf2Jj-dfh9G2Aw_Fw7h0R2l9KgWZ8kNoOBTbQfmrWYgqr7YASb8cnl3ziV6XLMI9iXmtsHJTtiHLtOUyzhPUvizKdpJ3TLwKzUFxw9dKgLxGFAz7-nHUTu67V_-n9jkRYqBEuUBPaBI6_NKTvB4XhAEDjDsK_vpfMIaZ4rtiaEgqOnwpziBfVB4I2z9y0lfgksRIB3QEUKdyHzQBtUkH0NLopalwTcdlWS6uwg.jpg"
+        }
+      ]
     }
   ],
   "last_updated": 0
