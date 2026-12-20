@@ -8,24 +8,12 @@
   },
   "posts": [
     {
-      "id": 6103,
-      "message": "\u003ca href=\"?q=%23Kling\"\u003e#Kling\u003c/a\u003e",
-      "date": "2026-12-15T15:00:36Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 37800,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Matin SenPai"
-    },
-    {
       "id": 6104,
       "message": "\u003ca href=\"?q=%23Kling\"\u003e#Kling\u003c/a\u003e",
       "date": "2026-12-15T15:14:40Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 34800,
+      "views": 35200,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -37,7 +25,7 @@
       "date": "2026-12-15T17:59:07Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 36400,
+      "views": 37200,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -49,7 +37,7 @@
       "date": "2026-12-15T18:04:29Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 36000,
+      "views": 36800,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -61,7 +49,7 @@
       "date": "2026-12-17T01:25:50Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 31500,
+      "views": 32000,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -79,7 +67,7 @@
       "date": "2026-12-17T05:32:01Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 31700,
+      "views": 32200,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -97,7 +85,7 @@
       "date": "2026-12-17T06:36:01Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 32200,
+      "views": 32700,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -115,7 +103,7 @@
       "date": "2026-12-19T17:00:30Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 25000,
+      "views": 25500,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -133,7 +121,7 @@
       "date": "2026-12-19T19:42:06Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 24200,
+      "views": 24800,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -141,7 +129,7 @@
       "media": [
         {
           "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/SDEJjWIawq1PjabQ9OpMWgypm1Il5a9fb-JeqGpZTlfUyL65DIuAzPqWOdjVUXq4V7SrO20gUwYQPIsN1AnWOUF6J2pQj_OdplUg0vvgt0LfMz5lqG8uAc1O5D0piIROACy6tKNa3phlDw7fblUkAp3HKAMMw7qdG40r_rQiEkRTwMcDLmMDTpyW6IgY6YvDlEXMRYoAJXGDzDFysqOIitE3tsmfGerkaAAAyVu37dWMYxzTkcGHFPP6lWq5LGKPyjmUy9kBhxyaAd3uExWSwLTNj9p5_0VEVS34EOtBRcxSFDqhgAZLrMPRi-tCPURvXROzu9rOtjzoTMvPumYBRw.jpg"
+          "url": "https://cdn1.telesco.pe/file/tFxd0npilDVJsx4bmnMgMNZELc4ccbCbIGILvb2Kx1LOtVRd6cEncHrfERdq6n2Oh9JJIvIiOOImUOatjBDtqQKen9UwnnDL3uVB0-RrwEE-LBov4tel7opo1tbXu06WZcF0u6eFRgNp7oO5VIf2HJGMVvP2F9W03gdR-nsmt-3an51gugjXDhxpQhfaatLE6c1XWb6D8vX1ozXJXk4Q_mnvCqn5CNiQXiT-GlQzk1k1cZf-Q0UtOccbOcDxkb1ZykIGFsXcY911CbRGyMSqCm0X-275k3r-YRuEIHQA5MVnTpxqtNgjFKwqlG6feFi8cg9e2caiD1eaW244MEXtlw.jpg"
         }
       ]
     },
@@ -151,7 +139,7 @@
       "date": "2026-12-19T20:57:01Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 24000,
+      "views": 24500,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -159,7 +147,7 @@
       "media": [
         {
           "type": "video",
-          "url": "https://cdn1.telesco.pe/file/pAQf7z3G6gtkOWQrBj8ONsqoS-uwHs7rp4NnRRQVf6kzrfvtvJRnIeBEGfTi2MB1un_OC7NhNOk6Hux5CB4G3dgveXuDXddWY8VbL3jJ2wfVjFABxHuPQZAhZGyFVCwIiI7v8KYsLDu7ViXMvqYQL08qiwAUTkfbABXB-6BdQ1hvauf6AFV8-uoAgnrwPlJ9CHbd8Cpsz6py5QqnHETHI8xrkujimgRH3Muskwdv1zDaqbeB7GZXqSKsUQFeZa3IgugxYxkJdRJtTolRZvFC4gyB0YdXx0MKKC6xUYKzs91I7Ng4Gt-XTs3iKkXuy5xjWbr4PLeaCD8V-_W8gLj6Yg",
+          "url": "https://cdn1.telesco.pe/file/j7eILSb9bA7hJ3ZMIQMLsCaK4uVEuyAGtAQzvTfU9wQfa0FNevbMliI1M5Of8CzwWUZtHsTnMBff4A_QXe__Ytw1YTp9QY1vDBpzvFGkkE0s1PYjVqQYHz0LBGlgtsEx7hCnL3RmruQlcG4kzyRCB4swU2WtbmQESsoDa7lHZipoPstLNlsTjHRGpDegyXj0PjeJItWhbbs2b1d6oC2xIY5GspTSvV1Z9HwqTuB4V4vbslknSVGW8ZXJVKGe560FJrh4-aJRjdyVap9XlWS8goTRnEiI_T50vdBPrmsuwFEhbsb-Nq6ky9aEauoqQ2WeFEeGUx7_XCYmLe97-QOWWw",
           "width": 854
         }
       ]
@@ -170,7 +158,7 @@
       "date": "2026-12-19T21:30:48Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 23100,
+      "views": 23600,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -182,7 +170,7 @@
       "date": "2026-12-20T02:40:09Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 22400,
+      "views": 23100,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -200,7 +188,7 @@
       "date": "2026-12-20T07:51:23Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 19600,
+      "views": 20800,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -218,7 +206,7 @@
       "date": "2026-12-20T10:44:02Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 18000,
+      "views": 19700,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -236,7 +224,7 @@
       "date": "2026-12-20T11:34:02Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 17700,
+      "views": 20000,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -254,7 +242,7 @@
       "date": "2026-12-20T16:56:13Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 11800,
+      "views": 15800,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -266,7 +254,7 @@
       "date": "2026-12-20T17:07:35Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 10800,
+      "views": 15200,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -278,7 +266,7 @@
       "date": "2026-12-20T17:22:28Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 9640,
+      "views": 14500,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -290,7 +278,7 @@
       "date": "2026-12-20T17:22:56Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 9860,
+      "views": 15100,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -308,7 +296,7 @@
       "date": "2026-12-20T18:57:47Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 3140,
+      "views": 11200,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -317,6 +305,24 @@
         {
           "type": "photo",
           "url": "https://cdn1.telesco.pe/file/LTIreGKlq7yqkp9_c5UMB0FbA5Ze8svA-lsr4yrbdGn9iGHq2fTfhjv964My_ULdabUWh8UZ89s1UrMUVLIPieRq7P-tHQjitOm4G5CKAgcpQn52cTf7Til-UweLI7mqhMTdbz023KjdX0RJvpOC2RP72vq61mJcFu_W5A-gXnfSNbBKGwE9FK-9H93oPYlZXEQzMUwyhAvGJ1H52pIb3eQzoGjTgV41ViJNyot1m5LePeu8HtYF-pgHcYGgnc2xNtOV1fiH0QuFjDwXZDcR5yKlDd1AwNjMeIREPkheSh0jyzI7qWsyP83sU9Gpm9eO-wcXuYIs8EHtDvVKdd6usA.jpg"
+        }
+      ]
+    },
+    {
+      "id": 6123,
+      "message": "\u003cb\u003eاپ دسکتاپ Claude قابلیت Quick Write گرفته که توی تقریبا هر برنامه‌ای براتون تایپ می‌کنه\u003c/b\u003e\u003cbr/\u003e\u003cbr/\u003eمن کامل تستش کرده بودم بچه‌ها و واسه‌ی فارسی خیلی خیلی خفنه.\u003cbr/\u003eروی مک و ویندوز و لینوکس کافیه کلید میانبر رو نگه دارید و حرف بزنید؛ متن تمیزشده خودش می‌شینه توی همون برنامه یا سایتی که بازه. یه میانبر دوم هم داره که متن انتخاب‌شده‌تون رو ویرایش می‌کنه یا براش جواب پیش‌نویس می‌زنه.\u003cbr/\u003e\u003cbr/\u003eدیکته‌ش از ۲۳ زبان رسیده به ۶۰ زبان و حالت صوتی‌ش هم از ۱۵ به ۵۰ زبان. روی پلن‌های Free و Pro و Max و Ultra هست، ولی روی Team و Enterprise نه و توی ترمینال و فیلد پسورد هم کار نمی‌کنه.\u003cbr/\u003e\u003cbr/\u003eبه گفته‌ی خود Anthropic فقط وقتی کلید رو نگه داشتید گوش می‌ده و صدا رو ذخیره نمی‌کنه، ولی متن تمیزشده رو نگه می‌داره.\u003cbr/\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5828136609102438835\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9982.png\u0026#39;)\"\u003e\u003cb\u003e🙂\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eمنبع\u003c/a\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5830185042214659019\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9982.png\u0026#39;)\"\u003e\u003cb\u003e🙂\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"http://t.me/MatinSenPaii\" target=\"_blank\" rel=\"noopener\"\u003et.me/MatinSenPaii\u003c/a\u003e",
+      "date": "2026-12-20T19:41:02Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 7810,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Matin SenPai",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://cdn1.telesco.pe/file/XmZqT_Reieq9WcGwiL0by746lFDA3eeQbSlS43wJySIq9OHHbQokDiSSJf9JwgYS7LTi-PbxOohVw8f2uyjCXUMzrS9RiibXLkGjWJVM1nNWu_0KYdwrg3iasOpxXDEX-976Qd57AmvnHfqmrJrJd1nXxPPSRrSeOXSFYpaloOrTzhEVUc2RBK48krNGIXSVR-jdlyL14tcJAG6Bnog30FkACurAHVExxsqpIptcuH6BQB-PXd6-GXNKC2bd5BFU89YEc74eRkdxRb2nHW_0P6mVBso-vmpjHP7ZcPWubs4gSiUcA_-aMeuYPDl_uD-x3ny-D92KF4GH8GJbEE6qrg.jpg"
         }
       ]
     }
