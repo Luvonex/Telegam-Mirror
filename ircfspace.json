@@ -8,30 +8,12 @@
   },
   "posts": [
     {
-      "id": 2752,
-      "message": "سرعت اسکن و شناسایی سرورهای مناسب وارپ در نسخه جدید از هسته متن‌باز و رایگان Aether بهتر شده و روش اتصال گول با اضافه شدن NAT64 بهبود پیدا کرده. همینطور امکان استفاده از سایفون یا پروکسی شخصی برای برقراری هندشیک و پشتیبانی از چند SNI در متد مسک اضافه شده. \u003cbr/\u003eعلاوه بر این، مشکلات تور و سایفون در نسخه‌های جدید اندروید، اتصال UDP و مسیریابی ترافیک برطرف شده و بهبودهایی در رابطه با پایداری اتصال و بررسی گواهی‌های امنیتی Zero Trust اعمال کردن.\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9189.png\u0026#39;)\"\u003e\u003cb\u003e👉\u003c/b\u003e\u003c/i\u003e \u003ca href=\"http://github.com/CluvexStudio/Aether/releases\" target=\"_blank\" rel=\"noopener\"\u003egithub.com/CluvexStudio/Aether/releases\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9497.png\u0026#39;)\"\u003e\u003cb\u003e🔗\u003c/b\u003e\u003c/i\u003e \u003ca href=\"https://ircf.space/\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eᴡᴇʙꜱɪᴛᴇ\u003c/a\u003e • \u003ca href=\"https://t.me/persianvpnhub\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eᴠᴘɴʜᴜʙ\u003c/a\u003e • \u003ca href=\"https://t.me/PersianGithubMirror\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eɢɪᴛʜᴜʙᴍɪʀʀᴏʀ\u003c/a\u003e\u003cbr/\u003e\u003ca href=\"https://t.me/ircfspace\" target=\"_blank\"\u003e@ircfspace\u003c/a\u003e",
-      "date": "2026-12-12T19:16:35Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 28000,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "IRCF | اینترنت آزاد برای همه",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/l4XrDOAYAXwoY4r0k_YCiS1NC_QcqqvihfyBErwWn4Z6gvkP7smSsO7CjUT1qs0Dc0cdoPnG7f0GgQ8CxEsJ6yaq3s_h2XRjYzXHndzieQllwqCMQ3I7tfEGxW7bti57pCj656s4XyvTlmgqNTJimEd3IvB6ZNCmgTyHfnnWo21DOBS2YTlHaY_cwdkaA-bLPqT9bxxT9X0-HLc0sFZt3alr-nHXYRhYWpVSaFn3azdrZ5NtZksJh5ydoGwNx8neqNxoLAPTlHzg8FN3UO4LE8tT0zV748qcyvu6oBGG4MFo1X-lu4ZHjk5IoUOWdBYG06P6VQeHuCGBKCYJUSHJKg.jpg"
-        }
-      ]
-    },
-    {
       "id": 2753,
       "message": "اپ متن‌باز و رایگان v2Open یک کلاینت فیلترشکن برای مک و اندروید هست، که با پشتیبانی از هسته‌های sing-box و Xray، امکان استفاده از پروتکل‌های مختلف و مسیریابی هوشمند ترافیک رو فراهم می‌کنه.\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9189.png\u0026#39;)\"\u003e\u003cb\u003e👉\u003c/b\u003e\u003c/i\u003e \u003ca href=\"http://github.com/DinonowDev/v2open/releases\" target=\"_blank\" rel=\"noopener\"\u003egithub.com/DinonowDev/v2open/releases\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9497.png\u0026#39;)\"\u003e\u003cb\u003e🔗\u003c/b\u003e\u003c/i\u003e \u003ca href=\"https://ircf.space/\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eᴡᴇʙꜱɪᴛᴇ\u003c/a\u003e • \u003ca href=\"https://t.me/persianvpnhub\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eᴠᴘɴʜᴜʙ\u003c/a\u003e • \u003ca href=\"https://t.me/PersianGithubMirror\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eɢɪᴛʜᴜʙᴍɪʀʀᴏʀ\u003c/a\u003e\u003cbr/\u003e\u003ca href=\"https://t.me/ircfspace\" target=\"_blank\"\u003e@ircfspace\u003c/a\u003e",
       "date": "2026-12-12T19:45:41Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 28800,
+      "views": 28900,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -49,7 +31,7 @@
       "date": "2026-12-16T05:11:14Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 19900,
+      "views": 20100,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -67,7 +49,7 @@
       "date": "2026-12-17T11:49:15Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 15700,
+      "views": 15900,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -85,7 +67,7 @@
       "date": "2026-12-17T11:56:49Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 15100,
+      "views": 15300,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -103,7 +85,7 @@
       "date": "2026-12-17T12:09:11Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 16500,
+      "views": 16700,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -121,7 +103,7 @@
       "date": "2026-12-17T12:18:04Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 14900,
+      "views": 15300,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -139,7 +121,7 @@
       "date": "2026-12-17T12:26:15Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 16700,
+      "views": 17400,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -157,7 +139,7 @@
       "date": "2026-12-18T13:19:48Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 17100,
+      "views": 17400,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -169,7 +151,7 @@
       "date": "2026-12-18T13:31:39Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 13300,
+      "views": 13500,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -187,7 +169,7 @@
       "date": "2026-12-18T13:38:40Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 13200,
+      "views": 13300,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -205,7 +187,7 @@
       "date": "2026-12-18T13:41:45Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 21700,
+      "views": 22000,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -217,7 +199,7 @@
       "date": "2026-12-18T13:52:06Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 13700,
+      "views": 13900,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -225,7 +207,7 @@
       "media": [
         {
           "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/UOrN9HalkjzTjyd4nh-4Y3MEq-B0XMxF8EtPUZ2pISI7EAIeF7cQPd3hyI1JiNSoNQOzXPDztGEyyWAVvGQU7GKNj7iT0P2ZKAQbVNPPHOdISNbow9B_EvsvW_P21_b2uu81pUmWqaGM1DRxz4tzlaasQB7Mv9zrqMs6vuY_ootnMRvJwHcMvu9pkGYkn-qn_fjJzpT_q00g3ah7URYesr4ZOTrVAdgEZ6UlYKUX3Qc3nN8xCTBK6PB2Awq5yFsSkf9N5sAnbuEH07hM_lS3kqgpj4Y0zyu6aZvszaGWAs8Em5XhUiZz5E_97FJsJpeC52YP5MJyBUQPqyBj5RC9GQ.jpg"
+          "url": "https://cdn1.telesco.pe/file/gHem6oUWHjRfLqz7E1BcIKQNXKXNGvKCSu1zNDp4ogkfs7P_JbCOw5nRJhgiGE5Zrzlcq0Rh-WJ5s7iO2O8x_gS-nYZk8pXWI7Kk0EpKh28bH4N2ImCG1FhFf96aTxBmCp6AAlh32ERSTstdOatWvAPcrLMUPbi5zDDINYHdEFr8Mckog52ExP5-Nx8-sMfghsFhBQLChp-4_Ic-R-lAdARfVBqVKH49Ho_aCw48UtkMpe-GjI0vHSQNf6-fzR3NxsHMQ3ve1loCsK5ycp8En2H4XA4fMH8heuYG3GFNh_o4pLMWVwVR4VGk_xifTpp_vxhQVTASvjYpZ7D0hAbdCg.jpg"
         }
       ]
     },
@@ -235,7 +217,7 @@
       "date": "2026-12-18T14:02:00Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 19000,
+      "views": 19200,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -243,7 +225,7 @@
       "media": [
         {
           "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/BwHPfReO_DeoCCC3GeX3NulfClMvTbdOuA_aGs4OTbAhHCFA_0YUQ9nLNDXymcL_oEiVSpUjFg0QkbnvCzHxtG1F961CP43LxF6kRSKSS575QhAjL0xgpHlRdY3ie1SqJloGOlFOBKOiZwdOhJwk-Wf8_U8WXxcLuovW0c466OBSsmUVLTsbzqPVG0-ZlvTw-ss0FQ8xTLN3N6nXdxAuWcYzZfvGA6aa-bp88bsbXz2GZY0Umbv0fZxki0YwKGkHs_b6f3KGmjlqvS8q6bwqlPIN4_tuST1mUp4y7rQsGdwZFKy1OOZYy4EQlZ0w72FfpgU6wdq1FmC456EU2Fkg-A.jpg"
+          "url": "https://cdn1.telesco.pe/file/bFG87gBX-Xx-xvIXdhTX-TqL2Mx4ljEiOo5ThtnwSQMvvt0uiPaSsgwx6IuTbeS9h-P3s3FenXZ6cReMbPTylA7nNmK8zBETs3j6Fpc7-8pagBoXSYlHWiMvzaXGqREBRly9UwL0gIVoxWs1TLnV2s9rnYp8JJFnFZVfsmHc2sRi9jUfa0hsNUcriLLyBz_qXXrdfMBsKEfI9hJlNbu3ZjLmuoTMGXaHehc5rQY-l_rahkpeLDXEeOSYfwIwA2mnV2X0LUmMvu_1VI7vYfYFTu9p2o6ofYzeiEBz8qFPhoOzQ25dKHEj79LLnuH7eHM-kyaq_bGqb8aVmpPO7LVjgA.jpg"
         }
       ]
     },
@@ -253,7 +235,7 @@
       "date": "2026-12-18T14:12:03Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 15900,
+      "views": 16100,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -261,7 +243,7 @@
       "media": [
         {
           "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/FklyXqdt3KvSUOjKmmX-7YkOTMxkVyTWQ-SGJYucZNDHtNBxATw7M_pmyqGgXrrgncuadcZihAhCPSyRR-BCLjkwzoDjgevTNatBuF8qy4Z6dkYxLa5uCt8eF9tryJMgVpeVYqXjOpPbWT4eZELeJM3FrvxNDOBn07CuaQpdbgyjA9IaY1eVasC0sbY6r-GCEiNqeito2F54qSFINpBVkz4KHd8pNlc8Ht0Js93a-uvFmad74o5EctBcySWOTrthV2ppf_U-R54Hr1xaVj-gK52AB-yASgAmSlM8HVG1-tRPNBXkMqwF9QwDpKJOqyXqiI786MgPs328eujisBE_Kw.jpg"
+          "url": "https://cdn1.telesco.pe/file/oahWssADyeKbbCRfCPySMOz74Xu1HcAZ8_FLYXrxVERDZ89TwRioxThqkobWIoMOqdjUwYG_iLAKkFsZYbvPhyOPtv5EBFaDzu-xmiIjKLkZzNbAu3rbf4saak_DqnsfmubW5Av0BDfJm2akb8pmA6FmgU5-j-cULHT9oiwqUQ2t9yX9-urH8PCnfXzcXXo8oAME5PrPqXwX1p1ptQhNNkX_E3lNVZ5nQK7zXcW7jVIZdPDCltQ3WHWzNWvXqoSpqo9BM_PvehFKbWYcp38shLF7kPwUAUccCG5WpSbl8exKWo1BhqgkWo3_HMmSz9q2481SKuCvLJ2suykktQky7A.jpg"
         }
       ]
     },
@@ -271,7 +253,7 @@
       "date": "2026-12-19T06:17:43Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 13800,
+      "views": 14200,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -289,7 +271,7 @@
       "date": "2026-12-19T06:27:21Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 14000,
+      "views": 14600,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -307,7 +289,7 @@
       "date": "2026-12-19T16:29:30Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 13700,
+      "views": 14700,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -319,7 +301,7 @@
       "date": "2026-12-20T06:08:24Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 7310,
+      "views": 9270,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -337,7 +319,7 @@
       "date": "2026-12-20T06:14:45Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 7090,
+      "views": 9360,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -348,6 +330,18 @@
           "url": "https://cdn1.telesco.pe/file/mrvY_pJypRKN6CsAmemAIzqBplHJRLXY4_ogwyi7rPKtnPIYp3Lpl-1n_UONP5NwMt6bQruyxWoKsgb5BGKVawoiqFiSRzQYmhXx_3J8ZUnEwNTUkmJ5NIQyiBI5wMVAeMr6RCBM7BAKu6FMHNhLs6a5hD9bHCtxsXdRJRElyNkFGG2E8YudNOM_rGl8U8DTaFd5c5koBFXInI5w0NsPIPRGepp0A5eetB9Qbo1R0hoWKFiHeB9fanGZJamDbD0oFMAY0tdYM3j8FxyFsI0DjFNZOdNb4Ix0b03W5KiLOZemcBrMzl62G-DHxeonoOnM67nMicVX57g64Yjiujxvvw.jpg"
         }
       ]
+    },
+    {
+      "id": 2772,
+      "message": "اخیراً ویدئویی از صحبت‌های پاول دورف درباره فیلترینگ تلگرام در ایران و شکست پیامرسان‌های حکومتی منتشر شده، که در واقع بخشی از گفت‌وگو با لکس فریدمن در قسمت ۴۸۲ پادکستیه که ۸ مهر پارسال منتشر شده بود. دورف توی این مصاحبه میگه حکومت ایران با سرمایه‌گذاری روی چند پیام‌رسان داخلی سعی کرد جای تلگرام رو بگیره، اما مردم همچنان تلگرام رو ترجیح دادن و با استفاده از VPN بهش وصل شدن.\u003cbr/\u003eدورف چند ماه بعد، در ۵ اسفند هم توی کانال تلگرامش دوباره درباره ایران و روسیه صحبت کرد و گفت حکومت ایران با ممنوع کردن تلگرام و تلاش برای سوق دادن مردم به سمت پیامرسان‌های تحت نظارت خودش، در نهایت باعث گسترش استفاده از VPN شده. همچنین ادعا کرد حدود ۵۰ میلیون نفر در ایران همچنان از تلگرام استفاده می‌کنن.\u003cbr/\u003e\u003cbr/\u003eالبته اصل ماجرا همچنان پابرجاست؛ حکومت‌های سرکوبگر هنوز تلاش می‌کنن با محدود کردن پلتفرم‌های آزاد، مردم رو به سمت ابزارهای ارتباطی تحت کنترل خودشون بکشونن.\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9497.png\u0026#39;)\"\u003e\u003cb\u003e🔗\u003c/b\u003e\u003c/i\u003e \u003ca href=\"https://ircf.space/\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eᴡᴇʙꜱɪᴛᴇ\u003c/a\u003e • \u003ca href=\"https://t.me/persianvpnhub\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eᴠᴘɴʜᴜʙ\u003c/a\u003e • \u003ca href=\"https://t.me/PersianGithubMirror\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eɢɪᴛʜᴜʙᴍɪʀʀᴏʀ\u003c/a\u003e\u003cbr/\u003e\u003ca href=\"https://t.me/ircfspace\" target=\"_blank\"\u003e@ircfspace\u003c/a\u003e",
+      "date": "2026-12-20T13:57:56Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 4510,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "IRCF | اینترنت آزاد برای همه"
     }
   ],
   "last_updated": 0
