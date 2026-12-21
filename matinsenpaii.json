@@ -8,54 +8,12 @@
   },
   "posts": [
     {
-      "id": 6105,
-      "message": "\u003ca href=\"https://x.com/MatinSenPai/status/2132898190793855442?s=20\" target=\"_blank\" rel=\"noopener\"\u003ehttps://x.com/MatinSenPai/status/2132898190793855442?s=20\u003c/a\u003e",
-      "date": "2026-12-15T17:59:07Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 38200,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Matin SenPai"
-    },
-    {
-      "id": 6106,
-      "message": "میوز اپ دسکتاپ داد\u003cbr/\u003eالون لبز هم ورژن ۲.۵ دوبله‌اش رو داد که موزیک هم میخونه\u003ctg-emoji emoji-id=\"5370646412243510708\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F98AD.png\u0026#39;)\"\u003e\u003cb\u003e😭\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e چه خبره امروز",
-      "date": "2026-12-15T18:04:29Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 37800,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Matin SenPai"
-    },
-    {
-      "id": 6107,
-      "message": "\u003cb\u003eگوگل مدل Gemini Live Duplex 1 رو داده بیرون که هم‌زمان می‌بینه، گوش می‌ده و حرف می‌زنه\u003c/b\u003e\u003cbr/\u003e\u003cbr/\u003eداریم وارد دنیای عجیبی میشیم دوستان. Gemini Live Duplex 1 اولین مدل full-duplex گوگله؛ یعنی دیگه نوبتی حرف نمی‌زنید، مدل وسط حرف‌تون گوش می‌ده، «اوهوم» می‌گه، اگه اشتباه کنید همون لحظه می‌پره وسط و حتی وقتی داره حرف می‌زنه، دوربین و صفحه‌تون رو همچنان می‌بینه.\u003cbr/\u003e\u003cbr/\u003eاز امروز توی Google AI Studio و Live Interactions API در دسترسن و Live 1 توی اپ Gemini هم فعال شده.\u003cbr/\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5830429258350076075\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9982.png\u0026#39;)\"\u003e\u003cb\u003e🙂\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eمنبع\u003c/a\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5830185042214659019\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9982.png\u0026#39;)\"\u003e\u003cb\u003e🙂\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"http://t.me/MatinSenPaii\" target=\"_blank\" rel=\"noopener\"\u003et.me/MatinSenPaii\u003c/a\u003e",
-      "date": "2026-12-17T01:25:50Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 32700,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Matin SenPai",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/AxAoXNDyfde8BEWqmHrrffU7kbGhSlZdpDGyT3W0PYlGXVUs3h15rfB_IQYSOPJT8mkL31obn6OwFeptHVdOZSHX4YfPcA5KyGqJg3lgwDguF85T7zOY6zmsdZdsa8LAHdSygbW-qvnqZ2JCmjMX8QtomOwrKzCpomu9Bs8-Bw6zT2bzBQEd3vnDWK6ffblqHnSzArH9asj1gB1_odi6jnKW6vtRn-pe_7pfrLqj9hnNeoheXsfuBrsJhs0x1q-cYr5ZNLeE0dgEc-hSpYgSuiw6EVgLJXnjxBlsl_moWT2ePY1rPXSwy9TjK2ieP6sgeQaAafF-d7EOJKDRGy7qwQ.jpg"
-        }
-      ]
-    },
-    {
       "id": 6108,
       "message": "عکس پست قبلی و این پست با Muse Image 2 از متا جنریت شده.\u003cbr/\u003eتفاوتش رو با تصاویر دیگه‌ی کانال ببینید چون پرامپت‌ها یکسان مونده.\u003cbr/\u003eمتا دیروز مدل‌های Image 2 و Video 2 خودشو داد بیرون که شاهد جزئیات خارق‌العاده با هزینه‌ی وحشتناک کم هستیم!\u003cbr/\u003eقیمت API شون اینه: ویدئو ثانیه‌ای ۰٫۰۸ دلار و هر عکس ۰٫۰۱ دلار.\u003cbr/\u003e\u003cbr/\u003eاینم جزئیات کاملش:\u003cbr/\u003e\u003cblockquote expandable=\"\"\u003eمدل Muse Video 2 از متن، عکس، ویدئو و صدای مرجع، کلیپ ۴ تا ۳۰ ثانیه‌ای با کیفیت 720p می‌سازه و صدا رو هم خودش هم‌زمان با تصویر تولید می‌کنه. ویدئوی آماده رو هم می‌تونید با حرف زدن ادیت کنید، مثلا روی یه فریم خاص بگید نورش گرم‌تر بشه و بقیه دست نخوره.\u003cbr/\u003e\u003cbr/\u003eمدل Muse Image 2 هم برای ساخت و ادیت عکسه و ادعای اصلی متا اینه که توی ادیت‌های پشت سر هم، هویت سوژه رو گم نمی‌کنه. هر دو توی اپ Muse و Meta Model API اومدن و ایجنت‌های کدنویسی هم می‌تونن با اسکیل‌هاشون صداشون بزنن.\u003cbr/\u003e\u003c/blockquote\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5830429258350076075\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9982.png\u0026#39;)\"\u003e\u003cb\u003e🙂\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"https://research.meta.ai/blog/muse-video2-and-image2\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eمنبع\u003c/a\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5830185042214659019\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9982.png\u0026#39;)\"\u003e\u003cb\u003e🙂\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"http://t.me/MatinSenPaii\" target=\"_blank\" rel=\"noopener\"\u003et.me/MatinSenPaii\u003c/a\u003e",
       "date": "2026-12-17T05:32:01Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 33100,
+      "views": 33500,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -63,7 +21,7 @@
       "media": [
         {
           "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/sSCaz0rGh9dF_iYmKHryrUTUSKA563le0K_4Zdb6C_iRkTvvHZwGqZqhYN_RPANpcUAVp5OLigQN3gS3mht6QBoGuVxZw4LJeuPC_cLvPnElElh2HQNxtd0E2wQUwPhfv7d5PabYylw0-W9Bo8e60FagmM8BkIwF09ij2YPSDp3ki5tBTGrSUgjPckiUPhgQyGSO8mLxjKjl7tmZomS998L1qeKyFWmCXjjzhFJSK4qeDa4T8Gk2ferEjHPr_vw_rbrQrhcXK-kx8JQIFhIen2DXB3AWgzpAAgQQQf-MLUhU2BKXkTLU4gIT1Zwzss2LGuyXZZCKJJ-wnw50IuGRaA.jpg"
+          "url": "https://cdn1.telesco.pe/file/n5rUgWlIrL-csT_acGW7zoc4OjlSI1GqmrlOaPHfi6vtfrxauNslNGsASG5ypSe9BNc_Cd6pvlFBfbuKpZYWfUo8MkkjtfoFMLGVm8hCLmWZAPKJ2n9gN9JalyEW4qNTCodPu2uPhZTyDaEi1ZWhZkby5cNlA17bwMvhGDkNFZrJpxjUlOVAmK3OK5nczTt2ldU1zVPA2LsxCGAIfVv2YJCgOb4mot45rbC-Fsr4TBqcl5iCkQcq-vaT7MPV1O9PoOT4aAzMPBLDLWPaM188WjUs95RMZN6LdbBbvY6NxLOel9pdQTT1UF5-w12hK86AwqZdicpVFclotEJ4sJqnFA.jpg"
         }
       ]
     },
@@ -73,7 +31,7 @@
       "date": "2026-12-17T06:36:01Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 33600,
+      "views": 34100,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -91,7 +49,7 @@
       "date": "2026-12-19T17:00:30Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 26500,
+      "views": 26900,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -99,7 +57,7 @@
       "media": [
         {
           "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/YdKMgjgvKlrv7W4ggyE6vd-pCfzCPuG9Eg4ca7voaSh1cSjRjebqUsaw1TbhLqMgDwThPfWW4gMiMRmV6Qac2d0J9qTtqD-DchNew19PU3ATwcQ21LVfdBCgIPb36CrU3HyspixFRs4mdCVgKK-DIi4Cy_TSNGKr0fI9KRIV0I5gh5YLE4MxGkdz8OMqQdmbCSIDSXWYwK5Qv2NBynp-JEb3P94xunQftYqz6JT_EWVpWXGSwMzMjL-_TqdTtjYgcATjpl0_HNxj8J2F1CPx-ygLW9fzTV2Qw7Qx3msTu0ufBrWTDSU2I9oX5esHTFd-kfiTDjyMsOUz9TDYLiNKGA.jpg"
+          "url": "https://cdn1.telesco.pe/file/G7m5AAgyXFz9TdpT9xWrZp_utke2UHBn3aCBTrqpuloealr28Cj798AovUpBQIHlurtHtyrNn5ep0kZf6Y0UYA-74zWiT_33lts5Mc2G3E3S_YvzZVIDnkHyTlLjJId6wfnpCU2RCPy-2_xK4eEge_ag15VsRQMQA4vRWaOW2E1WptYVFpu-q_WzOOvpn16sD3fJQekhrZiGi0p0wFJQGOQcAaQfkfYxn8-xvPTCLwhPzwK0nR2F1AaIM6w4Gf3OKvGs8XeJ7IP5gq42db3-ia79vokGyI9OehZq1_r9oICeQQNqdkoYPTNOuvCEMQcmbsAccLRTkDpJTOFoldazRg.jpg"
         }
       ]
     },
@@ -109,7 +67,7 @@
       "date": "2026-12-19T19:42:06Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 25700,
+      "views": 26200,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -127,7 +85,7 @@
       "date": "2026-12-19T20:57:01Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 25700,
+      "views": 26400,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -146,7 +104,7 @@
       "date": "2026-12-19T21:30:48Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 24500,
+      "views": 25000,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -158,7 +116,7 @@
       "date": "2026-12-20T02:40:09Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 24300,
+      "views": 24900,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -176,7 +134,7 @@
       "date": "2026-12-20T07:51:23Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 22500,
+      "views": 23200,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -194,7 +152,7 @@
       "date": "2026-12-20T10:44:02Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 21700,
+      "views": 22400,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -212,7 +170,7 @@
       "date": "2026-12-20T11:34:02Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 22700,
+      "views": 23600,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -220,7 +178,7 @@
       "media": [
         {
           "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/UfxlaULJUjb4WOudnD0vn1-KbHgqXXeKX4ZxxOFGqSgEaTbX2jEGxoT9QdDQBXlE97_4WqE8HS8m3SY0u4V_DPTwxBjUifXuT7Svb_wj9D7kuHhDi9fUp3gpnbdVhk2YzOgM6SPxMr39rxnVzC_Uf3M9vCDvV3BCjIVHo0fu1AAIXPEM4etbZTwngRjf_8iA-OYLFBye_3v-J7lwaQhhTcw1F4O_ySKqqiYiq3TEeFu2q0YykdPn49lLSG3_2xA7kdKm-HLH5pzlbrck13iv6qUsAxuWB4wRPAajDofXtP23CFzd-mWgGSsE7n0wbLGawBegAd-bay-1yE3yVdF1cw.jpg"
+          "url": "https://cdn1.telesco.pe/file/fRwLT8feBTir_HDxCR1iDpZZsnAMFHB4R0ILGnTNGubSnfAxnIwvfES5tL32A_DE9LcYgOJzyeHor7b42tGn1OzxAdpsT6V72H-dANm3VnzVyrX5wFZDdRXiLPhvWwexkOT_Igi1xpEn6w7xeaf4gVJ-sb8cuMiqOQDLb2Lz8n6jTOzTsFFHSQr3Rve8EUXEBwhcZvOR4I9N4j6r8XXuOn_RL2A9RS0iOvUIBnlmR8u_jOdHbt4SCzS1LbYoSzVBsqKm224czHsH-qE2wFhUeP_Er33TzZxTG1_09f4525agS3ZvP7dwcZ0bVgB_MG_-i-EX2NYIZYubknlermSqRQ.jpg"
         }
       ]
     },
@@ -230,7 +188,7 @@
       "date": "2026-12-20T16:56:13Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 20300,
+      "views": 21700,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -242,7 +200,7 @@
       "date": "2026-12-20T17:07:35Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 20100,
+      "views": 21600,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -254,7 +212,7 @@
       "date": "2026-12-20T17:22:28Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 20300,
+      "views": 22000,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -266,7 +224,7 @@
       "date": "2026-12-20T17:22:56Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 20900,
+      "views": 22700,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -274,7 +232,7 @@
       "media": [
         {
           "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/sFo2ZjcaE_LEtNvy5fKHBoLxNSgbbva914fHSd1jRih9cX5UaWTeCDv0rOkjHPHhywfKtQjiD_8SExIA0G3EFYwnKFggp17_z7lvRAcbAEgKMPRJYYM24rVM1IQMIf12Da-1MO0BRHGcDQioTBudbXGgALJdYJWjbalPlM9uGY3q-x69p1PMp0XwHchtuNl6bBoic6t-php7CpcMEuWlPFEgeVpMPU5mqzVDLGVJV1FZ45wZsmBy1B89mukMZq5YFYXrxQnXLdjCLE2zMt0li5KKwZG4dmrP0HYWqVuygIEe5989dQ1sb-RFh2QHbQ-6C5coT7NtIFGvHs59L-00vw.jpg"
+          "url": "https://cdn1.telesco.pe/file/u__r90KtRjoN3Bus6Krf43QbVJBSqe1NmBar6N0ChOjkk4aw_OMvoEW30BxYjwjm9uHyp6VzZcpXiNOhKLeTmiN7YuxiGOd0ulqYXXTpMm5hTczt_s9Vjr2SLIpfOSApzgRXr0a1iygDXwhIs8oqiIrZ_X2wB3i0TZ_oKs-jtjjf_6ItItv_Jxo6NP2evfQ3-RB9KYlZTjT0-_p0_YN1WJsWKGh6V97p7Azqgyl863XrfzGT908nHBF1jfnVoz-DQt8RR0sXS6joOhoTuHqeEn24641bB8MxCJcFWi2F97Vdg96dNjqQJdLIkEwuHjCHuL11dqp8ZzfyOwc9fEzOPg.jpg"
         }
       ]
     },
@@ -284,7 +242,7 @@
       "date": "2026-12-20T18:57:47Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 18900,
+      "views": 21500,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -302,7 +260,7 @@
       "date": "2026-12-20T19:41:02Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 17900,
+      "views": 21100,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -320,7 +278,7 @@
       "date": "2026-12-21T07:28:57Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 10300,
+      "views": 17000,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -329,6 +287,55 @@
         {
           "type": "photo",
           "url": "https://cdn1.telesco.pe/file/ejuyHOLsf3UZ93keOdw6gbqmneq49MAK3Uk-YEisJVLlK-MWEwe0aE89G-q6b2-MARps8CBWLV4ofaoOjsOkPsv_fH4ygZrsdCWVl3EPZ6unMCC-aqr9cos0UEAb47-mSxb7JqEnUPVD3M2lbBpH9Gf9Z-DP77DP0M4zzIVxwB5N4aMyErIjL2ZtMxdjyaHFWcuYSoIA7mgI4Gwmz3DoOKiu7_M-SI88fX1rY27vK9C1LY6DIZrpAQZUcokwZ5ZNx3533r_gqNVFH7V2lqDnJRKLAp-8CDMNhfmdeti2oN4eK50xW0U3wyK1jsOokz3N-xLM98gkLGc5IEBs8FGPEg.jpg"
+        }
+      ]
+    },
+    {
+      "id": 6125,
+      "message": "\u003cb\u003eساخت ویدئوی ارزون و باکیفیت هوش مصنوعی با مدل Muse Video 2\u003cbr/\u003e\u003c/b\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5814161253672687027\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F8EA5.png\u0026#39;)\"\u003e\u003cb\u003e🎥\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003eتماشا در یوتوب: \u003ca href=\"https://www.youtube.com/watch?v=f6GJ7rQNroU\" target=\"_blank\" rel=\"noopener\"\u003ehttps://www.youtube.com/watch?v=f6GJ7rQNroU\u003c/a\u003e",
+      "date": "2026-12-21T11:10:00Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 12800,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Matin SenPai",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://cdn1.telesco.pe/file/cXnPz1mYCXZvItMZEDr5PBzLt6AoRNCVpI_VWcql5G-jM9RSnNp0NDWCTqP3HrqBPhmld5hVLzcqPgDgQXGMNAEQ6wlepnnj3LM-y_GwjFKV7Iv_hYaNuI8k8yOBiFjKD2RJYIBR7wd9SAsb3p2T7SQUP3kua90pNARFGWOtRnK2kf4wcsbpofCJfO55ymc7qFAZz2VoCeeuEfkI9vV3TJK0RpbewlkZ4patpjVBWZGNrUjT82fMgcj6hIAp8fTcSev3ZLMeYKx9rgAJT4Wxb7UIw_pZfb-F6Y7Asw_0V3hPo_aUBKyFDBBMyDcol2Cu0yBpqeOvSIvgxJEG_CBoLA.jpg"
+        }
+      ]
+    },
+    {
+      "id": 6126,
+      "message": "ویدئوی مقایسه‌ی هرمس و میوز رو ادیت هم کرده بودم اما لحظه‌ی اخر با پدی تصمیم گرفتیم نذاریمش\u003cbr/\u003eچون خیلی ابزارهای جدیدتری اومده و داریم تستشون میکنیم\u003cbr/\u003eمنو بابت کمالگراییم ببخشید\u003cbr/\u003eفعلا از ویدئوهای هیگزفیلد لذت ببرید، به زودی چیزایی که قولشو داده بودم رو می‌ذارم\u003ctg-emoji emoji-id=\"5956190921593721347\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E29C8B.png\u0026#39;)\"\u003e\u003cb\u003e✋\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e\u003cbr/\u003eیلداتون هم مبارکککک",
+      "date": "2026-12-21T11:11:17Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 12600,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Matin SenPai"
+    },
+    {
+      "id": 6127,
+      "message": "کمپانی \u003cb\u003eOpenAI مدل GPT-Ada رو معرفی کرد؛ با کد ویدئو، بازی و صحنه سه‌بعدی می‌سازه\u003c/b\u003e\u003cbr/\u003e\u003cbr/\u003eمدل GPT-Ada یه مدل ویدیوساز نیست که پیکسل تولید کنه؛ کد می‌نویسه و داخل Blender و Unreal صحنه سه‌بعدی قابل ویرایش، شبیه‌سازی فیزیک، موشن گرافیک و حتی بازی کامل می‌سازه.\u003cbr/\u003e\u003cbr/\u003eرو بنچمارک Code to Video هیگزفیلد هم اول شده: امتیاز 1325 و نرخ برد 89.1 درصد، با 118 امتیاز فاصله از GPT-6.3 Astra که دومه. البته بنچمارک خود هیگزفیلده و هیگزفیلد شریک لانچه.\u003cbr/\u003e\u003cbr/\u003eفعلا عمومی نیست؛ فقط از طریق برنامه Voyager به شرکت‌های منتخب مثل Epic Games و AMD و هیگزفیلد داده می‌شه. قیمت و زمان عرضه عمومی هم اعلام نشده.\u003cbr/\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5828136609102438835\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9982.png\u0026#39;)\"\u003e\u003cb\u003e🙂\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"https://x.com/higgsfield/status/2135015587298615445\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eمنبع\u003c/a\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5830185042214659019\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9982.png\u0026#39;)\"\u003e\u003cb\u003e🙂\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"http://t.me/MatinSenPaii\" target=\"_blank\" rel=\"noopener\"\u003et.me/MatinSenPaii\u003c/a\u003e",
+      "date": "2026-12-21T17:06:41Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 3000,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Matin SenPai",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://cdn1.telesco.pe/file/mO6AUnsmkQSlc38_Ll3qgrYHO5ZV3NSZkYm05pRoawiZQ7zY2uYlNHsIwWz-yEmjsMm3utj8aez8WxXbYEertheA_hcuMLyn4svarBH4uKYDxyk2yqD7hnOvW7YjLv8E3gnKBtX52bGC8AjB4kU6ticUAWupuUefXggP5XIaVkme2ao6iGv1aC-mdmgCiWkTbUeZc-yzkKXmKzKx2J-qF9AwlBoxUYih6o_0DtfI6e46SOaU7B4GmkchlSZrONU6SD0nJ7_ABEj8e4HRSE7uGVtyfG_7__X-Y0ZN28mIw332uguUp_kPkIULewgnUsxKtSFtWyOUVGq4fzcz1vSgAA",
+          "width": 1280
         }
       ]
     }
