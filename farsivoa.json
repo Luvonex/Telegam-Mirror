@@ -3,17 +3,17 @@
     "id": 0,
     "title": "Farsi VOA",
     "username": "farsivoa",
-    "photo_url": "https://cdn1.telesco.pe/file/LflKXt6fZKKvVkO-denHmqdR05aeCU1LxhTCJgisajIXt_BViaO3EAMG1HTCAFiaqwjvJ-JwrtzcPZ9lkjArXj7pbM_-PXCwtdHRfsvMNcshO9gYh7EevUP77J50lav_WnHjLPyZ2KyBHZ78CindeWdYj-__hfCDdVg7hpX3BPrzqG5yQus-ZBq-gkwYsfOWaXJACLCoAGten7hOhr_bfGxIivZjov-16qifZABM_QmUJ2ww8y9uHDuWPPbyGn2T66VIerRxQeavVywFw2PpxhR6f7-QeoTIbaf6L4qKQARMaLH9d6Y37S8lh0SaSimmpk9M0wZKRKJUHrn8wZHvqg.jpg",
+    "photo_url": "https://cdn1.telesco.pe/file/WQNcmKXSx1a4UbaoCJFIWEXosdy9efzAKJsacfoucLqALO8ZmtAgWKXTtmCv0ae5BROZuhtIrB5HShG1U0_s-SFoRyLZJe0Wy4ywwda5d6N6HR8NTarrEDnCqOPYH8y1QvQsp9J3Z_drXVs89J8wHXWJwJ_OGZ_TBRMzdfRbjZi-xE4JSUhvFLs3k7XwCrDaq5Qi9CHJJ77QYBACAtbdajAM6J6LlhstSEelZfB4KwnB15wXNiMZHVQgOsfploOowzt2ybdPeWWDdTTnew1X-kNBujuRYd_n8ujYRUvrIJSc5fjzRTjn3Y3joCLXCJ6sDf9AkOIC0O4u3uJXAYMeNg.jpg",
     "description": "تنها کانال رسمی بخش فارسی صدای آمريكا\nعكس، خبر و فيلم هاى خود را براى ما بفرستيد:\n@sendVOA"
   },
   "posts": [
     {
-      "id": 241304,
-      "message": "ویدیوی منتشر شده در شبکه‌های اجتماعی گلایه یک شهروند را از گرانی گوجه نشان می‌دهد که با انتشار ویدیویی می‌گوید: «چهار دانه گوجه را ۲۵۰ هزار تومان خریدم. دیگر گوجه هم نمی‌توانیم بخوریم.»\u003cbr/\u003e\u003cbr/\u003eموجی دیگر از گرانی همزمان با سقوط ارزش پول ملی نگرانی شهروندان را برای تأمین حداقل‌های زندگی بیش از پیش کرده است.",
-      "date": "2026-12-21T14:33:09Z",
+      "id": 241327,
+      "message": "خروج غول تجهیزات پزشکی ژاپن از ایران؛ ضربه تازه به بازار تجهیزات پزشکی",
+      "date": "2026-12-21T17:38:03Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 1970,
+      "views": 2330,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -21,49 +21,225 @@
       "media": [
         {
           "type": "video",
-          "url": "https://cdn4.telesco.pe/file/j_h3vS0ykF4_7uOSrJ0F7mL2Rn6L3bJGO4yDmyeHshSZDPo7W4iKRleptOims0TzSxgQoI6hceStNkdf6Va53h-RUWM9q7HcSjbaIiMQmZoOLmufB3xfbkYBIGL6ddlP3Dvv5V1_5clNfDDTrtFerhlV4HIJRPpQIFUCq1D0cF4302_fOluKSwLzVKjHXuicEn4nYij0699zerFHa4klL_HHbps8x_KpiiPGOKqgSn5sA4w8QFFTh25qw9mBEl11HR8ya9WK58tpvlCNQnXwRylKRth7jCiyKPnsTmbO5aKEwLIFvDco08xKoIVtu7i08zZ2tn75P66Bu6z0eEJa-A",
+          "url": "https://cdn1.telesco.pe/file/OcNoxyMPX19ay7n3jWkhYABwDz0fOcXZyPpAgLeIZy3okwZPCg4FClc4ohdu78W5Uf5K9-OJGRD6L7zv5GtjCL3zQI_gTEghpBtkRhF9FUBnNJymDNjcDBSxDyV-BFO5IET158Zim5E9Z6BALfgcmPgj15YVvAi2Zer52qHGur_XW8MephT8ffVG0K1NkG8e9nXSR6SHmD-dXLzCkqNz4G3RmZBSKso694JS3gIqmserkBl3en2kFa3Vfd51_qJbDhg2Qv8bUn0z5ETKxhU_D4OCW91cCNUySjO8kV2u7RutkZEiOSoWf5x1Xpayr2a2fl2rRChJ1wx80Xs5smoSig",
+          "width": 1280
+        }
+      ]
+    },
+    {
+      "id": 241328,
+      "message": "بازنشستگان شرکت مخابرات ایران روز دوشنبه ۳۰ آذر در ادامه تجمع‌های اعتراضی هفتگی خود در کرمانشاه نسبت به پرداخت نشدن مطالبات معوق، اجرا نشدن تعهدات قانونی، و عملکرد سهامداران عمده این شرکت، از جمله ستاد اجرایی فرمان امام و بنیاد تعاون سپاه پاسداران، اعتراض کردند.",
+      "date": "2026-12-21T17:40:39Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 2400,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Farsi VOA",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://cdn4.telesco.pe/file/sdAgbxHbQPQbh_Skg6YZQZlKDsKuBgXv9_LbHjq18d3XgkieEpDQpG9tXKiO36VpvoCYby7od-_fQdafpxwX06H716mieM1FGXHHWnhOMxrQy13YBt5wMx7efX3uye4_hQ7E4061ObfqMhHXzHQFDzoMBXkdbrcOCbb09_ulnWhSEPzlzm-8aF4PdfNnLDNwozqBZiF2B-EUXlSwEoPUXL_MVVnqLF3HjsGUqDyyoWjTlo97Y80_ED-I58Je6XD0Ohu6u3z90sewkqQk3qysWtAZpXtxkD2ZMfs5uiWKhypcIaGDd1-1D3tSbyuoj1mN71H0n8GxYY1VwM-U2NcJpw",
           "width": 1920
         }
       ]
     },
     {
-      "id": 241305,
-      "message": "\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F94BA.png\u0026#39;)\"\u003e\u003cb\u003e🔺\u003c/b\u003e\u003c/i\u003eنتانیاهو: دستور حمله گسترده به جمهوری اسلامی را صادر کردم اما آیزنکوت و لیبرمن آن را لغو کردند\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E297BE.png\u0026#39;)\"\u003e\u003cb\u003e◾️\u003c/b\u003e\u003c/i\u003eبنیامین نتانیاهو، نخست‌ وزیر پیشین اسرائیل و رهبر کنونی اپوزیسیون این کشور، گادی آیزنکوت، نخست‌ وزیر، و آویگدور لیبرمن، وزیر دفاع اسرائیل، را مسئول لغو یک حمله نظامی گسترده علیه جمهوری اسلامی دانست.\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E2AC87.png\u0026#39;)\"\u003e\u003cb\u003e⬇️\u003c/b\u003e\u003c/i\u003e بیشتر بخوانید:\u003cbr/\u003e\u003cbr/\u003e\u003ca href=\"https://ir.voanews.com/a/netanyahu-blames-successors-over-iran/8238386.html\" target=\"_blank\" rel=\"noopener\"\u003ehttps://ir.voanews.com/a/netanyahu-blames-successors-over-iran/8238386.html\u003c/a\u003e",
-      "date": "2026-12-21T14:50:11Z",
+      "id": 241329,
+      "message": "آیا دولت جدید اسرائیل در صورت ضرورت در سرنگونی حکومت جمهوری اسلامی همکاری خواهد کرد؟گفت‌وگو با آریا کنگرلو",
+      "date": "2026-12-21T17:52:55Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 2029,
+      "views": 2240,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Farsi VOA",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://cdn1.telesco.pe/file/QLSVHj97UASVHsdac-4JiS-4tKlWHf_L_Qm4KlX129NfMBTwCFFxvtxfLyKJ1jbUOe97qKI-tw6S75oGVv2DPHXhU7-CYTxWCIjrMhXVvoCC6irekiPys-QSUbs4MSweL4Plc4ujamho3mxFOZDM7UQAauN8SP09tA6qDIwDW3qvHzhNVJGyWjVTRCDuCvEYA2_Fy494_dsbPUuanFlJVrE3DMgr38UJbwNIEnYUca4tewrhF4Z-0aD6MM1vs-aT9x3XReEfteGeaiE311PL3ShytZ1ac6-slhdMuJi-LG-O6z_ENX8FhyOb_JLAt0drOWnqvtN6VoM5-Z-tzuWgIQ",
+          "width": 1280
+        }
+      ]
+    },
+    {
+      "id": 241330,
+      "message": "\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F94BA.png\u0026#39;)\"\u003e\u003cb\u003e🔺\u003c/b\u003e\u003c/i\u003eصدور حکم بازداشت ۱۲ مقام پیشین لبنان در پرونده انفجار بندر بیروت\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E297BE.png\u0026#39;)\"\u003e\u003cb\u003e◾️\u003c/b\u003e\u003c/i\u003eطارق بیطار، قاضی مسئول تحقیقات درباره انفجار بندر بیروت، حکم بازداشت ۱۲ مقام بلندپایه پیشین سیاسی و امنیتی لبنان، از جمله حسان دیاب، نخست‌ وزیر پیشین، و عباس ابراهیم، مدیرکل پیشین اداره امنیت عمومی این کشور، را صادر کرد.\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E2AC87.png\u0026#39;)\"\u003e\u003cb\u003e⬇️\u003c/b\u003e\u003c/i\u003e بیشتر بخوانید:\u003cbr/\u003e\u003cbr/\u003e\u003ca href=\"https://ir.voanews.com/a/lebanon-beirut-port-blast-arrest-warrants-former-officials/8238464.html\" target=\"_blank\" rel=\"noopener\"\u003ehttps://ir.voanews.com/a/lebanon-beirut-port-blast-arrest-warrants-former-officials/8238464.html\u003c/a\u003e",
+      "date": "2026-12-21T17:57:26Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 2370,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
       "sender_name": "Farsi VOA"
     },
     {
-      "id": 241306,
-      "message": "همزمان با ادامه تجمعات اعتراضی بازنشستگان، کارگران و مالباختگان در شهرهای ایران، رئیس اتحادیه کارگران صنعت خودروسازی از کاهش ۳۰ تا ۳۵ درصدی نیروی کار در این صنعت خبر داده است. گزارش‌های تازه همچنین از کاهش درآمد، حقوق‌های معوقه و محرومیت کارگران از خدمات درمانی حکایت دارد.",
-      "date": "2026-12-21T14:58:50Z",
+      "id": 241331,
+      "message": "تازه‌ترین آمار پلیس راهور تهران از سهم ۳۵ درصدی عابران پیاده در تلفات تصادفات رانندگی پایتخت حکایت دارد. سهم بالای بزرگراه‌ها از تصادفات مرگبار نیز نگرانی‌ها درباره ایمنی زیرساخت‌های شهری و عملکرد شهرداری تهران را افزایش داده است.",
+      "date": "2026-12-21T18:02:12Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 2370,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Farsi VOA",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://cdn1.telesco.pe/file/vjYcO2WAsGwAZY6zwtb3wZNO4IOdNw5_dGrqKrLhdlnC4mM-oBETZsIPtyi2U07Mmf7RXzmsYyyRUuTpYl_j5x0-3u6cnIu_UbD9l53W0Z7iKKTtxB4Br0MkjIGHK35LxFYn9ZE_mIbMg9DvjHdqw_h7Md-o4Bf3SrDhrOE-yFwOKywN3oqZlcFWaMZQEYmd5sW_PQjraQq1HiAmv94Ora6Olacx-vsROVVLvvSf9bLqbaXvh6u1NXCKyMKRFX0RstZLV3LfyVOToIhW9OA2T11TMmmS1w3iGXZ25bEGByOLy6SRQweaT4GcRBv19vpgKew_cvnzGbUGwLYSzCS0Aw",
+          "width": 1280
+        }
+      ]
+    },
+    {
+      "id": 241332,
+      "message": "فرار دو دیپلمات سفارت عربستان سعودی در لندن که متهم به تجاوز در لندن بودند به کشور خود سبب تنش بین لندن و ریاض شد. در سال‌های گذشته کارکنان مراکز دیپلماتیک جمهوری اسلامی در بریتانیا نیز متهم به جرایمی نظیر سرقت از فروشگاه‌ها یا عدم پرداخت جرایم رانندگی شده بودند.",
+      "date": "2026-12-21T18:10:54Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 2370,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Farsi VOA",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://cdn1.telesco.pe/file/lpKJU-OxgPuxOHmkw3Kc0GAQFuvWbuAS5aiQAAdSY066_TOmHLi8-9wK_D8hU5rgXBmCSApsjFc4iV7sZLxcbQf3MD__RSvye40tO0iRiQWKVYe54xYO_8J1GbPKtIJ4EETMoj47_YRdxjth7RY2HF9kFzJaPMO99cdeiFyLAF9qhJsPQeCCSpDuuaXAA4HnIf4IsZHhmQS6yz6W6AzSD8NjbJlpubh1rkI8OuERxproSmhiFr7CsDRzPsQRnnSqbnMvuL29PgJQUgJ5mIOiOY4_oY6rXXMvzcf9waz28I1TNoMYjUgAyXNI86J5LXi6ZjTM7lbGJDXu-pDNweSb1A",
+          "width": 1280
+        }
+      ]
+    },
+    {
+      "id": 241333,
+      "message": "تجلیل از شب یلدا در سایه حاکمیت طالبان در افغانستان",
+      "date": "2026-12-21T18:27:35Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 2140,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Farsi VOA",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://cdn1.telesco.pe/file/W6p-kOa1yRmiB7dhR4jfUGMZ6vhyxATXfcyQl6aWG5x4JEe5uNul-dyuZFRHVCP3L1bWCCqjKc1mBtOqNWN87spCGXZJep7upTraf9msjkV6Bq2gxtD4dRpYRGn_r5LMiHbw0eHpP_hqpivwEI2s-H3VVA55BUbWUJ0X93hCdeLkYwYhWI1LyXcC7Z-fft8h5s8N9lxX5GeG95A49DBsaUV3pVRAFIQYBduL4HCJdkH_7A28f14rgq85dcgCNdw0MoA6AtPTASq4VJs9Rv_ZnaTBBXZXqdPK15W-ejU4aodRw0dPsECQFLEHJ2oJeymeBsG-lJdSjgezt-DsutXuHw",
+          "width": 1080
+        }
+      ]
+    },
+    {
+      "id": 241334,
+      "message": "گوجه فرنگی ۳۰۰هزار تومانی و پیاز ۲۰۰هزار تومانی، هزینه تصمیمات وزارت کشاورزی",
+      "date": "2026-12-21T18:28:03Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 2140,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Farsi VOA",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://cdn1.telesco.pe/file/JsU-ZIVYwbPTcIT-tTxDoandBEJuEUtO4u-48G_hX__HERnIgK1GU4eLivypDnGBnS9sjwS9EG0su72GLLQsAeC2rqVH6Ae-jPI5_5Qmr_mzmR19nD1IKjExKxbBYh6URuR2VcqsMTplUkxqBd2670anhUyDhFlptT6a5UtFwDGmpqJgQdQ9en7hOlp2nJbdDQ1GxzP34-RGOJEAaqlOa5XaqZ7oL05sbGvPHyBbl1Ph9ufpFTXG16w-Jp0uFq97i3KCrAL9gRuvp2IB60zGTn46-rjdUyxDycz4hxMAtKPRbTsCnhMtVL_2rLcqXAC4PGJEUUv1ckXbVCJLm45ftQ",
+          "width": 1280
+        }
+      ]
+    },
+    {
+      "id": 241335,
+      "message": "خانواده ابوالفضل آدینه‌زاده، از کشته‌شدگان اعتراضات ۱۴۰۱، مراسم شب یلدا را بر آرامگاه این نوجوان برگزار کردند.\u003cbr/\u003e\u003cbr/\u003eابوالفضل آدینه‌زاده، ۱۷ ساله، ۱۶ مهر ۱۴۰۱ با ده‌ها گلوله ساچمه‌ای ماموران حکومتی در مشهد کشته شد.",
+      "date": "2026-12-21T18:29:51Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 2140,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Farsi VOA",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://cdn4.telesco.pe/file/O665bDrWZ2kUD4E54eXVjF1kyMuXtSwZp-a7ovkgvxWxGLPDQn_SCxfj23l2KiEsEaYBypnswDnM-DZoLtwiEYwFT0fbo3IZPxbL1f0AfcGGotOAsNCsFCtbXmMNg2H69bLR_ZgZPel4CGDZa4AOKDQl_OXm1LB5fYFR1GzjHbtvlnCf6R7qYorRFUnWHQ43n81ZkZdBXyB-iPiVD9NkAFclzNU-JKfAUHlX6mp-sObMC2xmL0TmhAZZmVSV8fHhwPnlZwfkytWeEuKkUwicNUPyLKVGkJLaRzM_4pOjAblDKsGnfUhShCR5AyWdo4sI9Io4m6PBZMraDf92zoB_pA",
+          "width": 1920
+        }
+      ]
+    },
+    {
+      "id": 241336,
+      "message": "در پی آتش‌سوزی مشکوک یک خودرو در جاده بغداد به بصره در جنوب عراق، مقام‌های عراقی از کشته شدن دو نفر و زخمی شدن یک نفر دیگر خبر دادند. هم‌زمان شماری از رسانه‌های عربی از احتمال حمله پهپادی و کشته شدن دو ایرانی در این حادثه گزارش دادند.\u003cbr/\u003e\u003cbr/\u003eعقیل القره‌غولی، رئیس کمیته امنیتی شورای استان ذی‌قار عراق، روز دوشنبه ۳۰ آذر به خبرگزاری رسمی این کشور گفت این خودرو در نزدیکی رستوران فدک در منطقه البطحاء در جاده بصره به بغداد دچار آتش‌سوزی شده است.",
+      "date": "2026-12-21T18:41:35Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 2050,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Farsi VOA",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://cdn4.telesco.pe/file/qGFxBg9nstjacCN9Tz3o1_XYb8wEr0V7jhQHdfEbUAupyYtXp_8Ylz5Q87-G9Y9JDtlQX3wsBpNWyCsU_Fa4Ntrokp4Xsc1D799iUcUxNjbw5Co2VI-JMpOaZBS5AJwa74pHsT6t52FcqIYaDy4xe7PcOK8FTyvd0mWkn8Xm7-Y8432ejrgaGklMXupJtLygbDYej9h64fohJkN2-PNBlAKu0DdScRt_oETxZVJqlOc7EcWvVcxX7RA4YH6kqKVmUZFYP1j7vQYFJ1E5noLAeUniWgADAYi90W3F8g1jg7Ck2S2gWMf71ClZNiLuM5bPU8J6e9k3pbumO48A3At0CA",
+          "width": 1920
+        }
+      ]
+    },
+    {
+      "id": 241337,
+      "message": "سپیده پورآقایی: واکنش خانواده‌های داغدار پس از کشتار دی‌ ۱۴۰۴، نوعی رنسانس برای احیای ارزش‌های ایرانی است",
+      "date": "2026-12-21T18:45:17Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 1910,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Farsi VOA",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://cdn1.telesco.pe/file/DeY6xYO9HjkpnIWkaIZUy7OI_4ZiVNW1In1MjpOTvoo02pHVibIPmdYxRDLXPjaA_Fp9fL4iggNR6FD07hSR1B7F5Ek8rayLXNDkLLhxLtOKXFO9bhKPHaDn80qp94AyFeVl9w8x-qobbRxRP5EayWeuuy6EFS-UqGQEgiOMi03Ynz0YuwMnm2kIZ71n65FMzsho_mNqxEgzNmo0oSeO3AOPPckqT4T71VQd1XNteQPWMfXEdrFEVZdlclrWJ_aHe9hfXmAVwmJfwvuuolrpDz73jKIUQIDfdBpxEK8L6tK6f0T8aD-Miy47JFbN6atZS8Df6Vo2QebWdMXZnmDvVQ",
+          "width": 1280
+        }
+      ]
+    },
+    {
+      "id": 241338,
+      "message": "\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F94BA.png\u0026#39;)\"\u003e\u003cb\u003e🔺\u003c/b\u003e\u003c/i\u003eتایید حکم اعدام سه معترض محبوس در زندان‌های مشهد و کرج توسط دیوان عالی جمهوری اسلامی\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E297BE.png\u0026#39;)\"\u003e\u003cb\u003e◾️\u003c/b\u003e\u003c/i\u003eمنابع حقوق بشری روز دوشنبه ۳۰ آذر از تایید احکام اعدام همایون شبانکاره، هنرمند و فعال حقوق حیوانات محبوس در زندان مرکزی کرج و سعید رمضان‌پور و اسماعیل دولت‌آبادی‌نژاد، از بازداشت‌شدگان اعتراضات دی‌ ۱۴۰۴ محبوس در زندان وکیل‌آباد مشهد، در دیوان عالی کشور خبر دادند.\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E2AC87.png\u0026#39;)\"\u003e\u003cb\u003e⬇️\u003c/b\u003e\u003c/i\u003e بیشتر بخوانید:\u003cbr/\u003e\u003cbr/\u003e\u003ca href=\"https://ir.voanews.com/a/iran-us-execution-convictions-confirmed-karaj-mashhad-prisons/8238496.html\" target=\"_blank\" rel=\"noopener\"\u003ehttps://ir.voanews.com/a/iran-us-execution-convictions-confirmed-karaj-mashhad-prisons/8238496.html\u003c/a\u003e",
+      "date": "2026-12-21T19:00:20Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 1790,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Farsi VOA"
+    },
+    {
+      "id": 241339,
+      "message": "\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F94BA.png\u0026#39;)\"\u003e\u003cb\u003e🔺\u003c/b\u003e\u003c/i\u003eپیام‌های یلدایی خانواده‌های دادخواه: ما سیاه‌پوشِ تاریک‌ترین یلدای دورانیم\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E297BE.png\u0026#39;)\"\u003e\u003cb\u003e◾️\u003c/b\u003e\u003c/i\u003eشمار زیادی از خانواده‌های دادخواه کشته‌شدگان اعتراضات مردمی سال‌های اخیر توسط جمهوری اسلامی، شامگاه دوشنبه ۳۰ آذر مقارن با مراسم شب‌چله در ایران، با انتشار ویدیوهایی در فضای مجازی، ضمن گرامی‌داشت این سنت ایرانی، بر زنده نگه‌داشتن یاد و نام عزیزان «جاویدنام» خود تاکید کردند.\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E2AC87.png\u0026#39;)\"\u003e\u003cb\u003e⬇️\u003c/b\u003e\u003c/i\u003e بیشتر بخوانید:\u003cbr/\u003e\u003cbr/\u003e\u003ca href=\"https://ir.voanews.com/a/yalda-messages-from-justice-seeking-families/8238477.html\" target=\"_blank\" rel=\"noopener\"\u003ehttps://ir.voanews.com/a/yalda-messages-from-justice-seeking-families/8238477.html\u003c/a\u003e",
+      "date": "2026-12-21T19:07:54Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
       "views": 1860,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
-      "sender_name": "Farsi VOA",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://cdn1.telesco.pe/file/Gk4x8PZWNgPzx0vHM7XM78EZJAcXU9OsGd3d60mfCqOiXNlD2uh4nb1dvtXC9DcUocGns0RGjC3Y1jT3fYzFKGngorxhrgLhkU2splZOSE6VNUa4FHZYLrm2h-9jO2b3FLszZY1K7wW_WgOGtZ2Vik3bI-f_aYyfXyqlE3QogQLD-2Et-cS5t7LBeQiDNrQL6w8uqPswh0_b7DWWROXPQttxVm00RfUXi1_hzWrvd9836PjmhVHTSROJYqS0B8AJe72LzsAQ7zbKtZ_m_HZjEfx5RzDiXNMjrcj3IqcuTp7qHqg0z48Tx33ITy6mY1RPH4uGt5_Yu6-0G8l9RYElGg",
-          "width": 1280
-        }
-      ]
+      "sender_name": "Farsi VOA"
     },
     {
-      "id": 241307,
-      "message": "لیلا مهدوی، مادر دادخواه سیاوش محمودی، از کشته‌شدگان اعتراضات ۱۴۰۱، یلدا را بر آرامگاه فرزندش برگزار کرد.\u003cbr/\u003e\u003cbr/\u003eسیاوش محمودی، ۱۶ ساله، ۳۰ شهریور ۱۴۰۱ با گلوله نیروهای حکومتی به سرش در تهران کشته شد.",
-      "date": "2026-12-21T15:16:32Z",
+      "id": 241340,
+      "message": "عددهای نورانی سال ۲۰۲۷ در میدان تایمز نیویورک رونمایی شدند. این سازه‌های هفت‌فوتی با ۶۰۴ چراغ ال‌ای‌دی، به‌زودی بر فراز گوی مشهور میدان نصب می‌شوند؛ نمادی از آغاز سال نو که هر سال میلیون‌ها نفر در سراسر جهان آن را دنبال می‌کنند.",
+      "date": "2026-12-21T19:19:56Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 1690,
+      "views": 1720,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -71,18 +247,18 @@
       "media": [
         {
           "type": "video",
-          "url": "https://cdn4.telesco.pe/file/h_TzFSAnd__ZlKrH2kagCU6vFjW2USZ3yCIYpwPKr3-bqvxytzBsJG3_1kN7d8K9KDUhsnPh0d2C4qwDHF4aK3JZa13L9xMDXKLnKJO3pysKNu9LoKGisE4P-AoJSygfKthntqEl7Rh6uzkUOL5NDOxbI-8QSPU9NJr2x9c821HlVabJkaGmRdaSicQ15AOMMfQkJZjObrhvrIwIX23O8N6SBlzEOUtsaeQewguPgpX4cSYv9EjOyDLxFtBBrSpZU7bivfOgKtZKAhxTZSPYWujnBF9pXnX_uxkBnZbqfEUZ_cb4jgo6n91taZ-MGuWaDzA6uYkI-EvF22LG9ZN6zQ",
-          "width": 1920
+          "url": "https://cdn1.telesco.pe/file/oGCuIwA-X6GXR2fB2GPSm44RJyUd4nWTlD1zzWBPjT1wzL5HkdGOeGu7Qx-Ns_BZFgGIS-AvjFjyGvxIyf7j7aGYfIkTD-eJwQBUo_aPbepqmWN8bOVH6EXIEBE8Rwn0QZA6g3yqS9jWMHAJCCQDOgTWNw1bTvytQd-zij50S5_vW0CkB1NTbDry_6tMXbgZ_jFprSlCq5kPBr-IK8aP5plGKWzqAedVZ0YWemG7RZGLdl8P0msxYJ7bT2R23JM4jxKqkehych-tunChkkp25nbvX9pz1YzApXPg5w-8SHJvK4GPORwSBzPLWy0TlZbnSOnZn8d5ukywDfdpQ_Oymw",
+          "width": 1280
         }
       ]
     },
     {
-      "id": 241308,
-      "message": "بنا بر گزارش نهادهای مدافع حقوق بشر، دو حکم اعدام دیگر در ارتباط با اعتراضات دی‌ ۱۴۰۴، برای علی آقابابایی و حسین تحریری در اصفهان و مشهد صادر شده است.",
-      "date": "2026-12-21T15:27:55Z",
+      "id": 241341,
+      "message": "تایید ۱۰۳ نامزد پرزیدنت ترامپ در سنا؛ از رئیس مرکز ملی مبارزه با تروریسم تا سفرای آمریکا در مصر و کویت",
+      "date": "2026-12-21T19:37:55Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 1490,
+      "views": 1270,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -90,30 +266,87 @@
       "media": [
         {
           "type": "video",
-          "url": "https://cdn1.telesco.pe/file/lkaiO1usp5B4K_viq8Tg5mn_OQYeOSDcayD9msoFlFh8IJ4GaFjsRErTrVhaifCIC6gujF9htXygjiWw52lDYGkDtploQWfs6g6569t24ifpwSnuEzSq5d00470ixdAmsR74higgg9HJzYnMSCSo3lEvhS12yBZP327BhxQihALpl9btDp2KSU10imC5WNXwY0PSVkecZM97v-uVS61xPFawkdbYrv62ALIc8EQ1fF5-te9PQeSVZf-9g81mDIs5PjAkqgovY17Uo0e6Lz_phh-ryyfzG8I-Qa6uwfSttGBIsl1LpSs33iAbaBSm7jJ7vFEBT0nk-O47xKX2qhWvYA",
+          "url": "https://cdn1.telesco.pe/file/O4DH3VMCTaXjuleEbWOt5wF0YYWIHHPWLFjkGnA90vAw_g7XTKE8e29Gz8wscr5jIPe5-koKXV-9UmbX-I7cD14WhDRm_QWROWDYaxVjCQpxQh4QASQ8g36MDYTEL1xbqPEeNW4K7B42sb2vmU0zNDn4tEZxD2v1cfJFilO48DXy3kk3iqIBf5LHrxd1DNPADF_opmCuz1wyNR-i_KN5CrARj9mdN30x7HTwFoboKGLD_v9NnpB7-1k5eGHRWK2dW7bI9aU1EJ7vrfVsNTOsLgf9Ba0QPll0rvXbM25LelT2Dpnjvr3UjU4vq3fZsgJRkM45MXwEx5MBUs3ImrWvfg",
           "width": 1280
         }
       ]
     },
     {
-      "id": 241309,
-      "message": "\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F94BA.png\u0026#39;)\"\u003e\u003cb\u003e🔺\u003c/b\u003e\u003c/i\u003eپرزیدنت ترامپ: رژیم ایران دارد به‌شدت شکست می‌خورد و مستاصلانه در پی تسلیم یا توافق است\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E297BE.png\u0026#39;)\"\u003e\u003cb\u003e◾️\u003c/b\u003e\u003c/i\u003eدونالد ترامپ، رئیس جمهوری آمریکا، با تاکید بر شکست سخت جمهوری اسلامی، گفت که رژیم ایران مستاصلانه در تلاش برای تسلیم شدن یا دستیابی به توافق است.\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E2AC87.png\u0026#39;)\"\u003e\u003cb\u003e⬇️\u003c/b\u003e\u003c/i\u003e بیشتر بخوانید:\u003cbr/\u003e\u003cbr/\u003e\u003ca href=\"https://ir.voanews.com/a/president-trump-the-iranian-regime-nuclear-weapons-desperately-seeking-surrender/8238402.html\" target=\"_blank\" rel=\"noopener\"\u003ehttps://ir.voanews.com/a/president-trump-the-iranian-regime-nuclear-weapons-desperately-seeking-surrender/8238402.html\u003c/a\u003e",
-      "date": "2026-12-21T15:33:32Z",
+      "id": 241342,
+      "message": "گزارش برنامه تفسیر خبر: ایران در فاصله شب یلدای پارسال تا امسال",
+      "date": "2026-12-21T19:38:30Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 1600,
+      "views": 1340,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Farsi VOA",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://cdn1.telesco.pe/file/NsUL4wWg19_IRAm7LUesHGfoKxfFNwX0dEwVOV6lPJbGY1dT5KupQpGbLX8FvqQEXPIeyTwvjPWrJ2-4uN09dsmlAq6DySAuxgdlYDbOjVWhLfjRhjRYYR3KWje5_6xrUrH98N2N_rv4Lx0WDQ6zVEelDR5EuAe2PMcFG7cpns2sYa0CQSzioZ1B05za4xi9Dbx_40iqoM29xWrzVRXkLxqq6ThOIZhX1J6rf-bKAmOVZmRtl_G4n3UIR6YgbKcqob9KFS2fIo62f4XLOjQQhGa7Vb1kQR_IyoC-phSXo1xBETQIhNolho1vFXj5mNIgY64OylzhT6sQ-pjz01zuAw",
+          "width": 1280
+        }
+      ]
+    },
+    {
+      "id": 241343,
+      "message": "جزئیات طرح دولت عراق برای تأمین امنیت مرزها و ملاحظات اقلیم کردستان درباره اجرای این طرح",
+      "date": "2026-12-21T19:39:08Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 1350,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Farsi VOA",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://cdn1.telesco.pe/file/QPId3o5g_4rqaVzinf5zeP2k0CxJXFZBU6kZVcP88zz0Ep-F3rbLgzjePutKmix5rxLL20bdm7EjNOqJwqG2w5kd3XM9aV1CWPTMTkhPsebBiMfdPMlQOXAN_8rAe7iVkQuHbSIj364_-FNnoGv_y7NN49afzY3UQWKCEv7RgoAdseFzu5z1UUGOx5twuPddkHVSev1ok27iGfOgi1pmQH7Xsz8XoB6DglDDSsmzivom0Wzc6XAxvp6WYBhWuSk41n2JUTepEasrOhFQO_CWWU7RsYMwQ8XpWaQ8qsp3_SwscLdfC65ycz2rYsds1ByaqpTP018rpAQ5MjYx8BB7og",
+          "width": 1280
+        }
+      ]
+    },
+    {
+      "id": 241344,
+      "message": "منابع خبری گزارش‌های تازه‌ای از برخورد حکومت با دانشجویان منتشر کرده‌اند که از انتقال بعضی دانشجوهای زندانی به بیمارستان‌های اعصاب و روان حکایت دارد.",
+      "date": "2026-12-21T19:52:50Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 934,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Farsi VOA",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://cdn1.telesco.pe/file/Qu8fKpWQtFQCMG7uo0HLTPh3a8tx4RhsPypEQXNHrfu1smDSvPCPw-PxXS0yd_NBvzuR24qHwGktDpP0mqDHw-gcM2jX8hjcs1uqoz18JOrAStQnaVwOWaQaZbonNBXTu_PcAWY9QwZZvGHsLuqXak6MkqfgxALEDNhGj3mjwoDFMLCoIXMHdDZu527a-tUkK1JVe4MmK4WGZ9vL0Eph3t62iBmyJDASuZCHZL6flOgouA-Gh5uU7xbnAwDaa2VrlYgGZ3PvoXL6SPO8ZezMe8jIOJpODbFaCrmvqFakIBRPDKLsncwD3sg2ufyKhL4akNeF_ckDJ_Kdj_F0KnWzAg",
+          "width": 1280
+        }
+      ]
+    },
+    {
+      "id": 241345,
+      "message": "\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F94BA.png\u0026#39;)\"\u003e\u003cb\u003e🔺\u003c/b\u003e\u003c/i\u003eگسترش بازداشت‌ها در پرونده یاشار سلطانی؛ مرجان میرغفاری هم بازداشت شد\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E297BE.png\u0026#39;)\"\u003e\u003cb\u003e◾️\u003c/b\u003e\u003c/i\u003eوب‌سایت «دیدبان ایران» روز دوشنبه ۳۰ آذر از بازداشت مرجان میرغفاری، روزنامه‌نگار و پژوهشگر اجتماعی، در ارتباط با پرونده یاشار سلطانی، روزنامه‌نگار تحقیقی و افشاگر فساد اقتصادی در جمهوری اسلامی، خبر داد.\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E2AC87.png\u0026#39;)\"\u003e\u003cb\u003e⬇️\u003c/b\u003e\u003c/i\u003e بیشتر بخوانید:\u003cbr/\u003e\u003cbr/\u003e\u003ca href=\"https://ir.voanews.com/a/iranian-journalist-marjan-mirghafari-arrested/8238537.html\" target=\"_blank\" rel=\"noopener\"\u003ehttps://ir.voanews.com/a/iranian-journalist-marjan-mirghafari-arrested/8238537.html\u003c/a\u003e",
+      "date": "2026-12-21T20:00:26Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 577,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
       "sender_name": "Farsi VOA"
     },
     {
-      "id": 241310,
-      "message": "روزنامه تایمز از احتمال دسترسی جمهوری اسلامی به سامانه‌های حساس سازمان مدیریت شبکه انرژی بریتانیا و ادعای پنهان‌کاری مسئولان این سازمان خبر داده است. شماری از سیاستمداران بریتانیایی خواستار انجام تحقیقات شده‌اند. نقش جمهوری اسلامی در این رخداد امنیتی هنوز تأیید نشده است.",
-      "date": "2026-12-21T15:39:18Z",
+      "id": 241346,
+      "message": "این گزارش با تأکید بر حق آمریکا برای حفاظت از امنیت ملی و اجرای قوانین مهاجرتی، بررسی می‌کند که چرا رسیدگی دقیق و به‌موقع به درخواست هنرمندان می‌تواند هم‌زمان در خدمت منافع ملی و قدرت فرهنگی آمریکا باشد",
+      "date": "2026-12-21T20:02:55Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 1500,
+      "views": 421,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -121,215 +354,10 @@
       "media": [
         {
           "type": "video",
-          "url": "https://cdn1.telesco.pe/file/nzb9hQ0hXDJ6j-FjpWcSxUMmqkxqO7Payppw3IaOo2rhD1IL_vhfDd5RvRQCH47ioJAirk24CH6NFj01WfP6ygZt3WdujZgD8gchDdjuq1ZxjhGQ1n7FgtiMYo9qOfnc8_jFCSeaMFgoi-E-qq0tAc8n53VIsGDhxemN3xXeJNS7kST6FXNnZc-F8rkxDP4y0VGuOWjWUPD2iCQo9WXgkQvY9m1WhuIKI1A6slEe0UXNGv3RgA8bN8i-biJ3Pb5ESkGGT5MH39krdkWrVNht_ek292iB7NN8Rzzc3yESVqBR7BDPAh344akUxwwioITQQLf1o2B_XQvF5z_8FF7f5g",
+          "url": "https://cdn1.telesco.pe/file/VkV7ZZ_GOarr6qSpSYxdTzxnduwlBocxLO8Tx-vZFoyLSw07rxezwH146B5Yt99sRKcv7sV8ELIRSi86CTzkqQVA9UDDlpuVbUG6ePAKq5yhWj4FAjIqgV6gO9NR7Cq1P8paXV2bd9px0Acq7G35dVLTAJ-DCA15IoYoQ3upQtnzNS8HvL1WvfL_cgb3AuCjvB0sLwPx2d2s7wkHQ-xHdhPUc6D43eyXkXbSDdLwadpTrKtH9Ocw9WB2JiWEUfaIwu8S17WSJ8XouxCgWthPoDwTknFHVdJ0hbsGKft7o5Gt_68McIj1ERZPqpHe0TnTpKXJOxv96IEMgmZ1SNUSjg",
           "width": 1280
         }
       ]
-    },
-    {
-      "id": 241311,
-      "message": "\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F94BA.png\u0026#39;)\"\u003e\u003cb\u003e🔺\u003c/b\u003e\u003c/i\u003eدیدار وزیر خارجه اسرائیل با مقامات ارشد شورای صلح غزه در اورشلیم؛ تاکید بر خلع سلاح حماس\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E297BE.png\u0026#39;)\"\u003e\u003cb\u003e◾️\u003c/b\u003e\u003c/i\u003eیائیر لاپید، وزیر امور خارجه اسرائیل، در دیدار با مقامات ارشد «هیات صلح» در اورشلیم اعلام کرد دولت جدید به طرح ۲۰ ماده‌ای پرزیدنت ترامپ در خصوص غزه و همچنین ضرورت خلع سلاح فوری حماس پایبند است.\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E2AC87.png\u0026#39;)\"\u003e\u003cb\u003e⬇️\u003c/b\u003e\u003c/i\u003e بیشتر بخوانید:\u003cbr/\u003e\u003cbr/\u003e\u003ca href=\"https://ir.voanews.com/a/lapid-meets-board-of-peace-gaza/8238397.html\" target=\"_blank\" rel=\"noopener\"\u003ehttps://ir.voanews.com/a/lapid-meets-board-of-peace-gaza/8238397.html\u003c/a\u003e",
-      "date": "2026-12-21T15:48:25Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 1550,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Farsi VOA"
-    },
-    {
-      "id": 241312,
-      "message": "معصومه طاهرخانی، تحلیلگر اقتصادی، می‌گوید تعطیلی‌های سراسری به بهانه بحران انرژی، بیش از آن که تصمیمی اقتصادی باشد، ملاحظات امنیتی دارد.",
-      "date": "2026-12-21T15:51:54Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 1550,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Farsi VOA",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://cdn1.telesco.pe/file/qQ9DAO30t0YS-LAqoMqTp1DviM53e4ajp1iMkSHZH_v_Axc_vPlqC_YXFYQA9o8cKugW2egtoBe33Jpob5XEDGXxCE2R-_Gl-gOGHoj1-6ru6zW_3FQIhkJFxLfW_bjkE3VAlFCQgsOJcsgswcPywGScS9EuohYkUMWjPXu-ktJY0b3Ge-AlZTFummqgAkRPQ-PrQgI-gY2phu-BE3eoW6NceUhP2Jm65Ws0p3SVEuoYiGdJghccSQ_ObZqXyWUHZQ7UdnaZKdZjKwfv5ek4QTOfusYGTseO2n45Bz3vLUEjL8kiXvQoG8Rh_qnQWisplyq8qeUUrc7Ex66eqXhqDw",
-          "width": 1280
-        }
-      ]
-    },
-    {
-      "id": 241313,
-      "message": "مادر الینا حجتی، از کشته‌شدگان دی ماه ۱۴۰۴، با انتشار ویدیویی به مناسبت شب یلدا گفت: «امسال شب یلدا برای ما خیلی دلگیر است.»\u003cbr/\u003e\u003cbr/\u003eالینا حجتی، دانشجوی ۲۱ ساله، ۱۹ دی‌ با گلوله ماموران حکومتی در تهران کشته شد.\u003cbr/\u003e\u003cbr/\u003eنسخه اصلی این ویدیو با موسیقی متن منتشر شده است.",
-      "date": "2026-12-21T16:10:46Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 1420,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Farsi VOA",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://cdn4.telesco.pe/file/FPy0I-S8DYY7AU_aoXNtDfyXEHco8O1Iv8-_y07sv34xxiE208VIYTGD0zAlcTbTyyjXmVBTELJbXhH-aoU3UZmBcM75eQG-1FAsQvODIdMVvHwr8fEuFqJ4suOx4VdzZ1gyXrYRqm9IfE8kQCC045DftcgHJxDYDnn02YbS9THM5oudV9vIOCOhlOp3ItTPc-9Tv1LI1xy72PuMjm6S7dGeMCB3u1Lm0kbMEfxMRmPK1Cugw1V5wJ8aX5pJLqtDB4yvQx4twgaRLVyTJepqMmAoCycVuwEQsLEKv_whKWoWSIxiM5qpH6ZJkDkQBgE-bcQYBzEF9cGqfhvDX-NxUQ",
-          "width": 1920
-        }
-      ]
-    },
-    {
-      "id": 241314,
-      "message": "\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F94BA.png\u0026#39;)\"\u003e\u003cb\u003e🔺\u003c/b\u003e\u003c/i\u003e«مخابرات رو بردند، به دست گرگ سپردند»؛ تداوم اعتراض بازنشستگان به سهامداران حکومتی\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E297BE.png\u0026#39;)\"\u003e\u003cb\u003e◾️\u003c/b\u003e\u003c/i\u003eبازنشستگان شرکت مخابرات ایران روز دوشنبه ۳۰ آذر در ادامه تجمع‌های اعتراضی هفتگی خود در چندین شهر نسبت به پرداخت نشدن مطالبات معوق، اجرا نشدن تعهدات قانونی، و عملکرد سهامداران عمده این شرکت، از جمله ستاد اجرایی فرمان امام و بنیاد تعاون سپاه پاسداران، اعتراض کردند.\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E2AC87.png\u0026#39;)\"\u003e\u003cb\u003e⬇️\u003c/b\u003e\u003c/i\u003e بیشتر بخوانید:\u003cbr/\u003e\u003cbr/\u003e\u003ca href=\"https://ir.voanews.com/a/telecom-retirees-protest-regime-shareholders/8238411.html\" target=\"_blank\" rel=\"noopener\"\u003ehttps://ir.voanews.com/a/telecom-retirees-protest-regime-shareholders/8238411.html\u003c/a\u003e",
-      "date": "2026-12-21T16:19:01Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 1480,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Farsi VOA"
-    },
-    {
-      "id": 241315,
-      "message": "وزیر امور خارجه فرانسه در اسرائیل؛ مقابله با جمهوری اسلامی محور گفتگوهای پاریس و اورشليم",
-      "date": "2026-12-21T16:41:15Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 1090,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Farsi VOA",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://cdn1.telesco.pe/file/aQB7Qa6B-s2oZ20AyT34xMkRilGlu7enxSSAVjSalZcHZpDuL4C16-1ewc-j13QZPsuLCE5xPzZeL_yyHvkkxm8LgsrLk-DJy9UEoc8lipnT21enNHiCWXXGezgJFjcNO_tD1GIt1KyyFCb3uZ5V2xS55iH8GT_cPIM-A3S8IBQLTHYFRLTGKAA_fOsa4hgmnt80tSn69sdNmOcdqrhsUtZywdxuk0NY3GpKUpq0Gx3EdSzcbuB9Chz_z9E5616jiX7rzwGYJLsZeO4JOdMFyZDpC6yzbfBdgz8E6MvqQJ9zHdoOkPxrYv0auW6fdlmSh1iD5P3ANWXVIjJCurVceA",
-          "width": 1280
-        }
-      ]
-    },
-    {
-      "id": 241316,
-      "message": "بحث و گفت‌وگوی مهمانان برنامه «میدان» در ارتباط با اثری که تغییر دولت در اسرائیل بر مسیر حرکت اپوزیسیون برانداز جمهوری اسلامی خواهد گذاشت.",
-      "date": "2026-12-21T16:47:15Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 992,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Farsi VOA",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://cdn1.telesco.pe/file/XyzZLv_3jOJ0BCTJQKbAH0AozfH1tiwEGEHPaY4ogQzutbN_9nstAvRW9W-U3CZDG4b77XXfqSYo98D_-IaoiL8RpvB3BsjF9fN9mu8L7D68mrskW27Mr1DhKFwwsO2laWdLd5FdbTXxCbYOhlxTgd-RJknL0a8-JIVMn0AIC5kETP_obMwwCJ10xRGFB87K0vG-qk__WyU6Vx9CWf_4dL-8lQu_7okwoPiGpH4exrqtBBWFkUS_dNHtwG5EDrXM6KoPpEd97YjAibD7O1uxvnL3sqtcK0n67xh_HCtYxXRuqWq55K5U8P78F_cKZIiqRui7BFUeL90R_VHKDy8x5A",
-          "width": 1280
-        }
-      ]
-    },
-    {
-      "id": 241317,
-      "message": "\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F94BA.png\u0026#39;)\"\u003e\u003cb\u003e🔺\u003c/b\u003e\u003c/i\u003eاسکات بسنت: جهان صدای اعتصاب کامیون‌داران ایرانی را بشنود\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E297BE.png\u0026#39;)\"\u003e\u003cb\u003e◾️\u003c/b\u003e\u003c/i\u003eاسکات بسنت، وزیر خزانه‌داری ایالات متحده آمریکا، با اشاره به اعتصاب کامیون‌داران ایرانی که تاکنون ۳۰ روز ادامه داشته است، خواستار شنیده شدن صدای آنها توسط جهانیان شد.\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E2AC87.png\u0026#39;)\"\u003e\u003cb\u003e⬇️\u003c/b\u003e\u003c/i\u003e بیشتر بخوانید:\u003cbr/\u003e\u003cbr/\u003e\u003ca href=\"https://ir.voanews.com/a/scott-bessent-truckers-strike-the-repressive-iranian-regime/8238433.html\" target=\"_blank\" rel=\"noopener\"\u003ehttps://ir.voanews.com/a/scott-bessent-truckers-strike-the-repressive-iranian-regime/8238433.html\u003c/a\u003e",
-      "date": "2026-12-21T16:52:50Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 993,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Farsi VOA"
-    },
-    {
-      "id": 241318,
-      "message": "آخرین گزارش‌ها از وضعیت امنیتی بیروت و واکنش دولت لبنان به تهدیدهای حزب‌الله",
-      "date": "2026-12-21T16:57:24Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 863,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Farsi VOA",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://cdn1.telesco.pe/file/oQbi9F4nNsA0LM5rPvgNdSAIf8TssVIncDyDMfHC47R_DeRKoa7J3vP1ZcquXTKWHmgdggQ-0bBnjxPH0WseeLq2Crd-m1jyCFxEWJuuhLBPw_ulz6cmevvF7bEfVi0jL0y5zBVmPlqVq5bkGkaXvD65vfKExQ-4MWri9qr7c1CjdgTNUZliLXQb23vq8Xy9q14XtZwgj0ZDJtcagkF7nOVycxqUmVnUkWv_vSlkpOP5g-cDyGLej34qv_seYRbJS6NzmUeDBtsjd3-UOqvi1QbHkqKBjll1oruY7P1WTB3DYwiAcFnd8kv-XBIV_YFVmNq0iDd-E_qt2uXhT7jkBA",
-          "width": 1280
-        }
-      ]
-    },
-    {
-      "id": 241319,
-      "message": "سنای آمریکا مجوز شنود برون مرزی را تمدید کرد؛ لایحه دفاعی برسر بودجه جنگ با حکومت ایران متوقف شد",
-      "date": "2026-12-21T16:59:18Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 829,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Farsi VOA",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://cdn1.telesco.pe/file/tTHhOieaOT2BBF3jDdGhOobtGmlNpfo--6EfSKcVWuA47p06nnxK6XkXxe-bRpur25VOoOloxapDd2Q8_0qjlnaPKoyGVyUqAqU7d8GrHP4qwHAHnC-YlLVQen4DBmpUHecOgW9PK0Nljh-n79_cZaebQJ7_Bt3pnJwSgUTBeuaaqrFXyaVuHOv5c-vLWZE3yVkFTbrZkR3TN4qBaj2UcIiUk1AUTSHHLC_1E-01J0zN0-HfjvlfolRlBKrPZQ_hRaYvcJzyt7S3r5Taeer4i740ia-fmjiib_2XcIgosJX6YEmdiun4zc3XHmdaJMpek1S5hmRTj5sOGLP9WHAvZg",
-          "width": 1280
-        }
-      ]
-    },
-    {
-      "id": 241320,
-      "message": "\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F94BA.png\u0026#39;)\"\u003e\u003cb\u003e🔺\u003c/b\u003e\u003c/i\u003eگزارش‌ها از کشته شدن دو ایرانی در عراق؛ احتمال حمله پهپادی به خودروی حامل آنها\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E297BE.png\u0026#39;)\"\u003e\u003cb\u003e◾️\u003c/b\u003e\u003c/i\u003eدر پی آتش‌سوزی مشکوک یک خودرو در جاده بغداد به بصره در جنوب عراق، مقام‌های عراقی از کشته شدن دو نفر و زخمی شدن یک نفر دیگر خبر دادند. هم‌زمان شماری از رسانه‌های عربی از احتمال حمله پهپادی و کشته شدن دو ایرانی در این حادثه گزارش دادند.\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E2AC87.png\u0026#39;)\"\u003e\u003cb\u003e⬇️\u003c/b\u003e\u003c/i\u003e بیشتر بخوانید:\u003cbr/\u003e\u003cbr/\u003e\u003ca href=\"https://ir.voanews.com/a/two-iranians-reportedly-killed-in-iraq/8238445.html\" target=\"_blank\" rel=\"noopener\"\u003ehttps://ir.voanews.com/a/two-iranians-reportedly-killed-in-iraq/8238445.html\u003c/a\u003e",
-      "date": "2026-12-21T17:05:37Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 662,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Farsi VOA"
-    },
-    {
-      "id": 241321,
-      "message": "خانواده علیرضا صیدی، از کشته‌شدگان دی ماه ۱۴۰۴، در ویدیویی به مناسبت فرارسیدن شب یلدا گفتند: «یلدای امسال را به پیشواز بلندترین و تلخ‌ترین شبِ تاریخ گرامی می‌داریم و چشم از نوری برنخواهیم داشت که فرزندانمان در پی آن پرپر شدند.»\u003cbr/\u003e\u003cbr/\u003eعلیرضا صیدی، ۱۶ ساله و اهل آبدانان، ۱۸ دی با گلوله ماموران حکومتی در تهران کشته شد.\u003cbr/\u003e\u003cbr/\u003eنسخه اصلی این ویدیو با موسیقی متن منتشر شده است.",
-      "date": "2026-12-21T17:10:05Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 420,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Farsi VOA",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://cdn4.telesco.pe/file/vFOUs8jBEeENK0Yzaj57k2luslOe6sPxWIjEjlBNnNY7aCZ8oomvXYCBfddL67c7pDhvCYgAWRJeUNRmb07eVzYgFAdgfcdjIQQKJ4cBtxHLzCrlEe9MgCEf5319xGOeA4MwrkBbx18Mn-QSKGlvrH_lsO0vQ6PRFyw8bGBpBTzzB1EB2nWe8tTi2qU9gQ9MejMi0Gi12qWDMp_pGY8zgQo_-qIM4Jqnj_2r3Pq0kdzT1sCuxN3tLWHylZa6BFoRM5OiJYV4g2Q99t10e4Q3DuveruOYs8gpLww6UpNXV3WkqLtABJC0_LlGSQL4goZSdDebbHtELPYE1rSu5Qpjew",
-          "width": 1920
-        }
-      ]
-    },
-    {
-      "id": 241322,
-      "message": "\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F94B4.png\u0026#39;)\"\u003e\u003cb\u003e🔴\u003c/b\u003e\u003c/i\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F93A2.png\u0026#39;)\"\u003e\u003cb\u003e📢\u003c/b\u003e\u003c/i\u003e‌ پادکست تفسیر خبر- دوشنبه ۳۰ آذر\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9B9C.png\u0026#39;)\"\u003e\u003cb\u003e🛜\u003c/b\u003e\u003c/i\u003eدر صورتی که با مشکل اینترنت مواجه هستید میتوانید اخبار صدای آمریکا را از نسخه‌های پادکست خبری ما به صورت صوتی دنبال کنید و یا اخبار را از نسخه سبک وب‌سایت ما پیگیر باشید:\u003cbr/\u003e\u003ca href=\"https://ir.voanews.com/lite\" target=\"_blank\" rel=\"noopener\"\u003ehttps://ir.voanews.com/lite\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F93A1.png\u0026#39;)\"\u003e\u003cb\u003e📡\u003c/b\u003e\u003c/i\u003eبروزترین فرکانسهای ماهواره‌ای را نیز میتوانید از صفحه زیر پیگیری کنید:\u003cbr/\u003e\u003ca href=\"https://ir.voanews.com/satellite\" target=\"_blank\" rel=\"noopener\"\u003ehttps://ir.voanews.com/satellite\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9494.png\u0026#39;)\"\u003e\u003cb\u003e🔔\u003c/b\u003e\u003c/i\u003eدیگر شبکه‌های اجتماعی ما را هم دنبال کنید:\u003cbr/\u003e\u003ca href=\"https://linktr.ee/voafarsi\" target=\"_blank\" rel=\"noopener\"\u003ehttps://linktr.ee/voafarsi\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003eبا دوستانتان به اشتراک بگذارید\u003cbr/\u003e\u003ca href=\"https://t.me/farsivoa\" target=\"_blank\"\u003e@farsivoa\u003c/a\u003e",
-      "date": "2026-12-21T17:13:23Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 195,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Farsi VOA"
-    },
-    {
-      "id": 241323,
-      "message": "\u003ca class=\"tgme_widget_message_author_name\" href=\"https://t.me/farsivoa\"\u003e\u003cspan dir=\"auto\"\u003eFarsi VOA\u003c/span\u003e\u003c/a\u003e pinned an audio file",
-      "date": "2026-12-21T17:13:26Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 0,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Farsi VOA"
     }
   ],
   "last_updated": 0
