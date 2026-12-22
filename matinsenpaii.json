@@ -8,84 +8,12 @@
   },
   "posts": [
     {
-      "id": 6114,
-      "message": "\u003cb\u003eمدل‌های Claude و GPT یه سند دادگاهی گمشده از شکسپیر رو توی اسناد سال ۱۵۹۳ پیدا کردن\u003c/b\u003e\u003cbr/\u003e\u003cbr/\u003eیه پژوهشگر با Claude Fable 5.2 و GPT-Astra توی دیتابیس Glyph Machina یه سند دادگاهی ناشناخته از سال ۱۵۹۳ پیدا کرده که اسم شکسپیر توشه؛ قدیمی‌ترین ارتباط شناخته‌شده‌ی شکسپیر و بازیگر ریچارد بربج رو یک سال و نیم عقب‌تر می‌بره. هر دو سر ۴۰ پوند بدهی ازشون شکایت شده بوده.\u003cbr/\u003e\u003cbr/\u003eطرز کارش این شکلیه که AI با ابزارهایی مثل کلاد کد برای خودش کد نوشته، صدها شکل مختلف اسم رو چک کرده و توی یک ساعت ۵۴٬۱۳۲ خط دست‌نویس به‌هم‌ریخته رو رسونده به ۳۹ مورد مشکوک، بعد متن لاتین رو هم ترجمه کرده.\u003cbr/\u003e\u003cbr/\u003eپژوهشگرهای برکلی و کتابخونه‌ی Folger و آرشیو ملی بریتانیا هم پیداشدنش رو تایید کردن.\u003cbr/\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5828136609102438835\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9982.png\u0026#39;)\"\u003e\u003cb\u003e🙂\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"https://the-decoder.com/ai-models-uncover-earliest-known-shakespeare-court-document-from-1593-in-digitized-legal-records/\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eمنبع\u003c/a\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5830185042214659019\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9982.png\u0026#39;)\"\u003e\u003cb\u003e🙂\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"http://t.me/MatinSenPaii\" target=\"_blank\" rel=\"noopener\"\u003et.me/MatinSenPaii\u003c/a\u003e",
-      "date": "2026-12-20T02:40:09Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 26200,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Matin SenPai",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/Z5FO7GzZIcJ8YI4TSZuQZJjSq5UcXB8rttzTi8sc61nHjOCrdwaSsp2Jqd3lLA13NL-MtPNnfXb0LhG3hHcfEZJYYO-1X-B6-_vlOqlbPh-OTVFWsCLFcz9AgAtB5UT7DflRjJpe7F2UIlSmRuwMnJbJA1Gakw_elQN5YvZ9fq9vGh9Bbid7PXgfeOZISAnWHA6doQbowBF-SrovdW78zInokQTGZFXAffAUuVdxpYGYsEwW7h4MnFDcx5J7csQ_YWh1_EBJIvm51ZiumBbUgRJyadVAotFOGGewLHaSgANIRd8mAZh_vGjUP8dk0WIDg-5M_yqQKEvQNxIKO5Ei6Q.jpg"
-        }
-      ]
-    },
-    {
-      "id": 6115,
-      "message": "\u003cb\u003eکمپانی OpenAI مدل GPT-Live-1.2 رو داده بیرون که هم‌زمان می‌شنوه، حرف می‌زنه و می‌بینه\u003c/b\u003e\u003cbr/\u003e\u003cbr/\u003eاوپن ای آی هم پشت آقامون گوگل اومد و GPT-Live-1.2 رو داد بیرون که ویدئوی full-duplex داره؛ یعنی وقتی دوربین گوشی یا صفحه‌تون رو نشونش می‌دید، هم‌زمان گوش می‌ده، می‌بینه و جواب می‌ده، نه اینکه نوبتی وایسه. مثلا وسط سرهم کردن یه وسیله قدم‌به‌قدم راهنمایی‌تون می‌کنه یا تابلوی خیابون رو همون لحظه ترجمه می‌کنه.\u003cbr/\u003e\u003cbr/\u003eالان مدل صوتی پیش‌فرض کاربرهای Plus و Pro و Business و Enterprise توی ChatGPT شده و روی iOS و Android ویدیوی زنده و اشتراک صفحه داره؛ توی API هم اومده. برای Free و Go نسخه‌ی Quip پیش‌فرضه. ۱۵ صدای تازه هم اضافه شده و مجموع صداها رسیده به ۴۱ صدا توی ۱۱ زبان.\u003cbr/\u003e\u003cbr/\u003eعددهای خود OpenAI می‌گه توی ۴ تا از ۵ بنچمارک ویدیویی و ۴ تا از ۵ بنچمارک صوتی از بقیه‌ی مدل‌هایی که تست کردن بالاتر بوده یا مساوی شده. خودشون هم می‌گن ممکنه حرکت سریع یا متن ریز رو از دست بده.\u003cbr/\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5828136609102438835\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9982.png\u0026#39;)\"\u003e\u003cb\u003e🙂\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"https://openai.com/index/introducing-gpt-live-1-2\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eمنبع\u003c/a\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5830185042214659019\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9982.png\u0026#39;)\"\u003e\u003cb\u003e🙂\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"http://t.me/MatinSenPaii\" target=\"_blank\" rel=\"noopener\"\u003et.me/MatinSenPaii\u003c/a\u003e",
-      "date": "2026-12-20T07:51:23Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 25300,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Matin SenPai",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/ltKHuI2vGGFOcxPxuLu3YXtYxFNc8yr8aGjuT2Pd4jSq_hGYLFRhZ0tC1NZvc41Th4YqNgszBCeAIsRj5ROIxx1aXPUpXztg8wlROeR71Bxs6sQu5UWa2r-WP_Aw8Y9HFyHMtg9VNs75fPi-al6Y1pR9WoiTbkNiZO8QOFfD504lPlkqRQI8RjyE-2XZV8K8Tc0IWgMHYVP_pU29CzoGgTvHRA_OvqFOw9g7Yold00AoHCRFUMtTgY6XHmY5oMTcve8UZVBY4Cshm5J8WIvfr4brldfDWIfC9myy_2qOwBFmh65f1qkg1OFIHSmvUGhB2_LAkKV0USsEX14PZ21ylA.jpg"
-        }
-      ]
-    },
-    {
-      "id": 6116,
-      "message": "\u003cb\u003eکمپانی Anthropic زبان Rattle رو اوپن سورس کرده که درستی برنامه رو تا بایت‌های روی پردازنده ثابت می‌کنه\u003c/b\u003e\u003cbr/\u003e\u003cbr/\u003eزبان Rattle یه زبان شبیه Rust هست که برای دورانی ساخته شده که LLMها بیشتر کد رو می‌نویسن؛ تابع‌ها قرارداد requires و ensures دارن، یعنی پیش‌شرط و نتیجه‌ی کارشون رو ریاضی ثابت می‌کنید و اثبات تا بایت‌های اجرایی روی خود پردازنده ادامه پیدا می‌کنه.\u003cbr/\u003e\u003cbr/\u003eهدف‌های خودشون اینه که بیلد دیباگش ۱۰ برابر سریع‌تر از Rust باشه و بیلد incremental زیر ۱۰۰ میلی‌ثانیه از ویرایش تا باینری برسه. یه zlib اثبات‌شده هم دمو دادن که به ادعای خودشون حدود ۱٫۵ برابر سریع‌تر از libdeflate باز می‌کنه و دو تا skill هم گذاشتن که بدید دست ایجنت‌تون.\u003cbr/\u003e\u003cbr/\u003eفعلا research preview هست، security audit نشده و خودشون می‌گن برای production استفاده‌ش نکنید.\u003cbr/\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5828136609102438835\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9982.png\u0026#39;)\"\u003e\u003cb\u003e🙂\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"https://github.com/anthropics/rattle\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eمنبع\u003c/a\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5830185042214659019\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9982.png\u0026#39;)\"\u003e\u003cb\u003e🙂\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"http://t.me/MatinSenPaii\" target=\"_blank\" rel=\"noopener\"\u003et.me/MatinSenPaii\u003c/a\u003e",
-      "date": "2026-12-20T10:44:02Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 24400,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Matin SenPai",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/vaWVD2BZIE1msMWVVq5PLd-YJdPGwZ4tFCqVNl5Zgkt11glmWi4M33wcHcyQXIphTyqEOWtBPgI3TTNO2EsbR_RSCQn2AjfL3YC3OzD-kirn5cDBfH5_KOOO8oRV5LkjDFUH2sZ4QYnuWKNZtSXuWDmmbQxCh5bDUkrPfiOEN3n4Uy-ZBxsuffyHMeVMULqVnV3nWGfX2sybfOZSi87Nbiqj3lKzM8CEeeAoCkzwgo3c2SZtitrPT6XDMTHkgicMoEvc9Jb7LU_RZVdmxMRCETHDY_23d_SdzR2JEQsI7huZCim_lDYFL2p8Ba247ko9KaKOO4aFwP9WaDFCqj5AgA.jpg"
-        }
-      ]
-    },
-    {
-      "id": 6117,
-      "message": "\u003cb\u003eیه نفر توی پارسر اثبات‌شده‌ی Rattle کمپانی Anthropic سه تا باگ پیدا کرده\u003c/b\u003e\u003cbr/\u003e\u003cbr/\u003eزبان Rattle رو که یه ساعت پیش معرفیش کردم رو خاطرتون هست دیگه\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9882.png\u0026#39;)\"\u003e\u003cb\u003e😂\u003c/b\u003e\u003c/i\u003e پارسرش به‌صورت رسمی اثبات شده که دقیقا طبق گرامرش کار می‌کنه. حالا یه نفر سه تا برنامه پیدا کرده که به‌احتمال زیاد باید قبول بشن ولی پارسر ردشون می‌کنه.\u003cbr/\u003e\u003cbr/\u003eمثلا اگه قبل از یه char literal مثل \u0026#39;a\u0026#39; توی match یه hint بذارید فایل رد میشه، ولی همون hint قبل از عدد ۱ مشکلی نداره. یه trait به اسم spec وقتی آخرین bound باشه هم رد میشه و بند target مثل for \u0026#34;x86-64-v3\u0026#34; بعد از impl Copy هم همین‌طور.\u003cbr/\u003e\u003cbr/\u003eنکته‌ش اینه که اثبات‌ها سر جاشونن؛ پارسر دقیقا همون کاری رو می‌کنه که specification می‌گه، فقط خود specification یه جاهایی اون چیزی رو نمی‌گه که نویسنده‌هاش احتمالا منظورشون بوده.\u003cbr/\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5828136609102438835\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9982.png\u0026#39;)\"\u003e\u003cb\u003e🙂\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"https://modulovalue.com/blog/bugs-in-a-verified-parser/\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eمنبع\u003c/a\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5830185042214659019\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9982.png\u0026#39;)\"\u003e\u003cb\u003e🙂\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"http://t.me/MatinSenPaii\" target=\"_blank\" rel=\"noopener\"\u003et.me/MatinSenPaii\u003c/a\u003e",
-      "date": "2026-12-20T11:34:02Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 26000,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Matin SenPai",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/ZLgY2WeAhnKqMk0NxRcoNdBae7nsc06c9ppA1E7BipfXzGZG9ETgEnPvjFHznkafotFCYRy22UiKKojoB4ANc5ZAnHV_jTYoix-BR8U8jz39kDTlHD1uLBMeSFaiwN3yXKYlCqaVQBsUGGxrKRZcgYBJNe98jiSxP3QS66oUOA-bL9t9yBnvC41XSNztuEWxfIcb2vUrCQwG9WeQJBcGepCKoR1xI97b0NzvNJm7qVm9YQ-Xrq42m3pxfWN8xzEexosKJlP2yywwnnNsOpfEVQNujy-byVpbR0KvIp_XJJvKDJ_Gsbb-gCrEXlyUOgfPtaTex5COhZVDoHgJZVtdEw.jpg"
-        }
-      ]
-    },
-    {
       "id": 6118,
       "message": "آخرش AI به این نتیجه میرسه که باید بزنه آدما رو منقرض کنه",
       "date": "2026-12-20T16:56:13Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 24200,
+      "views": 24500,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -97,7 +25,7 @@
       "date": "2026-12-20T17:07:35Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 24600,
+      "views": 25000,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -109,7 +37,7 @@
       "date": "2026-12-20T17:22:28Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 25300,
+      "views": 25900,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -121,7 +49,7 @@
       "date": "2026-12-20T17:22:56Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 25800,
+      "views": 26400,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -129,7 +57,7 @@
       "media": [
         {
           "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/u__r90KtRjoN3Bus6Krf43QbVJBSqe1NmBar6N0ChOjkk4aw_OMvoEW30BxYjwjm9uHyp6VzZcpXiNOhKLeTmiN7YuxiGOd0ulqYXXTpMm5hTczt_s9Vjr2SLIpfOSApzgRXr0a1iygDXwhIs8oqiIrZ_X2wB3i0TZ_oKs-jtjjf_6ItItv_Jxo6NP2evfQ3-RB9KYlZTjT0-_p0_YN1WJsWKGh6V97p7Azqgyl863XrfzGT908nHBF1jfnVoz-DQt8RR0sXS6joOhoTuHqeEn24641bB8MxCJcFWi2F97Vdg96dNjqQJdLIkEwuHjCHuL11dqp8ZzfyOwc9fEzOPg.jpg"
+          "url": "https://cdn1.telesco.pe/file/LQiUx1ntKseL2YazuBpYs1CKTDKsGTJw4SovCatI_rD83NC2iqazxCcraxIDopqTfhrFupsUbi3A-UKzr0j6_aBCgjaiDf2h1WB-r1EK0Wf5UXQXyO4LfxrSyfkuEFD1G0GPADoLf7aqHlGCRSbtTNGRNUSv4oD_Bl6MuRimesA-DbHpdqta605YGPSAptUzI0Tpq-vi45_nTuKJb3qBIyB9LOwtGZyO1lhd8APvz5ZOq0YCYj09g3Wmx4P83SYZLvSHwTr4o7h5gf_2GEHDr1eBZKcXjl6Lbp9YmkG0HkgwuKxBTwocu6uCSfi2JMkUUFzNlAncB8-Nd-pK4oRNaA.jpg"
         }
       ]
     },
@@ -139,7 +67,7 @@
       "date": "2026-12-20T18:57:47Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 24500,
+      "views": 25100,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -147,7 +75,7 @@
       "media": [
         {
           "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/ew_LS7hrIcHGIT1XIrwDA5gCGUO-byzqlhM1XPvA-116Leb43LdcXz0XkHoVxuUaWU0BmGQpOwBLHKId4d1vLPUxAO2mTNGi3zuhi9Brp7K3wUoxBlRQUd8UXiNsfTQsqe4P_QzC30YcuOioJna3zzRSOY9yQyYFK0pSLQpV3Yn1wYetqpbolJerrX588St6RwawrF8os4aM4YaYdG6wZ682RSrF_dBYYQAe5lG9efM8QUvgjQicKYtLwXBwOOWr8V0wi1oF7NysH4Be-ILAUg3fweSOrhp-f14G6os8UL4wCaQsy1eRIA2zTWR1GrWwuKQnsnkRm7z2L3g2tj21Ww.jpg"
+          "url": "https://cdn1.telesco.pe/file/iwgNyaaS-t7CvUyIdOvPfaZ7slx3dH0iq_ccpLQasQPP6Y2aqejgtAGraUuWkwIMgO2QbQx9pLfzZmo-aSbRtMPm5IRo5heVT8Ik0kREaIY3yP19mrDyyfaNGadkjQ34FV3IJgHnqCxRvXisYjzg-FWKbl6u3ffsJZy-NRav1PT-mYRJtfEyiLY5nfIvNyNLqkz7NsIGdvjqyhWAg9sWxnB1rZM0QnJBrQYJX9ar6GfxIgoTGMhBSC1GMwmWD-2wuD00dCYT5MWaNhMmqdfv7H3OCQ7LrHTv7RQW-6ee8ABja2a7dkonzjQlXX1X8AflbOQuJi1HfZv7DZLbtKRzaQ.jpg"
         }
       ]
     },
@@ -157,7 +85,7 @@
       "date": "2026-12-20T19:41:02Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 24800,
+      "views": 25200,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -175,7 +103,7 @@
       "date": "2026-12-21T07:28:57Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 23900,
+      "views": 24600,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -193,7 +121,7 @@
       "date": "2026-12-21T11:10:00Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 22100,
+      "views": 22800,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -211,7 +139,7 @@
       "date": "2026-12-21T11:11:17Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 22500,
+      "views": 23100,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -223,7 +151,7 @@
       "date": "2026-12-21T17:06:41Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 22100,
+      "views": 22900,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -231,7 +159,7 @@
       "media": [
         {
           "type": "video",
-          "url": "https://cdn1.telesco.pe/file/mO6AUnsmkQSlc38_Ll3qgrYHO5ZV3NSZkYm05pRoawiZQ7zY2uYlNHsIwWz-yEmjsMm3utj8aez8WxXbYEertheA_hcuMLyn4svarBH4uKYDxyk2yqD7hnOvW7YjLv8E3gnKBtX52bGC8AjB4kU6ticUAWupuUefXggP5XIaVkme2ao6iGv1aC-mdmgCiWkTbUeZc-yzkKXmKzKx2J-qF9AwlBoxUYih6o_0DtfI6e46SOaU7B4GmkchlSZrONU6SD0nJ7_ABEj8e4HRSE7uGVtyfG_7__X-Y0ZN28mIw332uguUp_kPkIULewgnUsxKtSFtWyOUVGq4fzcz1vSgAA",
+          "url": "https://cdn1.telesco.pe/file/SxHNPHc1bUUvS2sK1uTf8vkVBm5bJEtVmZLLUgKZN6IIh7BcgMzUSvETDfbwSj7nTvBoUG0EZ98W0xr1BQsNiEYxr3KWeHEECXkBqnAB8TFnp1t_sOoRb6BoBmLqtF3ZurqVK_cfZhfFseO8tTwJs6F4Y4qtmbtmzffH6BoMF5l_VmJkJwxtKXy1bbULjJ_1l0Cb5ufE2od0pt9LtFqOaKv4xfWqmjxJDFBit1l3ZbMjZAiKGC_rM-dpdiOSpkARsF7QpL_P4F3ifmJ9KRAd_tU9hNFBhqtH_TY2q0ucULiZjO0v7tba73GjsBbGkQKYlXM4tcYgPpXVX0PxuRBMYg",
           "width": 1280
         }
       ]
@@ -242,7 +170,7 @@
       "date": "2026-12-21T18:08:06Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 21800,
+      "views": 22600,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -250,7 +178,7 @@
       "media": [
         {
           "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/URXi_Xi7UkGF0cz82leheZYNRAJT5yKD1R4zZPnT_bB5i4tEmtt79a0EsSwO6bOw31kSkjawgww8BIFePqS_Jx3xMelK1dmgdAmcBOKoalYoM7rxnvAYe6d473O5MRgZf9ErovKaptD2WyRivTcRj67dZrkN-U_WKv8C6mrSAe6YrYyOJcsyRV_r4bWCU5pnlJIQHNMKLxO-BS4ajqM4hUfeJdGgU4dKcmYAaqesPZysqH4IJsePrWH1arRavFEFTuSHIpGUzpdLGs7lRPJchrw0PTSKafNn2XILmjB8VoG2QjZirqEEi3cVVzc63MCKNJz-fOfoYdKur06-WCJFnQ.jpg"
+          "url": "https://cdn1.telesco.pe/file/puK0BTqviIDicqLLkfH7St5e6nUbqKD6teUH8u54pBJiHDOnQlkahUdSaY05u5eRf6-e2nSjpSMjRr3uRbmiK1u-srLc1HdqNfsoyoOGh8Pzhrl6VY4zqmHSdpPtx9LISSet01e30OCyOkE9O8dmLRALbwWYH8ZI4AgLp0yyOiayb5fhuDCUKVliYZgjQhs6l4V8cPG0Fwj5hsW7VKKLnCbqxa5djmOGRtqcJWZwmVRU4MV2Va1jrfux4yp6lHK1faSVGmz9OLyGAIHdhKUunAkbaaFj1k67bM1QZGP-0zHltkEZ3FPz5f5I-VON31VN6lsFKdpoAIj7x0BYdsFRHw.jpg"
         }
       ]
     },
@@ -260,7 +188,7 @@
       "date": "2026-12-21T23:54:22Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 18800,
+      "views": 20200,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -278,7 +206,7 @@
       "date": "2026-12-22T00:14:25Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 21300,
+      "views": 22800,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -300,7 +228,7 @@
       "date": "2026-12-22T06:47:15Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 16600,
+      "views": 19000,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -318,7 +246,7 @@
       "date": "2026-12-22T12:43:55Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 9870,
+      "views": 15200,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -327,6 +255,72 @@
         {
           "type": "photo",
           "url": "https://cdn1.telesco.pe/file/n7L7Qlms_ruLqlelYEJdKeSZgmd5PjFyepTlhrLzVbo3frXKxn2VNh4Jn7SmOr20Ft8rEO2_-Er426jZYGlUh_LwWtWNpFazNGptTYhG-jhnRHfRrjQR3pvt6vdt9TJlIvxf5ZwDuHLoJavBxE_9canTRayJSnYps5T6hF-_ErLZTMnE7H2MF8tTsz7dyqQj70eg5juuqlsOJ8qkvkng8sGZhlq1mwtpr_et7ZN8e3RsgNdMKTc8hpHOONYY5VKWz-VUNkY1Nwqf81IYHT2G3G2iTKSsppNWNwXseA3LeEe2SJIEKup8NNVVIgsjwM5ZhSVGszd5Rdt1D02ai3JjGg.jpg"
+        }
+      ]
+    },
+    {
+      "id": 6134,
+      "message": "\u003cb\u003eوبسایت\u003c/b\u003e \u003cb\u003ePacketSpan: شبیه‌ساز شبکه تو مرورگر برای یادگیری CCNA و Network+\u003c/b\u003e\u003cbr/\u003e\u003cbr/\u003eپکت اسپن یه پلتفرم آموزش شبکه‌ست که به‌جای نصب Packet Tracer و ایمیج‌های سنگین، مستقیم تو مرورگر کار می‌کنه. موتور شبیه‌سازش SimOS با Rust نوشته شده و CLI به سبک سیسکو داره؛ VLAN و OSPF و NAT و ACL رو واقعی کانفیگ می‌کنید.\u003cbr/\u003e\u003ca href=\"https://packetspan.com/\" target=\"_blank\" rel=\"noopener\"\u003ehttps://packetspan.com/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003eقسمت جذابش Packet X-Ray ـه: مسیر هر پکت رو هاپ‌به‌هاپ نشون می‌ده و می‌گه کجا و چرا دراپ شده. لب‌های خراب‌کن و درست‌کن هم داره که خودکار نمره می‌ده.\u003cbr/\u003e\u003cbr/\u003eدوره CCNA با ۴۲ درس و ۴۷ لب کاملا رایگانه و ۷ لب اول حتی بدون اکانت هم واستون باز هستش\u003cbr/\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5830185042214659019\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9982.png\u0026#39;)\"\u003e\u003cb\u003e🙂\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"http://t.me/MatinSenPaii\" target=\"_blank\" rel=\"noopener\"\u003et.me/MatinSenPaii\u003c/a\u003e",
+      "date": "2026-12-22T16:33:56Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 10800,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Matin SenPai",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://cdn1.telesco.pe/file/ZlTkJP6PRNqD7l_xlcjbTCRjbTmfnhpwoeyeHVp_FoOpDSwPxlvfpf-SwAG8LjX7UEGPTBp22ourLDRIzugcOE7UFVtKpvxU37jqMCTPqLt5TgSW3i4vARNBr6yKS4N4b40W5ZZs9KhKycQruSJwzhu-mY5xJWUbcmzalSEFrBHReep53ctq-d49Y8UtSHqSjDoIeUL7GSIlZiKzqGIYy99ahWGQRe6_sLuZIjcjtBDuGIluaPhKcXSUSj1SNeh-pq8ZCQYOAxO4v1UhAu23L7TlbCD0rTdgaqEX6YaWeq1h_8N13nANwWfi6smrZs5mmh7tZa6kkCUbCsg7kk-z9w.jpg"
+        }
+      ]
+    },
+    {
+      "id": 6135,
+      "message": "وبسایت مال \u003ca href=\"https://t.me/SamnetInternet\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eسم\u003c/a\u003e هستش که از ابزارهاش بهمن‌ماه پارسال و توی متد پکت زیاد استفاده کردیم",
+      "date": "2026-12-22T16:34:52Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 10400,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Matin SenPai"
+    },
+    {
+      "id": 6136,
+      "message": "رفقا این ماه هم من بوتکمپ استارکوچ هستم، جلسه‌ی اول بوتکمپ با بنده هستش یا موضوع ساختار هارنس و مدیریت هزینه و پیکربندی محیط کدنویسی\u003cbr/\u003e‌‌\u003ca href=\"https://starcoach.ir/bootcamp/ai-product-builder?utm_source=referral\u0026amp;utm_medium=social\u0026amp;utm_campaign=product-builder2\u0026amp;utm_content=atena\" target=\"_blank\" rel=\"noopener\"\u003ehttps://starcoach.ir/bootcamp/ai-product-builder?utm_source=referral\u0026amp;utm_medium=social\u0026amp;utm_campaign=product-builder2\u0026amp;utm_content=atena\u003c/a\u003e",
+      "date": "2026-12-22T16:55:52Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 9530,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Matin SenPai",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://cdn1.telesco.pe/file/jVvaqRHrFy_9f9F6d_OEvjSZOrb5M9m4jP7fS0261W-HKVl7iS5SFFOWR0bms00kJD7i2Tn5sjvHXStgJP3NGWAVyxuY5AX70s8-zIxuLSgacwhp-0G7sEHd53TpWjjya-_jh16yiq1P6r7bdOhBzFznt_cThr-lQ7tWNUgT_7hTyYetuvHKnyeN2BJ2BRUI31hOfMl5Us8HYFPcSVD1JtawVQYihlBo4NGTJF0p8pk00TENsRBLTz75iiPkmaAI3a1f9870SgTwk0tDCHVv3QaAKWX4M0NhccUJu06Ei_r5BpHGEHprsj_JhLiSme7iG4XLKGImHWYZbhk8myuKGA.jpg"
+        }
+      ]
+    },
+    {
+      "id": 6137,
+      "message": "\u003cb\u003eسازنده Claude Code می‌گه «تکینگی نرم‌افزار» رسیده و دیگه رودمپ بلندمدت ندارن\u003c/b\u003e\u003cbr/\u003e\u003cbr/\u003eبوریس چرنی، سازنده کلاد کد، می‌گه رسیدیم به جایی که ساختن نرم‌افزار از برنامه‌ریزی براش سریع‌تر شده؛ یعنی ایده رو می‌دید به AI و قبل از اینکه تصمیم بگیرید قدم بعدی چیه، نسخه‌ی کارکردنش آماده‌ست.\u003cbr/\u003e\u003cbr/\u003eبه گفته‌ی خودش، وقتی کلاد کد فوریه‌ی ۲۰۲۵ اومد، کلاد فقط چند درصد از کدهای mergeشده‌ی Anthropic رو می‌نوشت؛ ۱۵ ماه بعد شد بالای ۸۰٪ و امروز نزدیکه ۱۰۰٪. یه مهندس محصول هم حالا به اندازه‌ی ۱۰ تا ۱۰۰ مهندس چند سال پیش کار درمیاره و خودش بیش از یه ساله یه خط کد دستی ننوشته.\u003cbr/\u003e\u003cbr/\u003eرودمپ شش‌ماهه‌ی تیم هم اول توی ۴ تا ۶ ماه تموم شد، بعدی توی ۲ تا ۳ ماه و آخری فقط یه ماه طول کشید؛ برای همین کلا رودمپ بلندمدت رو گذاشتن کنار و می‌گه گلوگاه دیگه کد نیست، قدرت تصور خودشه که قدم بعدی چی باشه.\u003cbr/\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5828136609102438835\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9982.png\u0026#39;)\"\u003e\u003cb\u003e🙂\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eمنبع\u003c/a\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5830185042214659019\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9982.png\u0026#39;)\"\u003e\u003cb\u003e🙂\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"http://t.me/MatinSenPaii\" target=\"_blank\" rel=\"noopener\"\u003et.me/MatinSenPaii\u003c/a\u003e",
+      "date": "2026-12-22T17:27:14Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 7460,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Matin SenPai",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://cdn1.telesco.pe/file/XcSK07VHuQ7zeYQR6Ojg75wdvQGVdBq-roSwlXwyld7Uvdo6uSazXkFtVgvaKkzwuW2WDJrN-fcB1CNDK895Iv_HpujLX9sprNOvpec4pQx8ho9CeSDx1c471xLJ37ipwjRDb6UwHwxtc0QDBXqgUnn6nFpuhaCCGNYOex-yD2GzoDZVaq0KFFknhXqZ1a047dXh1TA_jOxkQC-Pj2acu43vC7UHH1zBNr15uVlcgxfz_aN_O5C2k2VqJ66PS20L8207B2sDxOSDWmxvsBnWOJ8ja-GfuzthuN_HzmiswjBQEVrV1Ee2tTGIEn2hxppCv0CycWNjWIuXtWn4w2lEOA.jpg"
         }
       ]
     }
