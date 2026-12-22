@@ -8,66 +8,12 @@
   },
   "posts": [
     {
-      "id": 6109,
-      "message": "فوق‌العادست\u003cbr/\u003eو واقعا توی تست‌هایی که من گرفتم هم در حد Kimi K3.1 Pro و GPT 6.2 Sol ظاهر شد",
-      "date": "2026-12-17T06:36:01Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 34600,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Matin SenPai",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/HytMyfyeoTGyhBuCR8YuOLdM6OIJNyrqBFhVv5we9zQCW-c4QxEAos4iQKbJbPghR8pXtivYmI6WmDH57n9_0KpG7CfuQ0Y95vxuPieEV770e4xiLXd2gGAhjHZkwDN62VqDL1N1K_FE8fwFQwXXK4jkKbNERp--NnIZdXEEabxLaQOPv1yQB6KNyD_4k4DEfUh0iWSaFSw22JECaBrDWun67wOM1MsZNEfGVl3O9grWoJp8lCHtGUvXfnbpbzo46W6ACaQI5AOts5SUtXlYPSb6ZlfI022A6DNcggpyW5NV4QG5tEZFSUf64kFJNNt5Zk2UCL7cfXW3j53epcKChA.jpg"
-        }
-      ]
-    },
-    {
-      "id": 6110,
-      "message": "\u003cb\u003eاپ OpenCode از Electron خداحافظی کرده و رفته روی Rust، می‌گه تا ۱۰۰ برابر سریع‌تر شده\u003c/b\u003e\u003cbr/\u003e\u003cbr/\u003eنسخه‌ی v2.6.0 اوپن‌کد دیگه Electron نداره(خدا رو شکر)؛ دسکتاپ و وبش روی Rune و Rust بومی شدن و موقع اجرا دیگه Chromium لود نمی‌شه. عددهای خودشون اینه: تا ۱۰۰ برابر سریع‌تر، مصرف رم از ۴۰ مگابایت برای CPU و ۹۰ مگابایت برای GPU توی ویندوز، و اینستالر تا ۴۰٪ کوچیک‌تر.\u003cbr/\u003e\u003cbr/\u003eکنارش پلاگین GUI با جاوااسکریپت ساده و بدون بیلد اومده، ساب‌ایجنت‌ها حالا خودشون هم می‌تونن ساب‌ایجنت بسازن و سشن‌های طولانی زودتر auto-compact می‌شن که گرون و کند نشن.\u003cbr/\u003e\u003cbr/\u003eفقط حواستون باشه پلاگین‌های GUI قدیمی باید آپدیت بشن، وگرنه روی ران‌تایم جدید کار نمی‌کنن.\u003cbr/\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5830429258350076075\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9982.png\u0026#39;)\"\u003e\u003cb\u003e🙂\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"https://opencode.ai/changelog/v2.6.0\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eمنبع\u003c/a\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5830185042214659019\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9982.png\u0026#39;)\"\u003e\u003cb\u003e🙂\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"http://t.me/MatinSenPaii\" target=\"_blank\" rel=\"noopener\"\u003et.me/MatinSenPaii\u003c/a\u003e",
-      "date": "2026-12-19T17:00:30Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 27300,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Matin SenPai",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/G7m5AAgyXFz9TdpT9xWrZp_utke2UHBn3aCBTrqpuloealr28Cj798AovUpBQIHlurtHtyrNn5ep0kZf6Y0UYA-74zWiT_33lts5Mc2G3E3S_YvzZVIDnkHyTlLjJId6wfnpCU2RCPy-2_xK4eEge_ag15VsRQMQA4vRWaOW2E1WptYVFpu-q_WzOOvpn16sD3fJQekhrZiGi0p0wFJQGOQcAaQfkfYxn8-xvPTCLwhPzwK0nR2F1AaIM6w4Gf3OKvGs8XeJ7IP5gq42db3-ia79vokGyI9OehZq1_r9oICeQQNqdkoYPTNOuvCEMQcmbsAccLRTkDpJTOFoldazRg.jpg"
-        }
-      ]
-    },
-    {
-      "id": 6111,
-      "message": "\u003cb\u003eکمپانی Google مدل Gemini Helium رو داده بیرون که برای ساب‌ایجنت‌های موازی و کارهای پرحجم ساخته شده\u003c/b\u003e\u003cbr/\u003e\u003cbr/\u003eGemini Helium از امروز توی Gemini API و Google AI Studio و Antigravity و اپ Gemini در دسترسه و کانتکستش ۱ میلیون توکنه. قیمتش هم به ازای هر میلیون توکن ورودی ۱٫۵ دلار و خروجی ۷٫۵ دلاره.\u003cbr/\u003e\u003cbr/\u003eعددهای خود Google می‌گه نسبت به Gemini Hydrogen با بیش از ۴۰٪ توکن خروجی کمتر به همون سقف هوشش می‌رسه، توی تست‌های زنده‌ی کدنویسی خودشون هزینه رو ۲۰ تا ۳۰٪ پایین آورده و روی Artificial Analysis Intelligence Index امتیازش ۵۵ شده، در برابر ۵۰ مدل قبلی.\u003cbr/\u003e\u003cbr/\u003eبرای کار موازی هم ساخته شده؛ یعنی یه مدل بزرگ‌تر مثل Gemini Neon برنامه می‌ریزه و Heliumها کارهای کوچیک‌تر رو هم‌زمان جلو می‌برن.\u003cbr/\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5828136609102438835\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9982.png\u0026#39;)\"\u003e\u003cb\u003e🙂\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eمنبع\u003c/a\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5830185042214659019\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9982.png\u0026#39;)\"\u003e\u003cb\u003e🙂\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"http://t.me/MatinSenPaii\" target=\"_blank\" rel=\"noopener\"\u003et.me/MatinSenPaii\u003c/a\u003e",
-      "date": "2026-12-19T19:42:06Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 26700,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Matin SenPai",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/WGReFXNfqRT4t7I6wu0zwM0l8DZr65oPdB6hzP6MG9GvjwLX9C8OftcSqZ-eCRVqX6sVVl0wclNpzeTSY7grIrz_znFNkUsbqjrEevLVf1koRuHVIEwpOOB9INPpCH3GGuAnmXkR4Qr_XUnwJkJXsc7CWE8JSRaGqjv35UkjCSaA6uxvYKN2o_UQfqPH_E3nvdkLMknkDo_l2n0gJlbbMUglJ43s1ExV_lB_3lJn8_q0h-wOwB99UwIEozZvIY6g69rfSqJzmqRirkyd09r6G_3ZAPNA_GBv-zK4GAuFkKr5ERpYTi_XHiRSJt9mdZnrbEbTDdSvqxSBRBg8g7h8Zg.jpg"
-        }
-      ]
-    },
-    {
       "id": 6112,
       "message": "\u003cb\u003eده تا از وایرال‌ترین نبردهای انیمه‌ای این هفته با Kling 4.5 یک‌جا جمع شده\u003c/b\u003e\u003cbr/\u003e\u003cbr/\u003eکاوه این کالکشن ۱۳ دقیقه‌ای رو گذاشته بود توییتر؛ نبردهایی که کاربرای عادی همین چند روز با Kling 4.5 ساختن و تا پارسال چند صد هزار دلار بودجه و ماه‌ها کار تیمی می‌خواست.\u003cbr/\u003e\u003cbr/\u003e00:00 نبرد چپتر ۱۱۹۹ وان پیس(حقیقتا خارق‌العاده)\u003cbr/\u003e01:15 لیوای در برابر تایتان هیولا(یادش بخیر)\u003cbr/\u003e01:59 یوجی ایتادوری در برابر ماهیتو(جوجوتسو رو نیستم زیاد)\u003cbr/\u003e03:44 سوکونا در برابر ماهوراگا\u003cbr/\u003e04:59 گوجو ساتورو در برابر سوکونا\u003cbr/\u003e05:46 آستا در برابر لوسیفرو\u003cbr/\u003e07:03 ارن در برابر آنی و لیوای\u003cbr/\u003e09:14 میناتو در برابر مادارا\u003cbr/\u003e10:01 دکتر دوم در برابر ایتاچی اوچیها\u003cbr/\u003e10:45 سایتاما در برابر گارو(شاهکار)\u003cbr/\u003e\u003cbr/\u003eالبته توی بعضی فریم‌های خیلی سریع، جزئیات صورت و فیزیک ضربه‌ها هنوز یه ذره به‌هم می‌ریزه.\u003cbr/\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5828136609102438835\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9982.png\u0026#39;)\"\u003e\u003cb\u003e🙂\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"https://x.com/0xKaveh/status/2134328606574657826\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eمنبع\u003c/a\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5830185042214659019\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9982.png\u0026#39;)\"\u003e\u003cb\u003e🙂\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"http://t.me/MatinSenPaii\" target=\"_blank\" rel=\"noopener\"\u003et.me/MatinSenPaii\u003c/a\u003e",
       "date": "2026-12-19T20:57:01Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 27000,
+      "views": 27100,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -86,7 +32,7 @@
       "date": "2026-12-19T21:30:48Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 25500,
+      "views": 25600,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -98,7 +44,7 @@
       "date": "2026-12-20T02:40:09Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 25400,
+      "views": 25600,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -116,7 +62,7 @@
       "date": "2026-12-20T07:51:23Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 24000,
+      "views": 24300,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -134,7 +80,7 @@
       "date": "2026-12-20T10:44:02Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 23200,
+      "views": 23500,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -152,7 +98,7 @@
       "date": "2026-12-20T11:34:02Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 24400,
+      "views": 24700,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -170,7 +116,7 @@
       "date": "2026-12-20T16:56:13Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 22700,
+      "views": 23000,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -182,7 +128,7 @@
       "date": "2026-12-20T17:07:35Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 22700,
+      "views": 23000,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -194,7 +140,7 @@
       "date": "2026-12-20T17:22:28Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 23300,
+      "views": 23600,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -206,7 +152,7 @@
       "date": "2026-12-20T17:22:56Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 24000,
+      "views": 24300,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -224,7 +170,7 @@
       "date": "2026-12-20T18:57:47Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 22800,
+      "views": 23200,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -242,7 +188,7 @@
       "date": "2026-12-20T19:41:02Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 23000,
+      "views": 23400,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -260,7 +206,7 @@
       "date": "2026-12-21T07:28:57Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 20700,
+      "views": 21500,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -278,7 +224,7 @@
       "date": "2026-12-21T11:10:00Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 17700,
+      "views": 18700,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -296,7 +242,7 @@
       "date": "2026-12-21T11:11:17Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 18200,
+      "views": 19300,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -308,7 +254,7 @@
       "date": "2026-12-21T17:06:41Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 14700,
+      "views": 16400,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -327,7 +273,7 @@
       "date": "2026-12-21T18:08:06Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 12300,
+      "views": 14700,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -336,6 +282,46 @@
         {
           "type": "photo",
           "url": "https://cdn1.telesco.pe/file/URXi_Xi7UkGF0cz82leheZYNRAJT5yKD1R4zZPnT_bB5i4tEmtt79a0EsSwO6bOw31kSkjawgww8BIFePqS_Jx3xMelK1dmgdAmcBOKoalYoM7rxnvAYe6d473O5MRgZf9ErovKaptD2WyRivTcRj67dZrkN-U_WKv8C6mrSAe6YrYyOJcsyRV_r4bWCU5pnlJIQHNMKLxO-BS4ajqM4hUfeJdGgU4dKcmYAaqesPZysqH4IJsePrWH1arRavFEFTuSHIpGUzpdLGs7lRPJchrw0PTSKafNn2XILmjB8VoG2QjZirqEEi3cVVzc63MCKNJz-fOfoYdKur06-WCJFnQ.jpg"
+        }
+      ]
+    },
+    {
+      "id": 6129,
+      "message": "آدم یه دقیقه وقت نمیکنه بخوابه. Opus و Sonnet 5.6 آنتروپیک اومدن و خیلی قوی هستن\u003cbr/\u003eیه ویدئو الان واستون می‌ذارم که پیشرفت AI توی 2026 رو به چشم ببینید\u003cbr/\u003eواقعا سال عجیب غریبی بود",
+      "date": "2026-12-21T23:54:22Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 4660,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Matin SenPai",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://cdn1.telesco.pe/file/Q4eCl7tZ01KatapUyEG1cRhVEFKwJBiWSUbCmcSAQBxm_Qj7LYjJ_C_MQDSUtd3wSUpnnhlMwS55WRhrDV70L7FGpfKXAtD_IZS4jCiVOsweJuqUc1_gktv0jg2RTur1PObt5wsBYC_EmmdcDUJ62IwU0EXSeh_GpJ3t0g2tPXRLFJMbQya5MFm6sxPa1ZoTIoF4QkJZRbfE-FWO8iFw7mdCJa0ZIEdQy2cTAjBdsEASuchAj38eL6v1dnMSDLXRpY7ZC0ZiTb3w2NCbqpVAoZS_EIV-F2IVd_t-yeaWmBqsYDYb2I8s-Zx-gRrW1ylayyYl0RxR5Dzv1lUuU6vk_w.jpg"
+        }
+      ]
+    },
+    {
+      "id": 6130,
+      "message": "\u003cb\u003eیک پرامپت، یک سال فاصله: Opus 4.5 اول ۲۰۲۶ و Opus 5.6 آخر ۲۰۲۶\u003c/b\u003e\u003cbr/\u003e\u003cbr/\u003eالکس آلبرت از Anthropic به هر دو مدل یک پرامپت یکسان داده: \u003cbr/\u003e\u003cblockquote\u003e\u0026#34;A pelican riding a bicycle. Take it as far as it can possibly go.\u0026#34;\u003c/blockquote\u003e\u003cbr/\u003e\u003cbr/\u003eویدئوی اول خروجی Opus 4.5، بهترین مدل اوایل ۲۰۲۶ه؛ یه انیمیشن دوبعدی ساده ۱۴ ثانیه‌ای. ویدئوی دوم خروجی Opus 5.6، بهترین مدل آخر ۲۰۲۶ه؛ نزدیک دو دقیقه، با یه پلیکان سه‌بعدی واقع‌گرایانه‌ی کنار دریا.\u003cbr/\u003e\u003cbr/\u003eاین همون تست معروف پلیکان و دوچرخه‌ست که سایمون ویلیسون برای سنجش مدل‌ها استفاده می‌کنه، این بار به شکل ویدئو.\u003cbr/\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5828136609102438835\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9982.png\u0026#39;)\"\u003e\u003cb\u003e🙂\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"https://x.com/alexalbert__/status/2135100921264971953\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eمنبع\u003c/a\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"5830185042214659019\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9982.png\u0026#39;)\"\u003e\u003cb\u003e🙂\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003ca href=\"http://t.me/MatinSenPaii\" target=\"_blank\" rel=\"noopener\"\u003et.me/MatinSenPaii\u003c/a\u003e",
+      "date": "2026-12-22T00:14:25Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 3690,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Matin SenPai",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://cdn1.telesco.pe/file/FQ6Wzza_rALsOvpzBBbvE3fzB_-1CkNtMGNCgj0F7Oc9s3JAJkRYkCxmrVNP2XpMwpSE2B0LBqD4LbUJskzGplhWJnPlP-GFUz0D2vJZ625zgC-spBxXpCBgCzCczMsza6G-Q9QgVvpxoW8c6GYN8VkpytRSYb6XNjBytWQInusk-gvhbVm2b0t7y9AibECDklMJabYtGiANgZckoGNR7d2IigTw5qNCuYjNwpc2OtmV58H-cp7hHKlu3Kr8qMy8uIUzFfHJjUePSA-3wCvozMCd1etKx8Z2rGwMyPM-FQPxhzRXJZhlHAQtfLedl-w-Kf5Jy7_1n23mioHuZu7bKQ"
+        },
+        {
+          "type": "video",
+          "url": "https://cdn1.telesco.pe/file/KI978as-XJ0Sc7ZRYA1bGYijzIARdkRqDmhJWr9iWORxZfVu71v3O-710rxmzlHaqYLq1ESDh7qRxZtoP5Cs2RujGlT-IzlX-2e6262UkU-Hk6sp2ZVcfuVz_2BXHAjgHvDZMcfjhpliScJ8tRnYe4umKWAkzyD117slcQnNrEmQb0vV_Sol_8uDd2H5xs579j7rpcIVCB9WVvdsj6OmOKOG5rTfy6qVWmf2sHScK7yMYg3R0spKWNDHOeNoD9RwLnGJauPuWXRS0s4KKZ_4DtS9iF20JQrcYd4GZRe0F3cHipj4v8C_jc2BOugbxHfE1Ax8cVhMuNRcxWOVBSGrzg"
         }
       ]
     }
