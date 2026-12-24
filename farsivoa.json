@@ -3,338 +3,17 @@
     "id": 0,
     "title": "Farsi VOA",
     "username": "farsivoa",
-    "photo_url": "https://cdn1.telesco.pe/file/DDDH5eK-RFJQWMKTNnPKAlmS86WNkW8qpY1GHVvSWMLx4zApIvhodjzsZScmUlJAtKmjDtBEDO3slc9h8yH9_Sq2ho1kvbgDnz93GE92U7odF_5DEKAXj3XSCLkGk9FCS7Pp-qPQ0qb8epjvdDb3kJqo6Ppbc-UJ8QSEZxi9PdLSotZ3BwW42qp8KRMuxxev0SmCT1Jjnzdnawu0_hdUfbByOc4vrsGgww7ib3yJLOiYcg4R9X0jJf8JygrzvhCR-kSsC7C9j7oHGlNPSiFHxbCJEtqsfezwHzRTD8tXE4bj5n8JhhLLoRfpOQ5deNK1yBvJywHpP-6ghkWihVMxJw.jpg",
+    "photo_url": "https://cdn1.telesco.pe/file/qMH3edARPzFNCONgOYPQV_gpixTQo0m_wPzyP2-jGHn-tGI2uz-wC2EBmQGQee7Bry3R0ZFdKBnshFAkO-lqC1hxX0fzU3Kg47BmUM6pWhHVDkT-uTDE0FSJNw3GENMT17U4QmPrTkbe3J_EEmDqvJUy6I5rcoesrpzLlH2kqCuGE70qTrQKCjqvokiYuZPlA6-DlxzFSv_3T5qy_J7jDW9mjB-Q7fyptJQO2iY7m06wT8y39uNls4vBKUT0X4CPVR7BIXXV9GKmo0SZG0kPQj9iIhfYe0T4YbdiywgDpT8qE78G8olCdWS0yRmY82ILX-cP3mRf3qZdEH6dmQv9uQ.jpg",
     "description": "تنها کانال رسمی بخش فارسی صدای آمريكا\nعكس، خبر و فيلم هاى خود را براى ما بفرستيد:\n@sendVOA"
   },
   "posts": [
-    {
-      "id": 241651,
-      "message": "محمود صباحی، جامعه‌شناس، می‌گوید جمهوری اسلامی نمی‌خواهد بپذیرد که جامعه ایران آن را پس زده است. به گفته او، حکومت ارتباط خود با واقعیت‌های اجتماعی را از دست داده است، و با تداوم سرکوب و نادیده گرفتن خواست مردم، دیگر راهی برای نجات خود باقی نگذاشته است.",
-      "date": "2026-12-24T13:38:05Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 2180,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Farsi VOA",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://cdn1.telesco.pe/file/WXAq9Z53eLeMY8Hlr27oRX9UqlXENy_8d1rBW4IVF8uxVVCN7FxAyhYo15Li_MOyU5avIkTLVzZkgyk9bZt3F6tcNN_G38Jbt0fP0XHQ2k6L3jKWvTtv0MJ9gulGtA33CnoPbgFIiyURKN9ZzZ1XieXGF3baibBqMQytRfFliH8LDjB3AH3Ocj2SNGIxcG--7tv1MolnJ_v1E5T5P7NWwe_N9_CJhKMmR1Txv7n5DHldwg808u9Hib8hC8YVTT2trerHHGkvzU7vGhep1G0MEM1pOgn12e8JLUygdmNaIGR_zxLmpBBLpKU5FHLYzymBLVKJpaIALgGPhCCSJa9lGQ",
-          "width": 1280
-        }
-      ]
-    },
-    {
-      "id": 241652,
-      "message": "کرباسی: زیدی با حمایت آمریکا در مسیر بازگرداندن حاکمیت ملی و قانون به عراق است",
-      "date": "2026-12-24T13:40:47Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 2180,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Farsi VOA",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://cdn1.telesco.pe/file/Rt06-F2Z08VwJ6UsKwdvlPCiayFppGtkvl_3tJDJgt7HSy8tv5YRo7UwvyDMb6HmUoJPoLz3G0K3-vQ1KGqJKH4t657K0ow7uvY4BiNIrTV9As6-tNkb9hZ_ufgYDHYJI8atJLH3OfMke19BUv5JqulD623oqjXDVI_FBMIi_sUs6Fx0HvGN34xu582gQZz_JAyHAViLrPHu-v_Tf3_BmOEYKnGrKlHjIYOjP5I0MmqZR8swH8L_4strRn30yWtD9W8hisaAuZxQjLynUoCuFXGo42bdljQdJ3gClaYnxKS-o-7tpPVQIQ_WcIN8hfr1iq8M862K2Lss702q6MUkkw",
-          "width": 1280
-        }
-      ]
-    },
-    {
-      "id": 241653,
-      "message": "نظر مهمانان «میدان» در مورد برنامه‌های حکومت برای پیشگیری و سرکوب اعتراضات احتمالی گسترده در ایران در سالگرد کشتار دی‌ماه.",
-      "date": "2026-12-24T13:43:01Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 2210,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Farsi VOA",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://cdn1.telesco.pe/file/EAYlRG_A2YmnT0axQWQAMafChVzt9AOIp3uOrcuIMUoDHPYETaCeo-dST204hJq2YQBVGlP0QpwK7i2nbCN1wvlpxDfafhYuKon1I8I_PrwEa3iDszgIr1znGWiRjKxyT3ZhkuyWqV1M4WlRS8_FtOR1yMXjJWXF8TMShB7UcrPXuP1ATJ1U79wU7h22EQALSnc2dh3Gbr63KdbGFeBHFKC-cVxDpRwdh-_KtHFPNzqWnqoFEoTdfV4mlMw9-0Acw2tC_fakzzcdk2y89RPdOwbQoF_yzoX7nG3KkGc7jUp3R8YaWmGIA7oKQm8Oc_y-kBH2Q5gwMhqtXB39-dUPWw",
-          "width": 1280
-        }
-      ]
-    },
-    {
-      "id": 241654,
-      "message": "\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F94BA.png\u0026#39;)\"\u003e\u003cb\u003e🔺\u003c/b\u003e\u003c/i\u003eترکیه از آغاز روند واگذاری سامانه‌های روسی اس-۴۰۰ برای رفع موانع خرید جنگنده‌های آمریکایی اف-۳۵ خبر داد\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E297BE.png\u0026#39;)\"\u003e\u003cb\u003e◾️\u003c/b\u003e\u003c/i\u003eوزارت دفاع ترکیه اعلام کرد روند واگذاری مالکیت سامانه‌های پدافند هوایی اس-۴۰۰ ساخت روسیه به یک کشور ثالث را آغاز کرده است؛ اقدامی که می‌تواند زمینه لغو تحریم‌های آمریکا و خرید جنگنده‌های پیشرفته اف-۳۵ را فراهم کند.\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E2AC87.png\u0026#39;)\"\u003e\u003cb\u003e⬇️\u003c/b\u003e\u003c/i\u003e بیشتر بخوانید:\u003cbr/\u003e\u003cbr/\u003e\u003ca href=\"https://ir.voanews.com/a/turkey-starts-selling-its-russian-s-four-hundreds/8239573.html\" target=\"_blank\" rel=\"noopener\"\u003ehttps://ir.voanews.com/a/turkey-starts-selling-its-russian-s-four-hundreds/8239573.html\u003c/a\u003e",
-      "date": "2026-12-24T13:58:16Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 2400,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Farsi VOA"
-    },
-    {
-      "id": 241655,
-      "message": "مهمانان برنامه «میدان» همزمانی حملات مجدد از سوی اسرائیل و بازگشت دوباره مردم به خیابان‌ها و اعتراض گسترده از شرایط بد معیشتی را یکی از مهمترین دغدغه‌های سران جمهوری اسلامی می‌دانند.",
-      "date": "2026-12-24T14:00:41Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 2450,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Farsi VOA",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://cdn1.telesco.pe/file/hFsMvjQsk5tEqXRVgYabpER4EsEjDr24j9kutD5nHwWTdxh3a1fUkTQq0Oj6y-49ftNTunMbF3BOKOGC4yGzQ-KTTKIKpftXK8FK5WReDYF5mc70UE1HDaSCWJv3qjeJLt5CZBpvNtQE-bFjNsxI-0nfXTBXtgQtnyscjIGNM6qfHaBbfWypGLS1_TQdd6tABBLck27SpoTVkYDFi6MsBPrqX8M5KjUmuKus9XOGM3058uelHi9RCJFE9KxRVFo6oLMbBPAlXvgFGiAstul3Gpfk7PIG59sOuazJpskJqQFQUxB_ZF6sl-iMNd8qi_5nSdXJLiNQVPCxWdnqlq3dow",
-          "width": 1280
-        }
-      ]
-    },
-    {
-      "id": 241656,
-      "message": "پرزیدنت ترامپ می‌‌گوید اگر جمهوری اسلامی درست رفتار نکند کارش را یکسره می‌کند",
-      "date": "2026-12-24T14:02:19Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 2480,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Farsi VOA",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://cdn1.telesco.pe/file/Hw3HMTTko0tp0uVFeX2PLHp-IDsB0ZRBjPAeGMS8DgxTJDPEJJK526j_caKk_FKQCkn2bAEKnr923fCMh-3QC1Peo0Dqjb0iJTr1LBMP5fovS5OuFvvf5n5-j-YGrQi1ZcwmZ3Sr-QIQfaNY8u4BfDFvF5ovFlm2JG-SZ68EsKoknAG-7_qjpGdNjgIeZ5CEbD6Vd35CNkVI8ac3E_AeX04Oq_uJyvFULtivVYhXqTapnp4ApkwmtfvPcWXD7WZm8JoJX_AKwZCyrE20qTSbNZxt4KF6YDut37XkAFSTXcC4JwGedbay6bE-iEy_A714RsKLum0K9C7ElneBEwa26g",
-          "width": 1280
-        }
-      ]
-    },
-    {
-      "id": 241657,
-      "message": "بحث برنامه «میدان» درباره اهمیت برنامه‌های اپوزیسیون در برابر تدارکات جمهوری اسلامی برای سرکوب اعتراضات احتمالی در ایران",
-      "date": "2026-12-24T14:52:34Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 1680,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Farsi VOA",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://cdn1.telesco.pe/file/n6GkLVLWiuMhP-HjEFVKAYtlsxoD2YMrfJ8fSH8y30BU3LyFs9ou7fSU36bUIBuHC7KWt7733K04f5537AoW7Jat9Qs_b1g28h0lggQwnd9Ww-ctPtki_Sa8b5H-6IBhJ-cWGvuFqfGWwpMQIZlHkBkXde7Ip2wbm7wEGoSPw9zPVVdVfUqbz7GuPeic8cx_tubkVFrnyfGvQfCVyliPbOeYxJu29UW1ellBncRUaqhbd7ZnrhWMD8bFpYqyIzDvFsOtrfpLJZpBiYOoVqSfaOVoOd9itIsuWC4J2Ja4IsSN0ceGye1A4USrg5aF5ini2nUCsYit9lLjvpLvApz86Q",
-          "width": 1280
-        }
-      ]
-    },
-    {
-      "id": 241658,
-      "message": "\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F94BA.png\u0026#39;)\"\u003e\u003cb\u003e🔺\u003c/b\u003e\u003c/i\u003eمکرون در گفت‌وگو با پزشکیان خواستار توقف فوری اقدامات خصمانه رژیم ایران علیه فرانسه شد\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E297BE.png\u0026#39;)\"\u003e\u003cb\u003e◾️\u003c/b\u003e\u003c/i\u003eامانوئل مکرون، رئیس جمهوری فرانسه، در گفت‌وگو با مسعود پزشکیان، رئیس جمهوری اسلامی، اقدامات خصمانه رژیم ایران علیه فرانسه را به‌ شدت محکوم کرد و بر ضرورت احیای کامل آزادی کشتیرانی در تنگه هرمز و جلوگیری از دستیابی جمهوری اسلامی به سلاح هسته‌ای تاکید کرد.\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E2AC87.png\u0026#39;)\"\u003e\u003cb\u003e⬇️\u003c/b\u003e\u003c/i\u003e بیشتر بخوانید:\u003cbr/\u003e\u003cbr/\u003e\u003ca href=\"https://ir.voanews.com/a/macron-pezeshkian-france-condemns-iran-hostile-actions/8239612.html\" target=\"_blank\" rel=\"noopener\"\u003ehttps://ir.voanews.com/a/macron-pezeshkian-france-condemns-iran-hostile-actions/8239612.html\u003c/a\u003e",
-      "date": "2026-12-24T15:02:34Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 1830,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Farsi VOA"
-    },
-    {
-      "id": 241659,
-      "message": "وزارت خارجه ایالات متحده جزئیات مذاکرات توماس دینانو، معاون وزیر خارجه آمریکا، با مقام‌های بریتانیایی در لندن را منتشر کرده است. مقابله با تهدیدهای مشترک امنیتی و سایبری، گسترش همکاری صنایع دفاعی، و بررسی مراحل بعدی اجرای پیمان «آکوس» از محورهای این مذاکرات بوده است.",
-      "date": "2026-12-24T15:09:03Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 1660,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Farsi VOA",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://cdn1.telesco.pe/file/YtGPceKo9zVIBCNvGednBf_UXJsNCHdxjEh-Rtjlrx3uOEbQ5s_OsHjfhJj62NyCISMUf5dKaCESmT7Zif6j-n6SZcNSo9w2wJUknmaNFfXSM4So6TXYrkvp4TaE_dN2tVShrssv0vjgpqCQjMC2s-snciy1QdqsXfCkuDY8EsOhIxmM0RKaZNoXmIsyH-Bu_5DreCpyezOsm0kGLPpvmfgUpiHk6OCEQVSsJqdIvhddqWcEnShkJJOvTfKWrm7qQm9bjX5OiYo6sjIH3yQHwmeUxcw_T0voB4m0FXxjk0jWDrwzLT4AhXu2jQvIZYaXj2OJFAVhizfJFLEq8p6RIg",
-          "width": 1280
-        }
-      ]
-    },
-    {
-      "id": 241660,
-      "message": "سازمان هواشناسی نسبت به تشدید آلودگی هوا در تهران، کرج، اراک و اصفهان هشدار داده است. برآوردهای پژوهشی نشان می‌دهد تنفس هوای تهران از نظر خطرات سلامتی معادل مصرف ۴۶۶ نخ سیگار در سال است، و تداوم این آلودگی می‌تواند دو سال و سه ماه از امید به زندگی شهروندان بکاهد.",
-      "date": "2026-12-24T15:09:29Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 1850,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Farsi VOA",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://cdn1.telesco.pe/file/R0NUIi9mVLqOJWdKfq9draUpQCtrkooqfFIeF39k0O0Ox2WXpEF3_twBv4sx41m7ivaQiK1unvG5oRJBvKvl-9aUi0bZHjlRE7gXhIS2vRqhgXVMWgozcIBbeqpxgzPaY9dnlsVimtov3_f0hO_rh9qjiYtDMXvj_IFMgxfPM7hOD-eruMAC6XodiCF3_zbxOAUXgVZ6XaO2RtvE6sDFsc_6yYEmVAcvGNjBSpQNwyTz5ldXI8O3qxNwgIKqmLq-BUZijVPYAv3abNJajW_LtQkCG-DAdJ659UdHzzR0tXCeLJKlomHRLmp8Od98yX-xtZIuB9bJOxPageWI-kZbZA",
-          "width": 1280
-        }
-      ]
-    },
-    {
-      "id": 241661,
-      "message": "روسیه برای بن والاس، وزیر دفاع سابق بریتانیا، دادگاه نظامی به اتهام «حمایت از تروریسم» تشکیل داده است. در حالی که سطح درگیری بین دو کشور افزایش یافته است، بریتانیا این اقدام را به شدت محکوم کرده است.",
-      "date": "2026-12-24T15:10:12Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 1980,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Farsi VOA",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://cdn1.telesco.pe/file/JNAsxwEkXD0PGjLp_RDIQdVPTTWLp0ZlwWiZiWfOPbQlEMI3xkMApOyes01rv-5q8LVamRe6CCLgq492zs_nbW2EGqH34TeE7hGdmUejv0TcRLKGWMunLX2SSojPBmKfCDYQhXziZlqBRw-oaMQm9aSSAOia8CVlcu-dKLt3vEVfz7uocf-E6lNo4NKQigdEUZkxKO6cu4mgR8lf5q1eavrgydQ498hzF1u6yHHScgJFsHqPXN-OBQZ1TFKOpHUcChOm6C-ga8BZXEIL_xQrCAKDGJ6gBYdy3eiGVMT_6ZSlu1_0NiunJFzB87orrydubHmSlwFCqWx9F6L9QYm6dA",
-          "width": 1280
-        }
-      ]
-    },
-    {
-      "id": 241662,
-      "message": "در آستانه نخستین سالگرد اعتراضات دی‌ ۱۴۰۴، امیرحسین طغیانی در اصفهان به اعدام محکوم شد و دو خواهر دادخواه محسن عابدی و معین تقی‌پور هم بازداشت شدند.",
-      "date": "2026-12-24T15:10:33Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 2050,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Farsi VOA",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://cdn1.telesco.pe/file/o-t0a4TvfleWs8EZIPk5qOvFMpmvkRqnFdvMeYwJTWUb8qDqssyvotAQ7fupJdio0XAQfogtmBZopvqF6x05wvwvXr2crBGJQzk7PDebACUUG-t051UsBfxlPTxmgrDvwfRGLVZfEOKC8lIZdUgmMu-l8ITCsaZtByVUa82C3CdC4aHbN-otQXyCzoi5d8Ktv9foue2X3uhpzXWSEmfNQhoybctfW0MGn8K5stSN1RJW2ezK4Bre4n5S1G_Qm_X64ijtVp53Yqd2CvRl5aYOfDSPzWw7HxokOy7O93hA20SSacyPndltKzEUK2RJDyX8JZSOnWlkhLIDLwAw_f1o7A",
-          "width": 1280
-        }
-      ]
-    },
-    {
-      "id": 241663,
-      "message": "حمله پهپادی روسیه به اقامتگاه دیپلمات‌های کانادایی در اوکراین موجب اعتراض کانادا و نگرانی اروپا از تهدیدهای منتسب به روسیه شد",
-      "date": "2026-12-24T15:41:28Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 1530,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Farsi VOA",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://cdn1.telesco.pe/file/N5aLIPXMunHVeenJWsrDo8y1ZvfqHd21nqbqP9gzslnuUpI3zUwf-I_il3i1weWsayYbXKOHxpdcl-UEkvI8_mOXdMPgRaUxG9HpoJraacQKUMj3ePg8f5U1c_1FIhmC-h-RqjjBcEaKlgpOOpriGI3peKb9Hn35_UCmcijzxlqDkAYrT2tTFI2SBPX7JekHhZgzOn5UWdZmoQRZeozhfis4bN_t9dPflFjUI6qtn2u9fYLPnGU1Hbi-TOWHV-TpuqKmGxLVFoPcM5YGmcY63G4FILYdz4DDSDFIdOdTJrUKex8D5IPOwtuxL4as297QO_WgP2vexCbVla63hrM5iA",
-          "width": 1280
-        }
-      ]
-    },
-    {
-      "id": 241664,
-      "message": "\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F94BA.png\u0026#39;)\"\u003e\u003cb\u003e🔺\u003c/b\u003e\u003c/i\u003eبازداشت چهار نفر در اسپانیا به اتهام تامین مالی حماس از طریق یک موسسه خیریه\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E297BE.png\u0026#39;)\"\u003e\u003cb\u003e◾️\u003c/b\u003e\u003c/i\u003eپلیس اسپانیا از بازداشت چهار تن از مدیران یک سازمان غیردولتی حامی فلسطینیان به اتهام تامین مالی گروه تروریستی حماس و شاخه نظامی آن خبر داد. به گفته مقامات اسپانیایی، بخشی از نقل‌وانتقالات مالی این سازمان از طریق نهادها و افرادی صورت گرفته است که تحت تحریم‌های آمریکا قرار دارند.\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E2AC87.png\u0026#39;)\"\u003e\u003cb\u003e⬇️\u003c/b\u003e\u003c/i\u003e بیشتر بخوانید:\u003cbr/\u003e\u003cbr/\u003e\u003ca href=\"https://ir.voanews.com/a/spain-arrests-four-ngo-executives-hamas-terror-financing/8239641.html\" target=\"_blank\" rel=\"noopener\"\u003ehttps://ir.voanews.com/a/spain-arrests-four-ngo-executives-hamas-terror-financing/8239641.html\u003c/a\u003e",
-      "date": "2026-12-24T16:04:52Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 1150,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Farsi VOA"
-    },
-    {
-      "id": 241665,
-      "message": "تشدید حملات به نفتکش‌های عراق؛ سه شرط جمهوری اسلامی برای توقف حملات و مخالفت دولت الزیدی با آنها",
-      "date": "2026-12-24T16:08:51Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 1030,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Farsi VOA",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://cdn1.telesco.pe/file/Pp4_7T4P2TMVj51tjb5mrk0v9lCmTHi7rckHzjk46Rdzj4w05iVZJpA5w-XmlLDVG371DUf-b2CK8Z5JLzcNgCgpLtTsrrnsJFi-mkGBSFhm0zey2UlUC2P_h3AsuDSj38M4def9zqfIJPfpHBYjsvY7I0wWhiruWDrf5lT54tC063UZRcjkmWwtjXhLQfb_z2NZWQCQ4dhRJ1d4cODYlNDE7MzAbgcljlDA78hznjTD9RZnzhWf4aCEvUKJUxZ_8jWFycV4gb7g1rRuQ290g5ap61Xtvk4PjU0V0vW1GawB_6guivuQyafE7ATJAyNTz5LUPxJvkmoUUBC6jgD8hw",
-          "width": 1280
-        }
-      ]
-    },
-    {
-      "id": 241666,
-      "message": "حمله سایبری به سامانه کارت خبرنگاری فرانسه؛ نگرانی تازه برای امنیت روزنامه‌نگاران در تبعید",
-      "date": "2026-12-24T16:09:47Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 1100,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Farsi VOA",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://cdn1.telesco.pe/file/RrjRhoQkFKV8lqVldgc-_XaA8OW4f1h-RLsnXM0QXb1uHqMmmWHWR_mMygXzkYBfQKinU9Ym9or0-8bc9DJ0dm2McDQiuv3qaRCSyu79Tp0N2Tj5r6kUWzXL-zGZZhRdphk7lpdise31fT7BAJ-BryU9fmG-mmczpOd45V6H2pQZfnB0jIFoUJ0vNiI3wxgzqT8SR98-SejbCdmtyeUl_F2cx93aUu8sWKk1xEFpDiytJFVRn1Q8TiI2vTaeC-dOFrRmwjqLsQXc6RAinwG_Qr9Ps-WhWF7QPfJsrgNsL58Ew9odvqzVN8HLD7E_hBCIV0SXOa98XPjgm_ruT1IbsA",
-          "width": 1280
-        }
-      ]
-    },
-    {
-      "id": 241667,
-      "message": "آغاز مرحله نخست آتش‌بس روسیه و اوکراین با میانجیگری آمریکا؛ زلنسکی خواستار تمدید توقف درگیری‌ها شد",
-      "date": "2026-12-24T16:10:39Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 1190,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Farsi VOA",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://cdn1.telesco.pe/file/V2ndgLBP5F9Z2iKaugk6vXbOJsZZi7qAMSlMJQREpkmVehQPYe0PTjvZ8B1p6O5obyYyZpKoIVtEnWzCPvq5TyJ4E5J5RZbdyHblsLujIEhxzuYDguuN4G2yxLYa1OpVX-BErzNIGSIWbtfN5IEqth0itQdH3so7ee3QR6xyYc-MuJgT-52IN3uLj3Y3u28Dv8_ZnjD9A2j4kIwZ0hLguDt6zFVZWv_5sq6vmZ1-_klta4FXzN35dmRJeaqimFn19heLKU3h7zpwBFghmGJsa6f1iccHZ4bIkDcPc-5Y9mb3qpyM4B1aERqrFKZ_ulbIy97OatFzwZr2nl1H4qn2iw",
-          "width": 1280
-        }
-      ]
-    },
-    {
-      "id": 241668,
-      "message": "فشار آمریکا برای مقابله با قاچاق نفت ایران؛ اختلاف بغداد و اربیل بر سر کنترل مرزها و استقرار نیروهای فدرال",
-      "date": "2026-12-24T16:11:25Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 1220,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Farsi VOA",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://cdn1.telesco.pe/file/KMxoMBYCauUlmRDZAp4N-6GZkzVtVW2BUuqFIgEP9Zc8Q-__WFhMTKguFVDBvvIzDDQt8rItl5FUn77LySdvG5vowEvoMK4piufh1YnDY3tCLrIenpTD5nbh9q4e--wzYKWfR_kxqzG4VxN5h-VMN0s5yBQnYfUbnKrWe-034PHq3poENpJQa7TG_Cxb-pyQJ9d77w9hj2qJucCRUb7TZdjTnal2P8R5KpHhuC6FCqqJDbRAQ0oXGmGQ9rX7JYZk2oEEm1F-xTidRBWy70Ztm5fuffuE3Hrp2xIRHEEWtDJjEZGqFMdOtJ-Kqn-6nEFs-bHhHw0xbysXwQsAWMbDZQ",
-          "width": 1280
-        }
-      ]
-    },
     {
       "id": 241669,
       "message": "مأموریت فرانسه در ینبع عربستان و آمادگی نظامی امارات در سایه تنش‌ها با جمهوری اسلامی",
       "date": "2026-12-24T16:13:16Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 1160,
+      "views": 2900,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -353,11 +32,311 @@
       "date": "2026-12-24T16:42:31Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 484,
+      "views": 2750,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
       "sender_name": "Farsi VOA"
+    },
+    {
+      "id": 241671,
+      "message": "\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F94BA.png\u0026#39;)\"\u003e\u003cb\u003e🔺\u003c/b\u003e\u003c/i\u003eتداوم صدور احکام اعدام برای مخالفان رژیم ایران؛ دستکم سه معترض دیگر در معرض خطر اعدام قرار دارند\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E297BE.png\u0026#39;)\"\u003e\u003cb\u003e◾️\u003c/b\u003e\u003c/i\u003eمنابع حقوق بشری روز پنجشنبه سوم دی اعلام کردند جمهوری اسلامی در آستانه سالگرد اعتراضات دی ۱۴۰۴ و سرکوب خونین این تظاهرات سراسری دستکم سه تن دیگر از بازداشت‌شدگان مرتبط با این رخداد به نام‌های امیرحسین طغیانی، فرزاد قاسمی، و امیرعلی وصالی را در صف اعدام قرار داده است.\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E2AC87.png\u0026#39;)\"\u003e\u003cb\u003e⬇️\u003c/b\u003e\u003c/i\u003e بیشتر بخوانید:\u003cbr/\u003e\u003cbr/\u003e\u003ca href=\"https://ir.voanews.com/a/iran-three-more-protesters-face-execution-january-crackdown/8239677.html\" target=\"_blank\" rel=\"noopener\"\u003ehttps://ir.voanews.com/a/iran-three-more-protesters-face-execution-january-crackdown/8239677.html\u003c/a\u003e",
+      "date": "2026-12-24T17:05:05Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 2740,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Farsi VOA"
+    },
+    {
+      "id": 241672,
+      "message": "\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F94B4.png\u0026#39;)\"\u003e\u003cb\u003e🔴\u003c/b\u003e\u003c/i\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F93A2.png\u0026#39;)\"\u003e\u003cb\u003e📢\u003c/b\u003e\u003c/i\u003e‌ پادکست تفسیر خبر- پنجشنبه ۳ دی \u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9B9C.png\u0026#39;)\"\u003e\u003cb\u003e🛜\u003c/b\u003e\u003c/i\u003eدر صورتی که با مشکل اینترنت مواجه هستید میتوانید اخبار صدای آمریکا را از نسخه‌های پادکست خبری ما به صورت صوتی دنبال کنید و یا اخبار را از نسخه سبک وب‌سایت ما پیگیر باشید:\u003cbr/\u003e\u003ca href=\"https://ir.voanews.com/lite\" target=\"_blank\" rel=\"noopener\"\u003ehttps://ir.voanews.com/lite\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F93A1.png\u0026#39;)\"\u003e\u003cb\u003e📡\u003c/b\u003e\u003c/i\u003eبروزترین فرکانسهای ماهواره‌ای را نیز میتوانید از صفحه زیر پیگیری کنید:\u003cbr/\u003e\u003ca href=\"https://ir.voanews.com/satellite\" target=\"_blank\" rel=\"noopener\"\u003ehttps://ir.voanews.com/satellite\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9494.png\u0026#39;)\"\u003e\u003cb\u003e🔔\u003c/b\u003e\u003c/i\u003eدیگر شبکه‌های اجتماعی ما را هم دنبال کنید:\u003cbr/\u003e\u003ca href=\"https://linktr.ee/voafarsi\" target=\"_blank\" rel=\"noopener\"\u003ehttps://linktr.ee/voafarsi\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003eبا دوستانتان به اشتراک بگذارید\u003cbr/\u003e\u003ca href=\"https://t.me/farsivoa\" target=\"_blank\"\u003e@farsivoa\u003c/a\u003e",
+      "date": "2026-12-24T17:14:46Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 2800,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Farsi VOA"
+    },
+    {
+      "id": 241673,
+      "message": "\u003ca class=\"tgme_widget_message_author_name\" href=\"https://t.me/farsivoa\"\u003e\u003cspan dir=\"auto\"\u003eFarsi VOA\u003c/span\u003e\u003c/a\u003e pinned an audio file",
+      "date": "2026-12-24T17:15:01Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 0,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Farsi VOA"
+    },
+    {
+      "id": 241674,
+      "message": "گزارش برنامه تفسیر خبر: انگیزه‌های دخیل در حملات جمهوری اسلامی به نفتکش‌های عراق",
+      "date": "2026-12-24T17:33:46Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 2620,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Farsi VOA",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://cdn1.telesco.pe/file/aEzzOg9NZ1X2_3uODsh5VGEif1a1dxFLAg78sn-PRyBYgnhf_Ht2YTSUvHF9KdZEXHEF2eBGXMdz-YZ46Bpz0tbGF3kAfCM6coaa0-JLCUw3PiRXnOgxo4H65LegOMGVDaE4SJgzpUc808gdagXIoDzgybcotR2oB-NrxgtqoJShIKNl0yEUAy0QAO_WrMNOzaBkq9e8o8a3Cvzm0g9bsU_ZHphIZ9G0bWsDVCIb0hJGoQUpzKEL-jBCw-0Bumb9kW6g4vHKLswSrgfqxAbQg_ZgfBocRmAG1JTxlQJ9D-KF471bL9sjJJtTEJXsVTu1B0EHtiezoZ6rOqYzUuP3qg",
+          "width": 1280
+        }
+      ]
+    },
+    {
+      "id": 241675,
+      "message": "شکریا برادوست در برنامه تفسیر خبر: گفتمان سیاسی در عراق به سمت ملی‌گرایی عراقی تغییر کرده‌ است",
+      "date": "2026-12-24T17:41:45Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 2550,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Farsi VOA",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://cdn1.telesco.pe/file/Qz6NOUmIblXKG7NxuSH90dv5zHAPEx021f2m6LoHXfUNrthnVdlekVwzq7IY3Lmgh3AboonL7Dl-osN3LtM3-IUzzoDTcLqp3g6hZ7IaoF6Y5ihe0vNzDm0M35oChvo3N3wbZEFpA5ggCgHcLZtAhSuA5lsZ1M2wvD0SygdcacT9jd7w6XW9Xy4jVMvZmNFJMxR_nJ0ApQzT0MyiHKJ1ywqiJn7v9WMlfUuYnh6PndGT2KTVw6fdeXp1HBCxwzDFeRcyah6-ft7AoOpmHXuoyVgBqU03Iihzc1gmkje5gist0Hw1Y3_PPwYGhM7zEbRSzJQtx0baGD7L19H7AVP0mg",
+          "width": 1280
+        }
+      ]
+    },
+    {
+      "id": 241676,
+      "message": "\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F94BA.png\u0026#39;)\"\u003e\u003cb\u003e🔺\u003c/b\u003e\u003c/i\u003eافزایش نگرانی‌ها در کوبا درباره احتمال اقدام نظامی آمریکا\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E297BE.png\u0026#39;)\"\u003e\u003cb\u003e◾️\u003c/b\u003e\u003c/i\u003eهمزمان با تشدید فشارهای اقتصادی و سیاسی دولت پرزیدنت ترامپ بر حکومت کمونیستی کوبا، انتشار گزارش‌هایی درباره بررسی گزینه‌های نظامی علیه رژیم این کشور توسط ایالات متحده بر نگرانی‌ها در کوبا افزوده است.\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E2AC87.png\u0026#39;)\"\u003e\u003cb\u003e⬇️\u003c/b\u003e\u003c/i\u003e بیشتر بخوانید:\u003cbr/\u003e\u003cbr/\u003e\u003ca href=\"https://ir.voanews.com/a/cuba-us-military-speculation-trump-maximum-pressure/8239688.html\" target=\"_blank\" rel=\"noopener\"\u003ehttps://ir.voanews.com/a/cuba-us-military-speculation-trump-maximum-pressure/8239688.html\u003c/a\u003e",
+      "date": "2026-12-24T18:08:06Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 2380,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Farsi VOA"
+    },
+    {
+      "id": 241677,
+      "message": "مای ساتو، گزارشگر ویژه سازمان ملل در امور حقوق بشر ایران، در واکنش به بازداشت امیرسالار داوودی هشدار داد که افزایش فشار بر وکلای مستقل، حق برخورداری متهمان از محاکمه عادلانه را به خطر می‌اندازد.",
+      "date": "2026-12-24T18:11:48Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 2310,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Farsi VOA",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://cdn1.telesco.pe/file/gmw8fFSo4LVyI_zFhiSutuqLUy8ahvrlDFIzJ17PCPzuLAvpS_BX1ba1T4IXgGtzP-tMaw6giCmOJ1LlqltklwSQq29Mw52H0g5XLEF7iy9yTxhVqEIPBnVx6ferU4Yy1-NGPBA1_fwaDQ4mkiRsqZ--1LrdPUoA4_HgGvXVP7LdbAE51h_3vu6fZ2becIk3Vpmhqmc1oyQ2RKeg4-gI39tjipc1mzHHKf6mG-iJZtemmSmTteOWGkJhI_quJFwT4YStYuPpcEe1AIQcfmRGmiqHTnKJ8XXJV1FEvh_yHpoFHrwh3qvOCPjhr4S9z2gGoE_zsiQ95Cp5gj3ffDYweg",
+          "width": 1280
+        }
+      ]
+    },
+    {
+      "id": 241678,
+      "message": "علم صالح در برنامه تفسیر خبر: عراق نمی‌خواهد قربانی درگیری آمریکا و جمهوری اسلامی باشد",
+      "date": "2026-12-24T18:12:33Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 2470,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Farsi VOA",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://cdn1.telesco.pe/file/Yk7g4HcsBShsLzTxvMFYuv7DPJRLWO-fLWG1g-jevz7VdU0v5m8n5bdRiQBuDTb5HzOs2gIoW1BAGqLygs39Wz31Yerli_zGgWLZq15shzd82CrktGzggzpZQxhbQLZNAOgJF-ax31g96BZBle9v34rIIkoLXynQGM89w4NR63bJxlppo13Qlx8Pryd9XsFXtVTtIRITvh9X14rAn3QS7njiENnHSUU1BMaG37duLeJsHWe0J7ayixQwd85SHFxFUcs7om69LSvYG3UxTJ2gwyyGpZ1f9zr0UaRQgly4VE2hSML4Tm45zVCPoR3TMNpWbffTYoiXm88uCaZMVgnzKA",
+          "width": 1280
+        }
+      ]
+    },
+    {
+      "id": 241679,
+      "message": "سیدمحمد سیدعبدالله در برنامه تفسیر خبر: جمهوری اسلامی مدعی حمایت از عراق است اما با پهپاد به این کشور حمله می‌کند",
+      "date": "2026-12-24T18:13:47Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 2540,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Farsi VOA",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://cdn1.telesco.pe/file/DZQvTzJ2Db-DUCyDhoCgiOGC0Tje8OslbnWWqXsxezRsw8krjEOJRRvrXRL7JKbC9ZnW9escznmP703IchIypHIUPSlNQW8Ew7r-F028XXk9PkALqkFRc3kX_KIgsSpZzIa2xKFapx5iyuMCfAxwGe2NIQ8Qn4LUDtnETY8aNSWpoLY8WJ5FkTuUMUIM2WLvUd9cU4QrkuCb_0bNW11l6IDNTXd8oVMWCR1JVcXlTK2SchUsODeMMpeOY6KsfId3sCh_lwBFQnz_cr13AVJdhueFTTn4FVDo7OX3FE63hmn5Mfvsk1_xATGgWaBy1W0FAPp3jL9LJ-HzKt_kx5ImpA",
+          "width": 1280
+        }
+      ]
+    },
+    {
+      "id": 241680,
+      "message": "شیوع آنفلوآنزا در میان ۵۰ زندانی سیاسی و عقیدتی در ارومیه و ممانعت مسئولان از تحویل دارو",
+      "date": "2026-12-24T18:46:44Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 1970,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Farsi VOA",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://cdn1.telesco.pe/file/Sy0BhhVMGWh5vOf8j76iybQK7ahgCXGDHgVc8P9CrG1XgIr1E7Yoftx3bJ7hiS1tzh_zoz53o2s0n5N-pHZPs__RuyGnW0HPvnetZ4PuW0Un7jl2eTHV5VltPalaW41R6C5sHNrYHlUy-bZeCP09E467ec9rBUvvSkxVyGwwEzBiPMsPHUIo1DYcKnvc_-U1olybL1pESjX8ORE8_dnekDLViTKUsY5p-sIXgxu-SiqAUTKI-Zk-El4xG8Zr__TsWsS15xWRl8tklFJevooZKCCgLBqqAX3T6L08hmZ5KKYfacziJpr3qMjv_QX5ceaVJJ7gddBb9DvYBf9hNh0XDQ",
+          "width": 1280
+        }
+      ]
+    },
+    {
+      "id": 241681,
+      "message": "\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F94BA.png\u0026#39;)\"\u003e\u003cb\u003e🔺\u003c/b\u003e\u003c/i\u003eاز سرگیری آزمایش مدل ابرهوش اوپن‌ای‌آی پس از بروز رفتارهای غیرمنتظره مثل شعر سرودن و عروسی گرفتن\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E297BE.png\u0026#39;)\"\u003e\u003cb\u003e◾️\u003c/b\u003e\u003c/i\u003eشرکت آمریکایی اوپن‌ای‌آی از تصمیم خود برای از سرگیری استفاده داخلی از یک مدل آزمایشی ابرهوش تحت تدابیر امنیتی سختگیرانه‌تر خبر داد. فعالیت این مدل پس از آن متوقف شده بود که عامل‌های نرم‌افزاری مبتنی بر آن به دنبال تحقق اهدافی فراتر از ماموریت‌های تعیین‌شده برای خود رفتند.\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E2AC87.png\u0026#39;)\"\u003e\u003cb\u003e⬇️\u003c/b\u003e\u003c/i\u003e بیشتر بخوانید:\u003cbr/\u003e\u003cbr/\u003e\u003ca href=\"https://ir.voanews.com/a/openai-resumes-experimental-ai-model-after-unexpected-agent-behavior/8239725.html\" target=\"_blank\" rel=\"noopener\"\u003ehttps://ir.voanews.com/a/openai-resumes-experimental-ai-model-after-unexpected-agent-behavior/8239725.html\u003c/a\u003e",
+      "date": "2026-12-24T18:54:27Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 2150,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Farsi VOA"
+    },
+    {
+      "id": 241682,
+      "message": "هم‌زمان با اوج سفرهای تعطیلات کریسمس، مقامات نیویورک درباره بارندگی شدید، سیلاب، وزش باد، و احتمال قطعی برق هشدار داده‌اند. شرایط نامساعد جوی همچنین موجب اختلال در سفرهای هوایی شده است.",
+      "date": "2026-12-24T19:06:47Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 1890,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Farsi VOA",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://cdn1.telesco.pe/file/O4MPs1JGasp5aG0f9dMEgxX2Bn7qv9ui_35UHNIVNIXxZnJ3FH5Dg-NmvHe3ypAUZ3pxwu2WX86fRToneUqFyUjAqTGwEcdC_VsTOigNZQNyJXzxlIHauIvzsb7YBlec0efJ7pBNfMCtuXOwLYF2-0szgWtQER7lcXnnt9ZUgQGcZg7Y3UERhWUzzd3Wir5a81jbH3WRMYqbG0a0HVCfNUkSRJuxXlJBQNZBq2wKfmWKuvgS2G-qNuFnSAcMCgT4QypZR4Kkg1l8CCFcGYowYk1dsblQNS_GxpB11hjJwBF1wY2-FMRtNsEfqxmNUXECc9hL4juGCordVvMHn9vH1Q",
+          "width": 1280
+        }
+      ]
+    },
+    {
+      "id": 241683,
+      "message": "بابک خطی، فعال سیاسی: کسی که در مراسم حکومتی «اعتکاف» شرکت می‌کند، به علت سودی که می‌برد، عامدانه بر هزینه کردن حکومت از بودجه عمومی برای این مراسم چشم‌پوشی می‌کند.",
+      "date": "2026-12-24T19:14:33Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 1830,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Farsi VOA",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://cdn1.telesco.pe/file/i-QgRCR6SgzJMKRpW5zbb7FiaFoCR9urQRYdTIcubPpH4Hamu2ZKE4Nrb8uA0PC_DE-dRxsZ-UnpK8fH3eAtTqw1W18a0JwwPd1sp2zg8Tuo4UonNVfdYm9dKsvlCQurmDdiXQ4F_Ii81JvKYhld5DlAB2e7bA-GLc4ce5NUBOAiKMyMTYU3YTB8jD8O884CNtyfVyHFOeh5ag466RMlRYp6mx60kHd2Jx7BmFDrUdbkqzbkfJvkwmQD55RVlomNzSWxjCQgPOPmSfjAav3g07_Ze8m_BduScvKvQgJtCtEb009iF5iQpEIR7KtMxt0EBx8-iIGJdrzP56KIXu9vcw",
+          "width": 1280
+        }
+      ]
+    },
+    {
+      "id": 241684,
+      "message": "جلال ایجادی، جامعه‌شناس: القای وجود حس «نوستالژیک» از بازگشت جامعه به وسایل «نفت‌سوز»، برای تحمیل پذیرش وضعیت بحرانی جاری است که ناشی از سیاست‌های خود حکومت است.",
+      "date": "2026-12-24T19:21:58Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 1730,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Farsi VOA",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://cdn1.telesco.pe/file/DaaJf6DUYhFK-6N6RIax3xQ2XykkW9ZnoirfgToYKA7EuxHCQC5eUlmJPJ50R3dOy3qJWCSL8dAO9C6j39qu55C4crTMWN7CrPctvmQrprmIxrOn4kXXdMf-dhfXF860N9y1Yh7Tvt8PCnZVXMWD5wBILnwAP9WOI2cZg4YUFpGosXXmtedc40tuPN9J_5Mtgqn4hpnmxD7xJSKVAdbxvOUAbrOmT6Vkv11E4ycvRxSTDnictkmhzZvQwUC7wSi9njeWenbrOSlFg2lfLcG7fU93lxLjVESbFKhrBpEgdA12xWUO3DLGsnGEJmHDVEI9O8_kpMfm1gtZEr07_Ba7BA",
+          "width": 1280
+        }
+      ]
+    },
+    {
+      "id": 241685,
+      "message": "موج محکومیت‌های منطقه‌ای در پی تشدید حملات جمهوری اسلامی به ناوگان گازی قطر در خلیج فارس و تنگه هرمز",
+      "date": "2026-12-24T19:27:21Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 1640,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Farsi VOA",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://cdn1.telesco.pe/file/jQQLdFPVcGjfjp-fSIhwZ7IalUNyyffbjJm2zzBFXvVQJZotJxio_AJSEuFv0q6rCbdz4ZyRN_lVuyuaIN5nYqCUb1c0vhZjmivzriR3HsGkNLJJ1Y7rSK_uU3etZxF4O9Wjiz_DREAgrcTQcrEaOEN7aIx8WPxexUEnDvXFaYSfnsTk3aWl9-Zfk6nLC61fCgRcXtUmgkLPpP36ImepleCpWWgbIh_wmRm9RimQVynRaSjh-UCtUF3xeoTu77aDTrsuEu92yhQz8TF2Ips7OHHE6ath8jBWIjUbkSJunBwllOt7zq-BZDHKSNCsDQeBl3pNYTj5wYzYRnc-LiU24g",
+          "width": 1280
+        }
+      ]
+    },
+    {
+      "id": 241686,
+      "message": "\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F94BA.png\u0026#39;)\"\u003e\u003cb\u003e🔺\u003c/b\u003e\u003c/i\u003eهشدار شین‌بت درباره تلاش جمهوری اسلامی برای به خشونت کشاندن اعتراضات در اسرائیل\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E297BE.png\u0026#39;)\"\u003e\u003cb\u003e◾️\u003c/b\u003e\u003c/i\u003eسازمان امنیت داخلی اسرائیل «شین‌بت» هشدار داد که جمهوری اسلامی با سوءاستفاده از اعتراضات علیه دولت جدید اسرائیل، به‌ طور مخفیانه برای تحریک شهروندان اسرائیلی به اقدامات خشونت‌آمیز و تشدید شکاف‌های سیاسی و اجتماعی در این کشور تلاش می‌کند.\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E2AC87.png\u0026#39;)\"\u003e\u003cb\u003e⬇️\u003c/b\u003e\u003c/i\u003e بیشتر بخوانید:\u003cbr/\u003e\u003cbr/\u003e\u003ca href=\"https://ir.voanews.com/a/shin-bet-warns-iran-regime-exploiting-israeli-protests-to-incite-violence/8239738.html\" target=\"_blank\" rel=\"noopener\"\u003ehttps://ir.voanews.com/a/shin-bet-warns-iran-regime-exploiting-israeli-protests-to-incite-violence/8239738.html\u003c/a\u003e",
+      "date": "2026-12-24T19:42:45Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 1360,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Farsi VOA"
+    },
+    {
+      "id": 241687,
+      "message": "رضا غیبی: از تریبون‌ها و تیترها بگذرید؛ اعداد خود دولت درباره ایران چه می‌گویند؟",
+      "date": "2026-12-24T19:56:41Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 823,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Farsi VOA",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://cdn1.telesco.pe/file/MEoyYvSUxHw-nymXh2bKvcwqgsJItybjpF6n0M62nT0REJ3-Pq2elbnSlIngmfQ-C_TgAqr79dwSgt7pi_o7L_i-TQ6HyNbuDfX-5omxJRKSRmkBKNpZFDfGS9RWrvYHYPE_pG8zkgPDAOCV8kUTT2WHl2XJ9P0Gu6-W67Q9aftq95gZjau-4pbfDvsSMii4xIYHSrJBO--tVoFQ9dnE5UWrb_EvvNnVifKT37IXKVn5swJ7uQ4aCOJD77SppFPW2yfmg8du7yKR8va237CzX9_07G6Dc9U_ific0yAk-qDW54UzrgaIS-mfVA4eH1JON81rP2DRb2ZgKDMFWb_j1w",
+          "width": 1280
+        }
+      ]
+    },
+    {
+      "id": 241688,
+      "message": "آتش‌بس کریسمس در اوکراین پس از ۵ سال جنگ؛ صلح نیازمند راه‌های غیرمتعارف است - گفتگو با درویش رنجبر",
+      "date": "2026-12-24T20:10:34Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 219,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Farsi VOA",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://cdn1.telesco.pe/file/GOZxjis1nYyW6tvyqHxolDesLyFWlgZVlKcFSNO4dQ7r2TiIUZovSXFWovLtDHyELq7vij5M61GL3ZvaXaEG9qd7tKKt42AndGe4SN75GRQrrFXucr6yQOBuAMRfOGixmofvD2f_Z41_n75p3RtLatLPUDMuR2_OSGGKRqq9fszBOYejVHe3YXZKlVK548lJbAxhatMkAJgcpSaB30xOABNBhu26F_xNFT6fcOifjBCQCYB5EzKpIGZJkNkMkMdg384JzDPaqtKgSUQX3YajXUno5To7s_7XGtEne9xvV5gCHk03gWpokuNcPjrC9lP_b_1spTnd6FSErOrFPsGMog",
+          "width": 1280
+        }
+      ]
     }
   ],
   "last_updated": 0
