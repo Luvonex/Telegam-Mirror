@@ -3,130 +3,17 @@
     "id": 0,
     "title": "Iran International ایران اینترنشنال",
     "username": "iranintltv",
-    "photo_url": "https://cdn4.telesco.pe/file/MU8mJAKr0MVqONn8BVP5FpIxBhqDg-ufwQJ7ULMJfbKxE1f0YcG73bqHlC__dpBhc8n9J2ucmTXyydzf1Ga3xH9ByFC1wGgQnYs41nzk2w9xyn0qKZMnDmk7o7a60pRDWgA_JCrmM86n29gBsDJDm8GbGVuPC0kD38DJ9UBP8eY_9LWAYlaPINiefUSS3WVREjD9Tr0-P6DN_bFQlbFcDMs3EWzCXzD6GCzBbyVMYCOsQFc1ZTAHa9XZThqWXywarXTRw5CqyZQe1f2nHgnLMLORkHcoAwbuFU-FZ_iFh0yjM6dZ0zy8S8CEjUHlFfuBuCIZmMMGi8CqmCtQ6ckKrg.jpg",
+    "photo_url": "https://cdn4.telesco.pe/file/XiDZHcmWnscXnhbf_DKcN_UeFZO-OeSAh9DCVR76Yc_Ptq1bqky9b5OU4wsx1L0HCvlmbErp2_so1GP7mF-2TOrSFxuP2qL99viY-9fS3v4hqRJbQfLnQ1Wu0-VHMF0_r7OdSyNaM2bmRhWdZSRXbHs7y0XN4fTQmUoEsiDT4SicETs1lbhulrog0SzxZyEIOsX-2mH8hyIIyyxLOQ6EQoIodQ5cT5bVkAEJuKr-LsopZKZUShaDLHqpoXTPE0XwIJNjfzhKcoAmT-SIaalzZIi-Zt07za0-_NVMLfpu_OZeYG5RNXITtf3-qlP0OYkWogS3y8eryIo8iBvag7O1Sg.jpg",
     "description": "رسانه خبری پیشرو برای ایرانیان\nخبررسانی حرفه‌ای، بی‌پروا و با تکیه بر روایت‌ شهروندان\n\nارسال امن گزارش‌ شما:\n@intlmedia_bot\nوب‌سایت ما:\niranintl.com"
   },
   "posts": [
-    {
-      "id": 373235,
-      "message": "هم‌زمان با افزایش تنش‌ها میان واشینگتن و هاوانا، مشاهده یک ناو جنگی آمریکا نزدیک سواحل کوبا و گسترش رزمایش‌های دریایی و آبی‌خاکی در کارائیب، نگرانی‌ها درباره احتمال اقدام نظامی علیه این کشور را افزایش داده است.\u003cbr/\u003eآصف حسینی، خبرنگار ایران‌اینترنشنال گزارش می‌دهد\u003cbr/\u003e\u003ca href=\"https://t.me/iranintltv\" target=\"_blank\"\u003e@iranintltv\u003c/a\u003e",
-      "date": "2026-12-27T04:55:36Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 34000,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Iran International ایران اینترنشنال",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://cdn4.telesco.pe/file/G_IUfgeWfrk8py3Vj4NkOYeFtduguf15ouljfJ_67G4CGPUvVBuJNexyqqytCP8Vlk9XGRTv1dEE-Wzzg0OfEEpH3QEdBIyJCT1D83i0u8F7ZMiku3nSjmqr6EvK01ieDdyj9LAeRxYunO36A9WhQThqgLPbh7Kg10dXL7q3NWxHLcvgfeme_yfgxGXl7FnngvQjhSAJrrGaQUNOOE8gmS1VXAGgVWzxA4XD4SbRDj6ExNcCIvp6l6W2OigmYy6ZW4yGGKCl5m5Q9ME6OVYsp8RW4Kmjk6MYBVvbo5810aeBEp76McoEqXhj4AG0kB-NfzI3-CEPn4iXJag-UdsSjQ",
-          "width": 426
-        }
-      ]
-    },
-    {
-      "id": 373236,
-      "message": "در واپسین روزهای سال ۲۰۲۶، تلاش‌های دیپلماتیک برای پایان دادن به جنگ روسیه و اوکراین ادامه دارد؛ اما اختلاف‌های اساسی میان مسکو و کی‌یف، چشم‌انداز دستیابی به توافقی پایدار را مبهم کرده است.\u003cbr/\u003eگزارشی از ساجده شریفی، خبرنگار ایران‌اینترنشنال\u003cbr/\u003e\u003ca href=\"https://t.me/iranintltv\" target=\"_blank\"\u003e@iranintltv\u003c/a\u003e",
-      "date": "2026-12-27T04:55:51Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 33500,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Iran International ایران اینترنشنال",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://cdn4.telesco.pe/file/ETIuQpVoaIqE6QR1I-SiEF4ebUCBDxJro7AF53ZZO6I2oHluGgBuZJXS5GfxWe1jQzEbLueEajsiL2iEM4U88PZJakb2Jx8J3A8h8mhjKjCVvnKIK-kPafiKJOfrHxosTJp92mEqEoQXAh2tRaVWBPtx8C5KPjI97xqWoEym_c7xe2VD489mEYkVrOnv8c9paQHjPGGJTm1YS3dx7SVeDLOzOPzRQ88373v0B6-Crcbo0wkCVyVASsr9aSuhm8GpYL3mpilbQ1j8-Kt70qmonulATt03HbZM0pxW11NzmFiEtA-yWYLAyTbx0Bgxp6nKvQmKiQCn7VdsmP1jyFEMvQ",
-          "width": 426
-        }
-      ]
-    },
-    {
-      "id": 373237,
-      "message": "هزینه ماهانه تامین خوراک و مسکن یک خانواده کارگری در تهران به دست‌کم ۷۳ میلیون تومان رسیده است، در حالی که بسیاری از کارگران ماهانه ۲۵ تا ۳۰ میلیون تومان دستمزد می‌گیرند.\u003cbr/\u003e\u003cbr/\u003eفرامرز توفیقی، فعال کارگری، اعلام کرد هزینه تامین حداقل نیازهای یک خانواده کارگری تا نیمه آذر به حدود ۱۱۰ میلیون تومان در ماه رسیده که ۴۸ تا ۵۰ میلیون تومان آن به خوراک اختصاص دارد.\u003cbr/\u003e\u003cbr/\u003eبه گزارش ایلنا، اجاره ماهانه یک واحد مسکونی در مناطق کم‌برخوردار تهران دست‌کم ۲۵ میلیون تومان است.\u003cbr/\u003e\u003cbr/\u003eبر این اساس، حتی خانواده‌ای با دو عضو شاغل با مجموع درآمد ماهانه ۶۰ میلیون تومان، تنها برای تامین خوراک و مسکن با کسری ۱۳ میلیون تومانی مواجه است.\u003cbr/\u003e\u003cbr/\u003eایلنا همچنین گزارش داد در برخی مناطق ایران، دستمزد روزانه یک کارگر حداقل‌بگیر حتی برای خرید یک کیلوگرم گوجه‌فرنگی و یک کیلوگرم پیاز کافی نیست.\u003cbr/\u003e\u003ca href=\"https://iranintl.com/202612277996\" target=\"_blank\" rel=\"noopener\"\u003ehttps://iranintl.com/202612277996\u003c/a\u003e",
-      "date": "2026-12-27T05:02:23Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 36100,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Iran International ایران اینترنشنال",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://cdn4.telesco.pe/file/gg1NgmouqwEQkqaCZYUfUxSr4ahRiw1AhP1p9mEc7TCddcXyfiJTLjYDPYYnVKkw98Vku3aGS_Wakl2rx_pFvntAGRQgE79-Tp8316UoH10WWE7nnOL0Hx_DrGXll_gzzR0WGMp6IOK3HuagYEP8TEejsknwV5Y528aBr066CTwui41-DxKDOdWJ5VkyJjgUEwW-Rd1Dr4kmlOT1STtVNt7i2FVS4b0mgmXKx6d4iIxWQHQ4cEy8QLKec5hy75_2CHdzMFX72FTJyDpr3tdXytKWb65Q6-flBNooT7fW-77k22ZWgOAE0C9xGBZOYIuXAgixvC2akvCxOLD_7G2tng.jpg"
-        }
-      ]
-    },
-    {
-      "id": 373238,
-      "message": "روایت اعتراضات دی‌ماه؛ صداهایی که در یادها می‌ماند.\u003cbr/\u003e\u003cbr/\u003e\u003ca href=\"https://t.me/iranintltv\" target=\"_blank\"\u003e@iranintltv\u003c/a\u003e",
-      "date": "2026-12-27T05:03:01Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 38100,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Iran International ایران اینترنشنال",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://cdn4.telesco.pe/file/A6T7Yg62-IPk7ScmbYd1pz1eJ02sWfepdXko8Ie_CI-KL4I5Rp-uXaz63IbfWDMQvclk6ppMEeCji-WuY60ysO6aIWzaF4E9TFifiLPE4sy-wDcKI-Sl_uSY2zHKFhW8tKQb1gKaZwf2a2ZA8oRY_460w2cMTw_JnCrVeZ1pDsa6OyQg3y49bJ44emX1nmENiKJyKte-gRDnB-jJB85Pl2ZftXK84IO5JOJh3JKYoFVh0kWJlYsNosJdGpv2HUrNotc21nH8EYARyDBD_EtZ7p3A4gD9XvYgybDAorB-rBnzVvMkgN3N8vUt8RIqFzUwtODyybcLeENmTTyEo0bv9g",
-          "width": 360
-        }
-      ]
-    },
-    {
-      "id": 373239,
-      "message": "شیوع ابولا در جمهوری دموکراتیک کنگو، نگرانی‌ها درباره گسترش این بیماری را افزایش داده است.\u003cbr/\u003eسازمان جهانی بهداشت اعلام کرد ناامنی و حمله به مراکز درمانی، شناسایی و درمان مبتلایان و جلوگیری از انتقال ویروس را مختل کرده است.\u003cbr/\u003eگزارشی از الهام نادی، خبرنگار ایران‌اینترنشنال\u003cbr/\u003e\u003ca href=\"https://t.me/iranintltv\" target=\"_blank\"\u003e@iranintltv\u003c/a\u003e",
-      "date": "2026-12-27T05:04:31Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 38400,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Iran International ایران اینترنشنال",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://cdn4.telesco.pe/file/l-5R29mU3ZdUx8BVb35fi-B51IFrbO0qHhT1xsm7sgdoVs7bFwmDgaITfjLXP9flSC8P08cXeNyWqYVdlGE7jZ3DswK0gitD1Bw-XDlW6VOLqtgXKscwCYQ6_apmAztk15Z8FOdpnxSFUT06q9opXXh_5l8nRHoloK38UzDxfJG5NeNKydWZj9Byoy6hAR4YJ007ZXAAaV2wTRr14qF-0na08rQ-uP-JCz-_WWRSq-Lp1_p9ff8IT9khG4X0XM9kPJdmRRJY0YDx2_eruIZUB2sDAlOGs-oljvBZjwgVIAKbPWM5ofq_DxWRyePDlqAdn2GYGrXZB1bNqQS3ShWw0g",
-          "width": 426
-        }
-      ]
-    },
-    {
-      "id": 373240,
-      "message": "سال ۲۰۲۶ برای لبنان با تحولات سیاسی و تغییر موازنه قدرت همراه بود.\u003cbr/\u003eحزب‌الله در پی جنگ غزه و رویارویی نظامی با اسرائیل، شماری از فرماندهان ارشد و بخش قابل‌توجهی از توان نظامی خود را از دست داد.\u003cbr/\u003eجزئیات بیشتر در گزارش می فرحات، خبرنگار ایران‌اینترنشنال\u003cbr/\u003e\u003ca href=\"https://t.me/iranintltv\" target=\"_blank\"\u003e@iranintltv\u003c/a\u003e",
-      "date": "2026-12-27T05:18:39Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 37600,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "Iran International ایران اینترنشنال",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://cdn4.telesco.pe/file/lI5hv6XubZU6NVtER7FfmRjfzmNh80x7WOzg-Grkwrckh2GCUWm9yYYa2UA4UlAQ2AcsyimLIi9hFPtb29ekHvNIYBc0tq7AoDwEez2OCdSaYONQVMrFObkTvsFI2s7k0VprA39susEr0diMlO-EmwWmT3BUaz2RDAx1nmDvHQt8vH85yjU3VodwStzmjR9o3dM6AAJbAWaAD3yzdkbavMNVqq1B2SkLc6ItR87k-yOtQAfjENgsSNCKY3TBcbZfb1KbKYWlTDTv-1iVDb2Xau7-Em-Rj9wRg8ANSH3ay17-GfNY93QYZWh_WP5-zRX1mTxXerXbS5wMo4Ry0X5m6w",
-          "width": 426
-        }
-      ]
-    },
     {
       "id": 373241,
       "message": "مسعود فردمنش، شاعر، ترانه‌سرا، خواننده و آهنگساز ایرانی مقیم لس‌آنجلس، پس از مدت‌ها مبارزه با بیماری پارکینسون درگذشت.\u003cbr/\u003e\u003cbr/\u003eفردمنش یکم اسفند ۱۳۲۸ متولد شد. او بیشتر به سبب ترانه‌ها و دکلمه اشعار در مجموعه آلبوم‌های «حکایت» شناخته می‌شد. آهنگسازی، تهیه‌کنندگی و خوانندگی از جمله فعالیت‌های موسیقایی او بود. فردمنش همچنین در برنامه‌سازی و اجرای برنامه‌های تلویزیونی نیز فعالیت داشت.\u003cbr/\u003e\u003cbr/\u003eاو در طول دوران هنری خود با هنرمندانی مانند گوگوش، ابی، ستار، حمیرا، معین، سیاوش قمیشی و عارف همکاری کرد.\u003cbr/\u003e\u003ca href=\"https://iranintl.com/202612275929\" target=\"_blank\" rel=\"noopener\"\u003ehttps://iranintl.com/202612275929\u003c/a\u003e",
       "date": "2026-12-27T05:47:35Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 35600,
+      "views": 38400,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -144,7 +31,7 @@
       "date": "2026-12-27T05:58:39Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 33400,
+      "views": 36200,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -162,7 +49,7 @@
       "date": "2026-12-27T06:21:42Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 30600,
+      "views": 33800,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -180,7 +67,7 @@
       "date": "2026-12-27T06:36:16Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 30300,
+      "views": 33800,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -198,7 +85,7 @@
       "date": "2026-12-27T06:51:50Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 27000,
+      "views": 30500,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -217,7 +104,7 @@
       "date": "2026-12-27T07:00:53Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 25700,
+      "views": 29200,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -236,7 +123,7 @@
       "date": "2026-12-27T07:05:06Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 27000,
+      "views": 31100,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -254,7 +141,7 @@
       "date": "2026-12-27T07:20:13Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 24200,
+      "views": 28900,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -272,7 +159,7 @@
       "date": "2026-12-27T07:47:31Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 17800,
+      "views": 22800,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -291,7 +178,7 @@
       "date": "2026-12-27T07:59:08Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 14600,
+      "views": 20600,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -310,7 +197,7 @@
       "date": "2026-12-27T07:59:26Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 15400,
+      "views": 21400,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -329,7 +216,7 @@
       "date": "2026-12-27T08:00:42Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 17000,
+      "views": 24300,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -347,7 +234,7 @@
       "date": "2026-12-27T08:14:55Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 12000,
+      "views": 21200,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -366,11 +253,123 @@
       "date": "2026-12-27T08:41:38Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 1560,
+      "views": 13200,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
       "sender_name": "Iran International ایران اینترنشنال"
+    },
+    {
+      "id": 373256,
+      "message": "ائتلاف به رهبری عربستان سعودی اعلام کرد چهار کشتی را که در انتقال محموله‌های مهم برای حوثی‌ها از طریق بندر راس عیسی یمن دست داشتند، هدف قرار داده است. این ائتلاف تصاویری از حمله به این کشتی‌ها منتشر کرد و افزود آن‌ها بدون مجوز وارد آب‌های یمن شده و مقررات بازرسی سازمان ملل را نقض کرده بودند. حوثی‌ها از گروه‌های نیابتی جمهوری اسلامی در منطقه به شمار می‎روند و سال‌هاست از حمایت‌های مالی، نظامی و تسلیحاتی تهران برخوردارند.\u003cbr/\u003e\u003ca href=\"https://t.me/iranintltv\" target=\"_blank\"\u003e@iranintltv\u003c/a\u003e",
+      "date": "2026-12-27T08:49:13Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 11600,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Iran International ایران اینترنشنال",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://cdn4.telesco.pe/file/YH_eDEtV7kWhwS7H0dQy3nAsNMEFw_IFVDeXarsptTQilS05r-nFtKoQAnx_UuuMKAVlIil9idRK1AYFKTROgswQOuZxhOwmD_4Luv21SgGhp1CKDT3vt84rViK-EkmyvoVlpH-NkQSMiTCiRPtfUxUegzDCAPVP5nnrekvMzqgTzR3F_-5hRzk1JucQwMlr-ZUcqi5bMU4ZpnCxEfO_KksZbT-kVqaeog5CKNcuBP2DOCTMnHsBm6n2IJleJQLndNRBzyJfxM_C_RwpVQBul8E4RT-7GW3zQvP17hxjmt0vM2vTdLNDQN6mhhuQ2gSdznRlWS10XcMCgc7gPbji1Q",
+          "width": 240
+        }
+      ]
+    },
+    {
+      "id": 373257,
+      "message": "اشکان نظام‌آبادی، روزنامه‌نگار اقتصادی، می‌گوید دولت در بودجه ۱۴۰۶ قدرت خرید بخش نظامی را متناسب با نرخ ارز حفظ کرده، اما برای حفظ قدرت خرید مردم هیچ تضمین مشابهی در نظر نگرفته است.\u003cbr/\u003e\u003ca href=\"https://t.me/iranintltv\" target=\"_blank\"\u003e@iranintltv\u003c/a\u003e",
+      "date": "2026-12-27T09:01:34Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 6300,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Iran International ایران اینترنشنال",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://cdn4.telesco.pe/file/W95OULVRYdtnbsaq40qKKL1CVXBcpmXd_QkNcr4JGI7r-IGmRYucXZRXNdcFjJmtidzPoamV6gVWpIqRv7yklVsrW-9FzoND98UMNSJ1nYtRp-yk_3YxtBAlmjfh1kOtmpNJDyoXTGcjfpweDtay7Eo_rzB9XtS9CvL3ZtrQESPsJa38MpNE5vqmm79OIu51wASrhde07zgYDPKDrYDfu1ygHrxxZyvumZfPzmLeGBguK2g3L7Ag5J89O3rQKgyJDGOD5OBU_mPOpTBxiuvTZMozINFCxovtisiuHzITGDk1cysuVlQdPOF1vKquEpYtwJavOx2xYVqBsMZzvRzDRg",
+          "width": 426
+        }
+      ]
+    },
+    {
+      "id": 373258,
+      "message": "علی یزدی‌خواه، نماینده تهران در مجلس، یکشنبه ششم دی به خبرگزاری خانه ملت گفت: «جمهوری اسلامی محاصره‌پذیر نیست، ماه‌ها فشار و محدودیت از سوی دزدان دریایی قرن بیست‌ویکم نشان داده که اراده یک ملت را نمی‌توان با این اقدامات درهم شکست.»\u003cbr/\u003e\u003cbr/\u003eیزدی‌خواه گفت که ایستادگی و مقاومت در برابر دشمن به معنای پذیرش وضع موجود نیست و «محاصره باید با برنامه‌ریزی دقیق و مستند شکسته شود.»\u003cbr/\u003e\u003cbr/\u003eاین نماینده مجلس افزود: «دنیای غرب دیگر نمی‌تواند پشت نقاب حقوق بشر و آزادی‌خواهی پنهان شود. آن‌ها دیگر حق ندارند از آزادی بیان، حقوق کودکان، حقوق زنان، حقوق بشر و حق استفاده صلح‌آمیز از انرژی هسته‌ای سخن بگویند؛ چراکه کارنامه آن‌ها نشانه بارزی از جنایات است.»\u003cbr/\u003e\u003ca href=\"https://iranintl.com/202612275734\" target=\"_blank\" rel=\"noopener\"\u003ehttps://iranintl.com/202612275734\u003c/a\u003e",
+      "date": "2026-12-27T09:03:09Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 6610,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Iran International ایران اینترنشنال",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://cdn4.telesco.pe/file/mzuDZBzd3CXtft1OjT7tBErL0BvxQcmQ_Q2KoUoTS7EcUJo6kTouUXiKsWKqH_e--1NpbPcq88ywAsbRE-ytBp3MgiXo3vsmxgI-nHU1Pbig5oo__LeOpk5UCY7LXJrnkg1c8a4fvQljSjdig4z1HNkP17nrMpicWmqAhXZ6ul3q8wfF1CRoo-ggmEiLTDkIS-rEaRLL_RjdY2CIGlMOhZN6sUEj9-MROoKUIrlug-_sKScuFOawkjaIuLW3ki1Cv6YhWM2Iw1WXt1i3pzF7p1F9pZCVll5t4pjsvicbLcTo5mMrOEV8LXy-bpqmhob2SumCJNC0ayABjo8uhQ0bGg.jpg"
+        }
+      ]
+    },
+    {
+      "id": 373259,
+      "message": "ویدیوهای رسیده به ایران‌اینترنشنال نشان می‌دهد گروهی از ایرانیان مقیم آلمان شنبه پنجم دی، یاد جاویدنامان انقلاب ملی را در شهرهای نورنبرگ و فرانکفورت گرامی داشتند.",
+      "date": "2026-12-27T09:03:38Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 6600,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Iran International ایران اینترنشنال",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://cdn4.telesco.pe/file/d39um7e4Om8uKu-xoYNIa1OhxY6gFroktJvvILpJYqJgDDCe_Fxt7m29Aof-iAOQFDFq387BhhKylWp4YwIcG3sO8LYjI8Kzh8qKaY85oLQsv8YRtYp7fanK9x7Uh0RwHwqj4_3DHEo4RCxIkVBX1cgAhT8xDm2CxfsTiOCLUsH2_Dm3GIgXcWLS5nAIHP3jFd_pro73Dp4t6Pz_QewjAAHL91C0TJQz4l6YwXl4vAyrQ5vjV7kTwg5OvbFV3lnJ0WwHWAtj-RYt0eXT9cvNsC0T3Av1Ec8ZJYpY4khEZGudexpXUyOjclKhg03ipVbrEZQC1D1PQ-OZ48nWZjrXyg",
+          "width": 360
+        }
+      ]
+    },
+    {
+      "id": 373260,
+      "message": "محمد اسلامی، رییس سازمان انرژی اتمی جمهوری اسلامی، یکشنبه ششم دی درباره گزارش‌ها پیرامون وضعیت ۴۴۰ کیلوگرم اورانیوم غنی‌شده ایران و انتقال آن به خارج از کشور، گفت: «چنین چیزی وجود ندارد، ما درباره این موضوع با هیچ طرفی مذاکره‌ای نمی‌کنیم؛ مطلقا بحث انتقال این مواد مطرح نیست و به هیچ وجه مذاکره‌ای در این باره وجود ندارد.»\u003cbr/\u003e\u003cbr/\u003eاسلامی درباره اظهارات اخیر نماینده روسیه در سازمان‌های بین‌المللی در وین در مورد شرایط ایران برای بازگشت بازرسان‌آژانس بین‌المللی انرژی اتمی به ایران، گفت: «اولیانوف تلاش دارد با این اظهارات آژانس را متوجه این واقعیت کند که در شرایط جنگی نمی‌تواند درخواست بازگشت بازرسانش به ایران را داشته باشد.»\u003cbr/\u003e\u003cbr/\u003eاو ادامه داد: «اینکه در شرایطی که دشمن بی‌چارچوب و بی‌قاعده اقدام می‌کند و شرایط جنگی همچنان برقرار است، نمی‌تواند انتظار داشته باشد که ایران رفتارش در تعامل با آژانس مانند گذشته باشد.»\u003cbr/\u003e\u003ca href=\"https://iranintl.com/202612276063\" target=\"_blank\" rel=\"noopener\"\u003ehttps://iranintl.com/202612276063\u003c/a\u003e",
+      "date": "2026-12-27T09:10:40Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 4090,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Iran International ایران اینترنشنال",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://cdn4.telesco.pe/file/MW9pflFzd5oIYcEe-4WkbOzCOZTNFtz2amg5iFw77Lh3oYjPRKRrp3fjKWTNs2U6prwWKw43E7WXeq9-zuL0XAAM_sBuTS4y9VDpAFcYKUK12rBgOcqZ0sMco3d4Z-cYSG5PGRajgmBRQd834mw4FV88YZ11aXvw7R-gKmux4NEYrZVOvumpgD53s5lZx7fvPSqdXr7aDKdHoR4sq-_V6ItTXZb_MZ4FQ17Ui0w_99qWFtF4deIuFUnjof7u1nljoN02N3xC2xrBAaXSKen6kUnO1HnXYmWAybszX3xTcEoiTTkAxBU_WfWStR_qrnGbMJnx5B8GVxqKHHDry1BBWw.jpg"
+        }
+      ]
+    },
+    {
+      "id": 373261,
+      "message": "محمدجواد اکبرین، عضو تحریریه ایران‌اینترنشنال، می‌گوید دولت عراق در مهار کتائب حزب‌الله و جلوگیری از بازسازی آن به موفقیت رسیده و اقدامات جمهوری اسلامی، طیف‌های مختلف جامعه عراق را علیه نفوذ تهران متحد کرده است.\u003cbr/\u003e\u003ca href=\"https://t.me/iranintltv\" target=\"_blank\"\u003e@iranintltv\u003c/a\u003e",
+      "date": "2026-12-27T09:15:32Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 1890,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "Iran International ایران اینترنشنال",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://cdn4.telesco.pe/file/g39t6yfkx1u_S4whn0taSdPfkCb8H_JdPjXOBf-HaO5aU_bkxTr6luTvBj_ihg2xyzjMH-Rc6uxfbtA2KMbhzPYMNz7jdaKQbF3tjYwfD1bqq6KZl4Og7mMLmOb3dFK57xUhvoZ6EbLvACX1QsF9hnoIVzqxchG-DCdjTk82za4-tqD6alb3xvgJchDNIPTX0udlf1BwW93jweKj40mZ2UCmg_SQCKKIrSiMu_iaIA2Nwi7fhPsO9Gt2R89sJdRVDL7KWkYBbII2iVeginNUCkTCn33yHKMSXFiY6JlpMikbtnFrkdyqW63Bu7G6PEu92Peoh1ypeeyEj_puWUKKMA",
+          "width": 426
+        }
+      ]
     }
   ],
   "last_updated": 0
