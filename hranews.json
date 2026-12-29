@@ -3,72 +3,17 @@
     "id": 0,
     "title": "خبرگزاری هرانا",
     "username": "hranews",
-    "photo_url": "https://cdn1.telesco.pe/file/pKUjVXwjxO0D6Td1AnOx6OVXVePz2qkwx5Y05z74Qf4375JEDiQMAh5i21Tvo-YAJbfD2fpqPGGoGbBmw9XIhROwQJ3htvskszIOQD-q0VXICcYHMNghqfX--JwEgr0mhN7qGlw--keaVyytm1_FfaCg5yYgDIS2G5hDssL201k3fcUXa05as7URxwxdKryVlhsWyFpVh-wtwQcD3lJ7rAq9p8AjnMSCnFd0unpgG3AeXs0grEOLFBjWbsh2W25QwsPqKrsRasw0-PMdZiOaYuW1FVhFMIr1tOjD-Z9M9ESFbUl0OSZfNmJvcX3JmNyUJSBQCa1ak_acmc6V8yIesw.jpg",
+    "photo_url": "https://cdn1.telesco.pe/file/vzmCwenhCK1dX5aHZE880H-PvYRy95JQvmKMQRQQxrvrvPlqU6yFk1Y8GPdl1lxPcbgumA8ghXWOVJO8d1pg1gnAZYxuH6OnhR5CIEBiIRfky36_r8jdRdCaTykEZ4J5Qz5eXQnZEcrwYA_Q1PrsgelR2HsLSQoBUXYKpPXxr2RgR5hjqmKkClUQbcjkc0sjHlBYDTQr2julO7kQzow9WJ5NXNHrysPdK0I9JNGmCTc_GIeFtBF-Bqg_vvYQE2g4NGnJkqKCZNKcfcerrW0FxKIRYdaiFZDz5htENgKv-9r5cWgVAJqGoNv-YD2HaAcJs6V6H57nYgPGpgZMKunSAA.jpg",
     "description": "خبرگزاری هرانا - ارگان خبری مجموعه فعالان حقوق بشر در ایران\n@hranews\nتماس با هرانا\n@hranews_bot\n\nhttps://www.facebook.com/Hranews\nhttps://twitter.com/hra_news"
   },
   "posts": [
-    {
-      "id": 118403,
-      "message": "روز جاری و در ادامه تجمعات بازنشستگان مخابرات؛ جمعی از این بازنشستگان در همدان نیز \u003ca href=\"?q=%23%D8%AA%D8%AC%D9%85%D8%B9\"\u003e#تجمع\u003c/a\u003e اعتراضی برگزار کردند.\u003cbr/\u003e\u003cbr/\u003eاین بازنشستگان رسیدگی به مشکلات معیشتی و درمانی را از جمله مطالبات خود عنوان کردند.\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E28698.png\u0026#39;)\"\u003e\u003cb\u003e↘️\u003c/b\u003e\u003c/i\u003e \u003cbr/\u003e\u003ca href=\"https://t.me/hranews_bot\" target=\"_blank\"\u003e@hranews_bot\u003c/a\u003e تماس \u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E29C89.png\u0026#39;)\"\u003e\u003cb\u003e✉️\u003c/b\u003e\u003c/i\u003e -  \u003ca href=\"https://t.me/Hranews\" target=\"_blank\"\u003e@Hranews\u003c/a\u003e  کانال هرانا \u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F8691.png\u0026#39;)\"\u003e\u003cb\u003e🆑\u003c/b\u003e\u003c/i\u003e",
-      "date": "2026-12-28T12:10:56Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 561,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "خبرگزاری هرانا",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://cdn4.telesco.pe/file/JgA17T8ugoPB2U85IkpSKn_qnt8I52Y2V54SqyE8WZZy89PAJl45aj8-oUMgrHhuy87GCnLBk99jjiyy1xvrgbc_LluiMPktPQDJ0g1hcpsZFr1v4zWLo8jv3b8iUEKvxFlW1ywDS9cwOv7Ys9Mo5aV2WVshh2NLEhSjV4WYjshPtjSF8zmKESJBi6rmZ-UVdID3Bb5mO6DRcoki-iZNkEMuHolrxiXyFUTNbVQDL412y__XGOXamk2lQwwkMBH08qr45DgYcoVayA1le4wcDipvyxi-6ZazuFb1pot14khTvDy5AUcoQyEGgNRwHAWm6dk7E0v7QKtZJ7KLNTPsAA",
-          "width": 1080
-        }
-      ]
-    },
-    {
-      "id": 118404,
-      "message": "یک کارگر فصلی در شهر نقاب از توابع شهرستان جوین در استان خراسان رضوی، در گفت‌وگو با ایلنا، از وضعیت دشوار معیشتی و نبود فرصت‌های شغلی پایدار برای \u003ca href=\"?q=%23%DA%A9%D8%A7%D8%B1%DA%AF%D8%B1%D8%A7%D9%86\"\u003e#کارگران\u003c/a\u003e این منطقه خبر داد. به گفته وی، کارگران روزمزد گاهی تنها پنج تا ۱۰ روز در ماه امکان اشتغال دارند و درآمد ماهانه آنان در بهترین حالت به حدود ۱۰ میلیون تومان می‌رسد. کمبود فرصت‌های شغلی برای نیروهای بومی، به‌رغم فعالیت واحدهای صنعتی و کشاورزی در منطقه، بسیاری از کارگران را ناچار به مهاجرت کرده است.\u003cbr/\u003e\u003cbr/\u003eاین کارگر با اشاره به دستمزد روزانه ۵۰۰ هزار تومانی و ناتوانی در تأمین نیازهای اولیه خانواده خود گفت: «حدود یک ماه است که گوشت نخورده‌ایم.» به گفته وی، بیکاری، افزایش هزینه‌های زندگی و تأمین دارو و نبود حمایت مؤثر، فشار معیشتی بر خانواده‌اش را تشدید کرده است.\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E28698.png\u0026#39;)\"\u003e\u003cb\u003e↘️\u003c/b\u003e\u003c/i\u003e \u003cbr/\u003e\u003ca href=\"https://t.me/hranews_bot\" target=\"_blank\"\u003e@hranews_bot\u003c/a\u003e تماس \u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E29C89.png\u0026#39;)\"\u003e\u003cb\u003e✉️\u003c/b\u003e\u003c/i\u003e -  \u003ca href=\"https://t.me/Hranews\" target=\"_blank\"\u003e@Hranews\u003c/a\u003e  کانال هرانا \u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F8691.png\u0026#39;)\"\u003e\u003cb\u003e🆑\u003c/b\u003e\u003c/i\u003e",
-      "date": "2026-12-28T12:45:12Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 581,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "خبرگزاری هرانا",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://cdn4.telesco.pe/file/iSLwicJbMyau5gEGyJXx4RCtq9GfzUPhr1bsofSyLTmbzPpQLFcM8WYwK1Js_clFoNZO0czHDVirwut21sLTcEsuzW0pj_FbJUCajyLs2flxD9cN6dxnqcqb4y86b7ji_wMXX6fSfiCDBQcLQnYo9k0yNGLLKHYZ0AwLofN9mI2PAOJFYnLkmYJjUZoAiRnKdIMV5y71oL6rWAcIKSj8sYLJQrGJrXBrunf4tf55NFQHGa4DTnzClEUna9ygOI_zxbsXY5cWVpRo-ID1cBBoVj04JXUgxdVZW-0KJohu3h7ar-dLiCQsnbvzdDMnUIxJHegi3NUUZDVF7lXCBcpKZA.jpg"
-        }
-      ]
-    },
-    {
-      "id": 118405,
-      "message": "هشت کارشناس حقوق بشر سازمان ملل متحد در نامه‌ای به تاریخ ۳۰ آذرماه، نسبت به فقدان تضمین‌های کافی برای استقلال دستگاه قضایی و رعایت حق دادرسی عادلانه در ایران ابراز نگرانی کردند. آنها انتصاب رئیس قوه قضاییه توسط رهبر جمهوری اسلامی، تمرکز اختیارات در ساختار قضایی، گزینش عقیدتی و سیاسی قضات، محرومیت زنان از تصدی برخی مناصب قضایی و نفوذ وزارت اطلاعات و سازمان اطلاعات سپاه در روند دادرسی را از عوامل تضعیف استقلال دستگاه قضایی برشمردند.\u003cbr/\u003e\u003cbr/\u003eاین کارشناسان همچنین نسبت به عملکرد دادگاه‌های انقلاب، محدودیت حق انتخاب آزادانه وکیل، دخالت قوه قضاییه در امور کانون‌های وکلا، برگزاری غیرعلنی محاکمات، استناد به اعترافات اخذشده تحت شکنجه و گستردگی و ابهام عناوین اتهامی امنیتی ابراز نگرانی کردند. به گفته آنها، صدور احکام اعدام در جریان دادرسی‌های فاقد تضمین‌های استقلال، بی‌طرفی و محاکمه عادلانه، خودسرانه و ناقض حق حیات است.\u003cbr/\u003e\u003cbr/\u003eامضاکنندگان این نامه، مشکلات دستگاه قضایی ایران را دیرپا و نظام‌مند توصیف کردند که رفع آنها مستلزم اصلاحات بنیادین در قانون اساسی، قوانین و ساختارهای نهادی است. آنها همچنین با طرح ۱۱ پرسش، از جمهوری اسلامی خواستند ضمن ارائه توضیحاتی در خصوص موارد مطرح‌شده، اعلام کند که آیا برنامه‌ای برای بازنگری، اصلاح یا لغو مقررات مغایر با تعهدات بین‌المللی حقوق بشری خود دارد یا خیر.\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E28698.png\u0026#39;)\"\u003e\u003cb\u003e↘️\u003c/b\u003e\u003c/i\u003e \u003cbr/\u003e\u003ca href=\"https://t.me/hranews_bot\" target=\"_blank\"\u003e@hranews_bot\u003c/a\u003e تماس \u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E29C89.png\u0026#39;)\"\u003e\u003cb\u003e✉️\u003c/b\u003e\u003c/i\u003e -  \u003ca href=\"https://t.me/Hranews\" target=\"_blank\"\u003e@Hranews\u003c/a\u003e  کانال هرانا \u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F8691.png\u0026#39;)\"\u003e\u003cb\u003e🆑\u003c/b\u003e\u003c/i\u003e",
-      "date": "2026-12-28T13:30:42Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 516,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "خبرگزاری هرانا",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://cdn4.telesco.pe/file/EhSkbwyyB3dxzB5FDaJap9H1OKPAUDvUWBtHpWDnSCWq1TSKn28DM6zuSpCY0DSjnbQtDnPh-_jDvA2o5IPj48Cq-0hiJvgoZly-FQ5QFeRU9z5UJ22g4AM2BLJkzRnIUpa-2BNB1hex2xxsfTxW5EEM4yA9T73OWu0po5p5lkhgFLNiUfZW8t1Rrom0DuF6UhQMBSLlw7VaGxsjCpyk7Wci3GePg3XJOKBIYYqo68y6gI7Aq0lEO44saDz5S6jxCfuC3uXt-QRq9Pi0F77sdYKP5PyU_D6o0ETFRsauHqw6CF2dYCjAeXY0PZeJ4u4R3PahgLO6ImU1xpeOCXhRsw.jpg"
-        }
-      ]
-    },
     {
       "id": 118406,
       "message": "زندان اوین؛ کاظم علی‌نژاد در اعتراض به عدم رسیدگی پزشکی دست به اعتصاب زد\u003cbr/\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"4936376861581116178\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E29D97.png\u0026#39;)\"\u003e\u003cb\u003e❗️\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e\u003ctg-emoji emoji-id=\"4936234406105842841\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E29D97.png\u0026#39;)\"\u003e\u003cb\u003e❗️\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e\u003ctg-emoji emoji-id=\"4936202185261187827\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E29D97.png\u0026#39;)\"\u003e\u003cb\u003e❗️\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e\u003ctg-emoji emoji-id=\"4933936920725029797\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E29D97.png\u0026#39;)\"\u003e\u003cb\u003e❗️\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e\u003ctg-emoji emoji-id=\"4933769043338331221\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E29D97.png\u0026#39;)\"\u003e\u003cb\u003e❗️\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e– کاظم علی‌نژاد، زندانی سیاسی محبوس در زندان اوین، از روز گذشته در اعتراض به محرومیت از خدمات درمانی و عدم رسیدگی پزشکی مناسب، دست به اعتصاب زد.\u003cbr/\u003e\u003cbr/\u003eبه گزارش خبرگزاری هرانا، ارگان خبری مجموعه فعالان حقوق بشر در ایران، کاظم علی‌نژاد، زندانی سیاسی محبوس در زندان اوین، در اعتراض به عدم رسیدگی به مطالباتش دست به اعتصاب زد.\u003cbr/\u003e\u003cbr/\u003eیک منبع مطلع نزدیک به خانواده کاظم علی‌نژاد با تایید این خبر به هرانا گفت: «وی از روز یکشنبه ۶ دی ماه، در اعتراض به موافقت نکردن مسئولان زندان با اعطای مرخصی درمانی و عدم رسیدگی مناسب پزشکی، دست به اعتصاب غذا و دارو زده است.»\u003cbr/\u003e\u003cbr/\u003eاین منبع در خصوص وضعیت جسمانی این زندانی افزود: «آقای علی‌نژاد از بیماری‌های مختلف از جمله مشکلات کلیوی، دیابت و پروستات رنج می‌برد. به دلیل بیماری دیابت، دوز انسولین وی بالاتر رفته که مشکلات کلیوی را برای وی به همراه داشته است. همچون به دلیل بیماری پروستات این زندانی هنگام ادرار با مشکل مواجه شده است. علیرغم وجود مشکلات مذکور، کاظم از رسیدگی تخصصی پزشکی و اعزام به مراکز درمانی خارج از زندان محروم مانده است.»\u003cbr/\u003e\u003cbr/\u003e\u003ca href=\"https://t.me/iv?url=https://www.hra-news.org/2026/hranews/a-7ec36cbb/\u0026amp;amp;rhash=22a41dd9689763\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003e ادامه مطلب\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003ca href=\"?q=%23%DA%A9%D8%A7%D8%B8%D9%85_%D8%B9%D9%84%DB%8C%E2%80%8C%D9%86%DA%98%D8%A7%D8%AF\"\u003e#کاظم_علی‌نژاد\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E28698.png\u0026#39;)\"\u003e\u003cb\u003e↘️\u003c/b\u003e\u003c/i\u003e \u003cbr/\u003e\u003ca href=\"https://t.me/hranews_bot\" target=\"_blank\"\u003e@hranews_bot\u003c/a\u003e تماس \u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E29C89.png\u0026#39;)\"\u003e\u003cb\u003e✉️\u003c/b\u003e\u003c/i\u003e -  \u003ca href=\"https://t.me/Hranews\" target=\"_blank\"\u003e@Hranews\u003c/a\u003e  کانال هرانا \u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F8691.png\u0026#39;)\"\u003e\u003cb\u003e🆑\u003c/b\u003e\u003c/i\u003e",
       "date": "2026-12-28T13:38:29Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 535,
+      "views": 556,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -86,7 +31,7 @@
       "date": "2026-12-28T13:57:08Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 534,
+      "views": 555,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -105,7 +50,7 @@
       "date": "2026-12-28T14:41:22Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 522,
+      "views": 548,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -117,7 +62,7 @@
       "date": "2026-12-28T14:52:11Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 564,
+      "views": 588,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -135,7 +80,7 @@
       "date": "2026-12-28T14:56:36Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 606,
+      "views": 629,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -147,7 +92,7 @@
       "date": "2026-12-28T15:53:48Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 578,
+      "views": 625,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -159,7 +104,7 @@
       "date": "2026-12-28T16:29:20Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 521,
+      "views": 564,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -177,7 +122,7 @@
       "date": "2026-12-28T16:54:23Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 488,
+      "views": 522,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -195,7 +140,7 @@
       "date": "2026-12-28T17:10:37Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 449,
+      "views": 489,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -207,7 +152,7 @@
       "date": "2026-12-28T17:17:14Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 417,
+      "views": 458,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -219,7 +164,7 @@
       "date": "2026-12-28T17:23:53Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 437,
+      "views": 485,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -231,7 +176,7 @@
       "date": "2026-12-28T17:33:53Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 471,
+      "views": 519,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -243,7 +188,7 @@
       "date": "2026-12-28T17:57:43Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 444,
+      "views": 494,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -255,7 +200,7 @@
       "date": "2026-12-28T18:19:35Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 596,
+      "views": 685,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -267,7 +212,7 @@
       "date": "2026-12-28T18:32:23Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 611,
+      "views": 716,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -279,7 +224,7 @@
       "date": "2026-12-28T19:07:02Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 463,
+      "views": 581,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -291,7 +236,7 @@
       "date": "2026-12-28T19:34:32Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 445,
+      "views": 621,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -303,6 +248,54 @@
           "width": 1920
         }
       ]
+    },
+    {
+      "id": 118424,
+      "message": "یک کافه رستوران در فومن پلمب شد\u003cbr/\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"4936376861581116178\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E29D97.png\u0026#39;)\"\u003e\u003cb\u003e❗️\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e\u003ctg-emoji emoji-id=\"4936234406105842841\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E29D97.png\u0026#39;)\"\u003e\u003cb\u003e❗️\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e\u003ctg-emoji emoji-id=\"4936202185261187827\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E29D97.png\u0026#39;)\"\u003e\u003cb\u003e❗️\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e\u003ctg-emoji emoji-id=\"4933936920725029797\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E29D97.png\u0026#39;)\"\u003e\u003cb\u003e❗️\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e\u003ctg-emoji emoji-id=\"4933769043338331221\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E29D97.png\u0026#39;)\"\u003e\u003cb\u003e❗️\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e– کافه رستوران «حامد» در فومن به دستور دادستان دادسرای عمومی و انقلاب این شهرستان پلمب شده است.\u003cbr/\u003e\u003cbr/\u003eبه گزارش خبرگزاری هرانا، ارگان خبری مجموعه فعالان حقوق بشر در ایران، یک کافه رستوران در فومن \u003ca href=\"?q=%23%D9%BE%D9%84%D9%85%D8%A8\"\u003e#پلمب\u003c/a\u003e شد.\u003cbr/\u003e\u003cbr/\u003eکافه رستوران «حامد» واقع در شهرستان فومن به دستور دادستان دادسرای عمومی و انقلاب این شهرستان پلمب شده است. تا زمان تنظیم این گزارش، مقامات مسئول توضیحی رسمی درباره علت این اقدام ارائه نکرده‌اند.\u003cbr/\u003e\u003cbr/\u003e\u003ca href=\"https://t.me/iv?url=https://www.hra-news.org/2026/hranews/a-9d5179d4/\u0026amp;amp;rhash=22a41dd9689763\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eادامه مطلب\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E28698.png\u0026#39;)\"\u003e\u003cb\u003e↘️\u003c/b\u003e\u003c/i\u003e \u003cbr/\u003e\u003ca href=\"https://t.me/hranews_bot\" target=\"_blank\"\u003e@hranews_bot\u003c/a\u003e تماس \u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E29C89.png\u0026#39;)\"\u003e\u003cb\u003e✉️\u003c/b\u003e\u003c/i\u003e -  \u003ca href=\"https://t.me/Hranews\" target=\"_blank\"\u003e@Hranews\u003c/a\u003e  کانال هرانا \u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F8691.png\u0026#39;)\"\u003e\u003cb\u003e🆑\u003c/b\u003e\u003c/i\u003e",
+      "date": "2026-12-29T07:01:38Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 219,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "خبرگزاری هرانا",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://cdn1.telesco.pe/file/uTZs_fm_mnD8MQ4ajjDDbQFlRU79nXgqPWeYXikrGo6fTr1oPEDigG9F8XoL1iA8PaqqcCoJErrNa8O7x2-zb78HQZh6iaAfUVp_1PZNo4LTxzRNDLs4uU1IvzTKs6R4YpVtiygnMlvbCz4J0Mqi-igTGarM-jtZN3TOLqrHAWZkBpf-9eGhcLqZq7uVqAHxlr6IW9ccgE12XgiuHv4Mi9nnoXmg9RqX7vFrUvXBIOPqji8XYumos7vPCO0oBnoRGFux7MRnh47--8PRFSWPnqf21BFmFl-Hlx75BJnkiwRMXNNjD8BRVQCs4XNG4hD0zpsUoCxV6y9h7AUIO3wNgQ.jpg"
+        }
+      ]
+    },
+    {
+      "id": 118425,
+      "message": "بر اساس گزارش سالانه نهاد آمار مجموعه فعالان حقوق بشر در ایران ویژه سال ۲۰۲۶، در مقایسه ماهانه ۱۲۵ گزارش گردآوری‌شده در حوزه حقوق زنان، بیشترین تعداد گزارش‌ها در ماه اکتبر منتشر شده است. در مقابل، ماه آوریل کمترین تعداد گزارش‌های ثبت‌شده در این حوزه را به خود اختصاص داده است.\u003cbr/\u003e\u003cbr/\u003eبرای مشاهده مقایسه تعداد گزارشات در رسته \u003ca href=\"?q=%23%D8%AD%D9%82%D9%88%D9%82_%D8%B2%D9%86%D8%A7%D9%86\"\u003e#حقوق_زنان\u003c/a\u003e نسبت به سال ۲۰۲۵، به نمودار مربوطه بنگرید.\u003cbr/\u003e\u003cbr/\u003e\u003cbr/\u003e\u003ca href=\"https://hra.news/4pYemRk\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9FA2.png\u0026#39;)\"\u003e\u003cb\u003e🟢\u003c/b\u003e\u003c/i\u003e\u003c/a\u003e\u003ca href=\"https://www.hra-news.org/?p=591259\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003e نسخه سبک این گزارش را با حجم انبوه داده های آماری آن بخوانید \u003cbr/\u003e\u003c/a\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9FA2.png\u0026#39;)\"\u003e\u003cb\u003e🟢\u003c/b\u003e\u003c/i\u003e \u003ca href=\"https://hra.news/4BQTW24\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eنسخه کامل گزارش را در فرمت پی دی اف دانلود کنید. \u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9FA2.png\u0026#39;)\"\u003e\u003cb\u003e🟢\u003c/b\u003e\u003c/i\u003e \u003ca href=\"https://www.en-hrana.org/?p=62115\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eRead the English Version\u003cbr/\u003e\u003c/a\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9FA2.png\u0026#39;)\"\u003e\u003cb\u003e🟢\u003c/b\u003e\u003c/i\u003e \u003ca href=\"https://hra.news/4lpCjSd\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eDownload the full report in English (PDF)\u003cbr/\u003e\u003c/a\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E28698.png\u0026#39;)\"\u003e\u003cb\u003e↘️\u003c/b\u003e\u003c/i\u003e \u003cbr/\u003e\u003ca href=\"https://t.me/hranews_bot\" target=\"_blank\"\u003e@hranews_bot\u003c/a\u003e تماس \u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E29C89.png\u0026#39;)\"\u003e\u003cb\u003e✉️\u003c/b\u003e\u003c/i\u003e -  \u003ca href=\"https://t.me/Hranews\" target=\"_blank\"\u003e@Hranews\u003c/a\u003e  کانال هرانا \u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F8691.png\u0026#39;)\"\u003e\u003cb\u003e🆑\u003c/b\u003e\u003c/i\u003e",
+      "date": "2026-12-29T07:20:18Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 162,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "خبرگزاری هرانا",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://cdn1.telesco.pe/file/oqmRQrakWD-VoTyhRbaaxFyRvHmv1AQXT2EWRRY0ZbW1MXvmAKkYSxLbWqX3_ApfZO4R93VGaxKbmB7BnFKrWiAJr2Rtd0jkfJ8GicZo9gg53G1pmdqNEBtQOCTpFtc4xQCK7T1xX0tmhriuA2dWpr2dVQ2gyjNv5i9MjNhpADPV1qM6GhafOvKXkzrVfRE9jdGqfdID-B2973BInZD2av83N_n7eMXGdoWIaeiG_7fCZuMpBXmkxXL1TGM1du6gc5PnlQUJZ5BvGs_9SASq3apbyf-YN4uNvgW7Wk3SRvluaKZc8XJADX7AEjHnL1qUJnwQx83iSp1Mqa5Cg1sbUQ.jpg"
+        }
+      ]
+    },
+    {
+      "id": 118426,
+      "message": "محمد نیک‌پی در مریوان بازداشت شد\u003cbr/\u003e\u003cbr/\u003e\u003ctg-emoji emoji-id=\"4936376861581116178\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E29D97.png\u0026#39;)\"\u003e\u003cb\u003e❗️\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e\u003ctg-emoji emoji-id=\"4936234406105842841\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E29D97.png\u0026#39;)\"\u003e\u003cb\u003e❗️\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e\u003ctg-emoji emoji-id=\"4936202185261187827\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E29D97.png\u0026#39;)\"\u003e\u003cb\u003e❗️\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e\u003ctg-emoji emoji-id=\"4933936920725029797\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E29D97.png\u0026#39;)\"\u003e\u003cb\u003e❗️\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e\u003ctg-emoji emoji-id=\"4933769043338331221\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E29D97.png\u0026#39;)\"\u003e\u003cb\u003e❗️\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e– روز دوشنبه ۷ دی‌ماه، محمد نیک‌پی، شهروند اهل مریوان، توسط نیروهای امنیتی در این شهر بازداشت و به مکان نامعلومی منتقل شد.\u003cbr/\u003e\u003cbr/\u003e\u003ca href=\"https://t.me/iv?url=https://www.hra-news.org/2026/hranews/a-c794f2d7/\u0026amp;amp;rhash=22a41dd9689763\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eادامه مطلب\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003ca href=\"?q=%23%D9%85%D8%AD%D9%85%D8%AF_%D9%86%DB%8C%DA%A9%E2%80%8C%D9%BE%DB%8C\"\u003e#محمد_نیک‌پی\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E28698.png\u0026#39;)\"\u003e\u003cb\u003e↘️\u003c/b\u003e\u003c/i\u003e \u003cbr/\u003e\u003ca href=\"https://t.me/hranews_bot\" target=\"_blank\"\u003e@hranews_bot\u003c/a\u003e تماس \u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E29C89.png\u0026#39;)\"\u003e\u003cb\u003e✉️\u003c/b\u003e\u003c/i\u003e -  \u003ca href=\"https://t.me/Hranews\" target=\"_blank\"\u003e@Hranews\u003c/a\u003e  کانال هرانا \u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F8691.png\u0026#39;)\"\u003e\u003cb\u003e🆑\u003c/b\u003e\u003c/i\u003e",
+      "date": "2026-12-29T07:24:43Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 148,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "خبرگزاری هرانا"
     }
   ],
   "last_updated": 0
