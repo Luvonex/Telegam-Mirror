@@ -8,24 +8,6 @@
   },
   "posts": [
     {
-      "id": 1575,
-      "message": "\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E29AA0.png\u0026#39;)\"\u003e\u003cb\u003e⚠️\u003c/b\u003e\u003c/i\u003e Confirmed: Network data show an ongoing disruption to North Korea\u0026#39;s already limited internet connectivity. The incident corresponds with the loss of international access to websites under the country\u0026#39;s .kp domain.",
-      "date": "2026-10-21T18:06:32Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 35600,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "NetBlocks",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://cdn4.telesco.pe/file/FRg4cFzMAeS0xJU8i-XVsofGoxYes5F2CMYYe0l4HXjgXMBGliRx39tO8J3RqrAqBVqKv1wb6_bxMVrcdGAlgxLmBgNOe-BSVF9f4BYPPEeZ3PwS4aG-8O7hGFQVrcUeS6ve_l8mP1uK8iqvasprG9MY67PnI7ZUB6e9A6VsOliMBNZds5yraYFQHHoutYEEkWc_bKnHIArSRAV0ca8wGyVNuiHgmF7zkFtjrMSViqq6JU-sBghxe7kc3ucq2CvNsUe4F7o5fQRWxEslG2xkUm7x3-rITclTlOdiMsV4LfAVuN_RvRDk5s4xxMOY43ql7bttytFXndxsI9ra5Nl_HA.jpg"
-        }
-      ]
-    },
-    {
       "id": 1576,
       "message": "\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E29AA0.png\u0026#39;)\"\u003e\u003cb\u003e⚠️\u003c/b\u003e\u003c/i\u003e Confirmed: Metrics show a disruption to internet connectivity in Zhytomyr Oblast, \u003ca href=\"?q=%23Ukraine\"\u003e#Ukraine\u003c/a\u003e, corresponding to the third set of power outages this week as Russia\u0026#39;s strategy of drone attacks targeting energy infrastructure during the colder months expands westward",
       "date": "2026-10-22T14:17:02Z",
@@ -49,7 +31,7 @@
       "date": "2026-10-24T00:36:17Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 23500,
+      "views": 23600,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -67,7 +49,7 @@
       "date": "2026-10-24T14:55:57Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 29700,
+      "views": 29800,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -121,7 +103,7 @@
       "date": "2026-11-03T14:51:50Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 21700,
+      "views": 21800,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -139,7 +121,7 @@
       "date": "2026-11-03T15:19:44Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 26100,
+      "views": 26200,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -157,7 +139,7 @@
       "date": "2026-11-11T21:41:59Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 19500,
+      "views": 19600,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -193,7 +175,7 @@
       "date": "2026-11-17T18:27:48Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 18500,
+      "views": 18600,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -247,7 +229,7 @@
       "date": "2026-11-21T18:16:56Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 20500,
+      "views": 20600,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -283,7 +265,7 @@
       "date": "2026-12-09T12:43:16Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 17300,
+      "views": 17400,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -301,7 +283,7 @@
       "date": "2026-12-12T22:54:53Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 15100,
+      "views": 15200,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -319,7 +301,7 @@
       "date": "2026-12-15T21:39:57Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 13800,
+      "views": 14100,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -337,7 +319,7 @@
       "date": "2026-12-21T16:28:14Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 10000,
+      "views": 10300,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -355,7 +337,7 @@
       "date": "2026-12-28T17:25:41Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 4960,
+      "views": 5280,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -364,6 +346,24 @@
         {
           "type": "photo",
           "url": "https://cdn4.telesco.pe/file/KZw53FgzjBADJIeORdADJWlDg4TiHmIQ0y0Ku7VPXdFxCFtM0CX-llDvHhcy23UA5xdzUSSaI7bcyXpWQqOCFvNb93QG-iuL1kkPYO8dhXwTAT4_fvQBn2xyCQWIcIBbpokn51wk9IUYZ5n08VpuntMtXZTd2Dxly2NY6LWY--kLhdTNsb3YmUKNNHxhQ8PpwKBo8QKnO4bKN8lIqPK0vzdt9KWNhWUcMZCymtyKBZC6ZN3a8PCCA7USfRTfVQIJF10xkEpxNzVjEqB33JjUQJu7mmBGu_9D8ivfrSkf4oVSZEt_XwQTtfeJwYAL8e_AOLn8BUZR8ZQzdma8M6M5Cg.jpg"
+        }
+      ]
+    },
+    {
+      "id": 1595,
+      "message": "\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E29AA0.png\u0026#39;)\"\u003e\u003cb\u003e⚠️\u003c/b\u003e\u003c/i\u003e Confirmed: Metrics show a significant disruption to internet connectivity across multiple regions of Ukraine, with Kharkiv Oblast falling to 28% of ordinary levels; the incident corresponds to power outages amid a new wave of Russian missile attacks on energy infrastructure",
+      "date": "2026-12-30T02:16:04Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 552,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "NetBlocks",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://cdn4.telesco.pe/file/rR9snd5Z9x4XLVe9e6Ms817zXitCHq8sNN0PX_lglGH_9JNhsYvBMzTFhk_98eGh-GjQBx3-Dkgp8s4oTTTg86GRcflhOvuxlVHxdeIohg6sdvZcldKgz9vk8cwSyt4BpywxpEyu7neQXY9vDik0fkJCSmparEV9z8pV7sqNMmYYQjSycDwrEotJ82hlBvYF4YWnbEoBcr0SzvTN-9f7NyuxzFXXkioc4dqwbVFdX11TsHTSEQ9wO10VJOuuhgbZlGhaRQbUyurwwq3YQGaMhulia1AN0v1cVX-X-SbR9VVYNX4sOJKmG__sZnhvInFjljJNT1REaod84qRo6_uVAQ.jpg"
         }
       ]
     }
